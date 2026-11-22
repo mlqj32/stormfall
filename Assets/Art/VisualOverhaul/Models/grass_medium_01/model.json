@@ -1,0 +1,43 @@
+{
+  "id": "grass_medium_01",
+  "height": 0.55,
+  "materials": [
+    {
+      "stem": "material_0",
+      "name": "grass_medium_01",
+      "cutout": true
+    }
+  ],
+  "lods": [
+    {
+      "parts": [
+        {
+          "file": "lod0_part0.bytes",
+          "material": 0,
+          "vertices": 658,
+          "triangles": 600
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "file": "lod1_part0.bytes",
+          "material": 0,
+          "vertices": 300,
+          "triangles": 240
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "file": "lod2_part0.bytes",
+          "material": 0,
+          "vertices": 158,
+          "triangles": 108
+        }
+      ]
+    }
+  ]
+}

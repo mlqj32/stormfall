@@ -1,0 +1,5 @@
+{
+    "name": "Stormfall.SpringRuntime",
+    "references": ["VRM", "SpringBoneJobs", "Unity.Mathematics"],
+    "autoReferenced": true
+}

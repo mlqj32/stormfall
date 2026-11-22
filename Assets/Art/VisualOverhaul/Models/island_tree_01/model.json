@@ -1,0 +1,89 @@
+{
+  "id": "island_tree_01",
+  "height": 8.5,
+  "materials": [
+    {
+      "stem": "material_0",
+      "name": "island_tree_01",
+      "cutout": false
+    },
+    {
+      "stem": "material_1",
+      "name": "island_tree_01_leaves",
+      "cutout": true
+    },
+    {
+      "stem": "material_2",
+      "name": "island_tree_01_branches",
+      "cutout": false
+    }
+  ],
+  "lods": [
+    {
+      "parts": [
+        {
+          "file": "lod0_part0.bytes",
+          "material": 0,
+          "vertices": 4171,
+          "triangles": 6399
+        },
+        {
+          "file": "lod0_part1.bytes",
+          "material": 1,
+          "vertices": 120000,
+          "triangles": 60000
+        },
+        {
+          "file": "lod0_part2.bytes",
+          "material": 2,
+          "vertices": 6613,
+          "triangles": 5651
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "file": "lod1_part0.bytes",
+          "material": 0,
+          "vertices": 1530,
+          "triangles": 1800
+        },
+        {
+          "file": "lod1_part1.bytes",
+          "material": 1,
+          "vertices": 28000,
+          "triangles": 14000
+        },
+        {
+          "file": "lod1_part2.bytes",
+          "material": 2,
+          "vertices": 1629,
+          "triangles": 1391
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "file": "lod2_part0.bytes",
+          "material": 0,
+          "vertices": 1013,
+          "triangles": 973
+        },
+        {
+          "file": "lod2_part1.bytes",
+          "material": 1,
+          "vertices": 6000,
+          "triangles": 3000
+        },
+        {
+          "file": "lod2_part2.bytes",
+          "material": 2,
+          "vertices": 194,
+          "triangles": 174
+        }
+      ]
+    }
+  ]
+}

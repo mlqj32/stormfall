@@ -1,0 +1,66 @@
+{
+  "id": "quiver_tree_01",
+  "height": 4.5,
+  "materials": [
+    {
+      "stem": "material_0",
+      "name": "quiver_tree_01_trunk",
+      "cutout": false
+    },
+    {
+      "stem": "material_1",
+      "name": "quiver_tree_01_leaf",
+      "cutout": false
+    }
+  ],
+  "lods": [
+    {
+      "parts": [
+        {
+          "file": "lod0_part0.bytes",
+          "material": 0,
+          "vertices": 2055,
+          "triangles": 3599
+        },
+        {
+          "file": "lod0_part1.bytes",
+          "material": 1,
+          "vertices": 4079,
+          "triangles": 3599
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "file": "lod1_part0.bytes",
+          "material": 0,
+          "vertices": 634,
+          "triangles": 996
+        },
+        {
+          "file": "lod1_part1.bytes",
+          "material": 1,
+          "vertices": 1191,
+          "triangles": 829
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "file": "lod2_part0.bytes",
+          "material": 0,
+          "vertices": 222,
+          "triangles": 300
+        },
+        {
+          "file": "lod2_part1.bytes",
+          "material": 1,
+          "vertices": 54,
+          "triangles": 18
+        }
+      ]
+    }
+  ]
+}

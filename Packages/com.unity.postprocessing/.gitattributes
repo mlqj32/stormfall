@@ -1,0 +1,54 @@
+* text=auto eol=lf
+
+# Unity assets are always serialized using lf endings
+LightingData.asset binary
+*.unitypackage -filter -diff -merge -text
+*.[pP][sS][dD] -filter -diff -merge -text
+*.[jJ][pP][gG] -filter -diff -merge -text
+*.[pP][nN][gG] -filter -diff -merge -text
+*.[gG][iI][fF] -filter -diff -merge -text
+*.[bB][mM][pP] -filter -diff -merge -text
+*.[tT][gG][aA] -filter -diff -merge -text
+*.[tT][iI][fF][fF] -filter -diff -merge -text
+*.[tT][iI][fF] -filter -diff -merge -text
+*.[iI][fF][fF] -filter -diff -merge -text
+*.[pP][iI][cC][tT] -filter -diff -merge -text
+*.[dD][dD][sS] -filter -diff -merge -text
+*.[xX][cC][fF] -filter -diff -merge -text
+*.[mM][pP]3 -filter -diff -merge -text
+*.[oO][gG][gG] -filter -diff -merge -text
+*.[wW][aA][vV] -filter -diff -merge -text
+*.[aA][iI][fF][fF] -filter -diff -merge -text
+*.[aA][iI][fF] -filter -diff -merge -text
+*.[mM][oO][dD] -filter -diff -merge -text
+*.[iI][tT][tT] -filter -diff -merge -text
+*.[sS]3[mM] -filter -diff -merge -text
+*.[xX][mM] -filter -diff -merge -text
+*.[mM][oO][vV] -filter -diff -merge -text
+*.[aA][vV][iI] -filter -diff -merge -text
+*.[aA][sS][fF] -filter -diff -merge -text
+*.[mM][pP][gG] -filter -diff -merge -text
+*.[mM][pP][eE][gG] -filter -diff -merge -text
+*.[mM][pP]4 -filter -diff -merge -text
+*.[fF][bB][xX] -filter -diff -merge -text
+*.[oO][bB][jJ] -filter -diff -merge -text
+*.[mM][aA][xX] -filter -diff -merge -text
+*.[bB][lL][eE][nN][dD] -filter -diff -merge -text
+*.[dD][aA][eE] -filter -diff -merge -text
+*.[mM][bB] -filter -diff -merge -text
+*.[mM][aA] -filter -diff -merge -text
+*.3[dD][sS] -filter -diff -merge -text
+*.[dD][fF][xX] -filter -diff -merge -text
+*.[cC]4[dD] -filter -diff -merge -text
+*.[lL][wW][oO] -filter -diff -merge -text
+*.[lL][wW][oO]2 -filter -diff -merge -text
+*.[aA][bB][cC] -filter -diff -merge -text
+*.3[dD][mM] -filter -diff -merge -text
+*.[dD][lL][lL] -filter -diff -merge -text
+*.[pP][dD][bB] -filter -diff -merge -text
+*.[mM][dD][bB] -filter -diff -merge -text
+*.[zZ][iI][pP] -filter -diff -merge -text
+*.7[zZ] -filter -diff -merge -text
+*.[gG][zZ] -filter -diff -merge -text
+*.[rR][aA][rR] -filter -diff -merge -text
+*.[tT][aA][rR] -filter -diff -merge -text

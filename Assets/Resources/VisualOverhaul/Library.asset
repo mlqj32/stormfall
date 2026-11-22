@@ -1,0 +1,226 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8009d1ba628c83945874c25b1df002df, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Stormfall.VisualLibrary
+  surfaces:
+  - id: grass_ground
+    material: {fileID: 2100000, guid: 2736fdeb5a8b4754a91b0bfe782e6a03, type: 2}
+    color: {fileID: 2800000, guid: 544e31356809f8648956a407dba72b4e, type: 3}
+    normal: {fileID: 2800000, guid: c70c0d66c53e293478f349eb938f6172, type: 3}
+    mask: {fileID: 2800000, guid: 62d556b8bad6d3148a71fcd6599fceaa, type: 3}
+    meters: 3
+  - id: leafy_grass
+    material: {fileID: 2100000, guid: bf3f4e7df97893e43be46b2b4953e4ec, type: 2}
+    color: {fileID: 2800000, guid: 3b9a137452ff31d4a827daef40d6d63e, type: 3}
+    normal: {fileID: 2800000, guid: d7b62a685fb630a428727e487008e1f8, type: 3}
+    mask: {fileID: 2800000, guid: fd79cc8d9e8aaf741a42dfe9b134d328, type: 3}
+    meters: 2
+  - id: forest_floor
+    material: {fileID: 2100000, guid: 60b10b31c0ffce646ad963f6098a4718, type: 2}
+    color: {fileID: 2800000, guid: 3d601954e4f41d34fa16cf7736cd97b8, type: 3}
+    normal: {fileID: 2800000, guid: 6162537b6168a734a83bddb0c0850111, type: 3}
+    mask: {fileID: 2800000, guid: fb0c6421f4d0d1949b6871ace97a82d1, type: 3}
+    meters: 3
+  - id: dry_ground_rocks
+    material: {fileID: 2100000, guid: d8030e9953aceac4cb3b3b956140e197, type: 2}
+    color: {fileID: 2800000, guid: 5ec7533d14f380348aab520757bf301f, type: 3}
+    normal: {fileID: 2800000, guid: bf472b943a09fc3468219823e79aae95, type: 3}
+    mask: {fileID: 2800000, guid: 587116ca9a5f16d45b7872ba47a8327a, type: 3}
+    meters: 4
+  - id: coast_sand_01
+    material: {fileID: 2100000, guid: 0ccdc6cbab640cc4ba19b464226c7b8d, type: 2}
+    color: {fileID: 2800000, guid: 50db8cba89d5ff447b3684361ce806c1, type: 3}
+    normal: {fileID: 2800000, guid: 489c850ce32bfa84f97b9e7f522d1800, type: 3}
+    mask: {fileID: 2800000, guid: 27926d77c70343745ad729e883c6f24f, type: 3}
+    meters: 4
+  - id: rock_face_03
+    material: {fileID: 2100000, guid: 4740601769786034f90ef5f4251583a0, type: 2}
+    color: {fileID: 2800000, guid: e02601cd4b5706d47adf35b36c1f572a, type: 3}
+    normal: {fileID: 2800000, guid: 0031b8a7e591ca942855275a619516d3, type: 3}
+    mask: {fileID: 2800000, guid: afd2d41e37df47d4fa1917f67209edb5, type: 3}
+    meters: 3
+  - id: red_brick
+    material: {fileID: 2100000, guid: 7c8449db106da0e4a9de4a9ca77a55ab, type: 2}
+    color: {fileID: 2800000, guid: 533b4e43bad23084799b265ce1873530, type: 3}
+    normal: {fileID: 2800000, guid: 39445805ec4c36345b0ef5101c006734, type: 3}
+    mask: {fileID: 2800000, guid: 2b3594f63026c8c48845bfac5265d4db, type: 3}
+    meters: 2.4
+  - id: worn_plaster_wall
+    material: {fileID: 2100000, guid: 7503af506098ff44eb4abb665aee807d, type: 2}
+    color: {fileID: 2800000, guid: 105a37f418f4c43439dd57c13c410bc5, type: 3}
+    normal: {fileID: 2800000, guid: cac433435c6ccd546bcc700ca6acd35f, type: 3}
+    mask: {fileID: 2800000, guid: 992d6576c5409b64cbb692795f46f21f, type: 3}
+    meters: 3
+  - id: clay_roof_tiles
+    material: {fileID: 2100000, guid: 2ea423f95dfd37046ace9260f43fa90a, type: 2}
+    color: {fileID: 2800000, guid: 802b593a53319fd489b412bcec123eb2, type: 3}
+    normal: {fileID: 2800000, guid: 2113d515e7933214ab4efa8c315eab88, type: 3}
+    mask: {fileID: 2800000, guid: d07d8cab7320ca840af706f29aee4826, type: 3}
+    meters: 2
+  - id: weathered_brown_planks
+    material: {fileID: 2100000, guid: 926d86459f1db5343af34442f810e04c, type: 2}
+    color: {fileID: 2800000, guid: ef4058f0c8885734b836740a59cab4bd, type: 3}
+    normal: {fileID: 2800000, guid: 93107c152165d3e489c164f47cb6bb21, type: 3}
+    mask: {fileID: 2800000, guid: adb7c7010c2afe44485b138d49cd25fe, type: 3}
+    meters: 2
+  - id: bark_brown_02
+    material: {fileID: 2100000, guid: ab6234988bec9184699593d9a84a2143, type: 2}
+    color: {fileID: 2800000, guid: 50f050ce857b6ff43b4a6fa7c46e6eee, type: 3}
+    normal: {fileID: 2800000, guid: 0406e35d27dc9444b9d83ac35d70f646, type: 3}
+    mask: {fileID: 2800000, guid: e1c33fa9b376d2949af67ee625d6f106, type: 3}
+    meters: 2
+  - id: asphalt_02
+    material: {fileID: 2100000, guid: 9a6dffb983c624848936b68948cf4b9a, type: 2}
+    color: {fileID: 2800000, guid: b560500e918d14746a17292046a86569, type: 3}
+    normal: {fileID: 2800000, guid: 6b2ae383bf29cde4fbc7ad2dbea87f58, type: 3}
+    mask: {fileID: 2800000, guid: e4bf7f2011c982c4bb62a2d14fcf328a, type: 3}
+    meters: 4
+  models:
+  - id: island_tree_01
+    height: 8.5
+    lods:
+    - parts:
+      - mesh: {fileID: 4300000, guid: dbe7bfe02a3702f49b07cc1f97b9fee2, type: 2}
+        material: {fileID: 2100000, guid: bfddb3f9cd6fd38488c929c8b6fd498a, type: 2}
+      - mesh: {fileID: 4300000, guid: 2cf96d983f55fa04683b0a526f1ee036, type: 2}
+        material: {fileID: 2100000, guid: 37a92f568a655074987aa6797f2b5a73, type: 2}
+      - mesh: {fileID: 4300000, guid: 6f0981b2d5d88ef4bac115b458c4421b, type: 2}
+        material: {fileID: 2100000, guid: 2c85fac9ccae1324ba3898b45ef2be83, type: 2}
+    - parts:
+      - mesh: {fileID: 4300000, guid: 17ad71b6e37ba584da1806d62b5d2208, type: 2}
+        material: {fileID: 2100000, guid: bfddb3f9cd6fd38488c929c8b6fd498a, type: 2}
+      - mesh: {fileID: 4300000, guid: 57f9021758e6fa146902859683887ec9, type: 2}
+        material: {fileID: 2100000, guid: 37a92f568a655074987aa6797f2b5a73, type: 2}
+      - mesh: {fileID: 4300000, guid: 05d532c3bca04b8439fc113d17b45e36, type: 2}
+        material: {fileID: 2100000, guid: 2c85fac9ccae1324ba3898b45ef2be83, type: 2}
+    - parts:
+      - mesh: {fileID: 4300000, guid: 407f607a68bd0434890321dae927ebf7, type: 2}
+        material: {fileID: 2100000, guid: bfddb3f9cd6fd38488c929c8b6fd498a, type: 2}
+      - mesh: {fileID: 4300000, guid: e4e84162c0525d347a02f9671c54dcd2, type: 2}
+        material: {fileID: 2100000, guid: 37a92f568a655074987aa6797f2b5a73, type: 2}
+      - mesh: {fileID: 4300000, guid: f7a74cd1e3e13f646ae19155f9c48682, type: 2}
+        material: {fileID: 2100000, guid: 2c85fac9ccae1324ba3898b45ef2be83, type: 2}
+    impostor:
+      mesh: {fileID: 4300000, guid: f62f1603833d7e34bba42908290613e9, type: 2}
+      material: {fileID: 2100000, guid: 040f3a0102c2fbe42b41bd9d66ef9d43, type: 2}
+  - id: island_tree_02
+    height: 9
+    lods:
+    - parts:
+      - mesh: {fileID: 4300000, guid: a4f6b630c0121e249889265f0201cd04, type: 2}
+        material: {fileID: 2100000, guid: 1dba8f43c8267fd408c5a481edff9f61, type: 2}
+      - mesh: {fileID: 4300000, guid: b5287f2eccf7c624483e117ed1f5ead6, type: 2}
+        material: {fileID: 2100000, guid: a3982513c0422014fa994e999e2973be, type: 2}
+      - mesh: {fileID: 4300000, guid: 43f620cb33cc3b44fa6e4d1781f19bad, type: 2}
+        material: {fileID: 2100000, guid: 4c2570ada31f0a14693520dab902bed4, type: 2}
+    - parts:
+      - mesh: {fileID: 4300000, guid: 430b04d5b918d34438328fb18236ee9b, type: 2}
+        material: {fileID: 2100000, guid: 1dba8f43c8267fd408c5a481edff9f61, type: 2}
+      - mesh: {fileID: 4300000, guid: 1f0d73e144021a743b2ba6c7971df039, type: 2}
+        material: {fileID: 2100000, guid: a3982513c0422014fa994e999e2973be, type: 2}
+      - mesh: {fileID: 4300000, guid: 17ae04c0f3b5e904292f487677e7b3c9, type: 2}
+        material: {fileID: 2100000, guid: 4c2570ada31f0a14693520dab902bed4, type: 2}
+    - parts:
+      - mesh: {fileID: 4300000, guid: d745b54e09f75714cba67e0e9b21aa1a, type: 2}
+        material: {fileID: 2100000, guid: 1dba8f43c8267fd408c5a481edff9f61, type: 2}
+      - mesh: {fileID: 4300000, guid: 45da7dd8a29eb0847bae710da63d6fc5, type: 2}
+        material: {fileID: 2100000, guid: a3982513c0422014fa994e999e2973be, type: 2}
+      - mesh: {fileID: 4300000, guid: 6ed382fc5f5672345b4fa762a93fa099, type: 2}
+        material: {fileID: 2100000, guid: 4c2570ada31f0a14693520dab902bed4, type: 2}
+    impostor:
+      mesh: {fileID: 4300000, guid: 8c9f5111cfb4e7a4e901ee953d3612eb, type: 2}
+      material: {fileID: 2100000, guid: e5c9348b266b1f44ca1bb651707ee4bb, type: 2}
+  - id: quiver_tree_01
+    height: 4.5
+    lods:
+    - parts:
+      - mesh: {fileID: 4300000, guid: e837effb13253364c88a34767b328e31, type: 2}
+        material: {fileID: 2100000, guid: b14ce22f0e93e7549a2a8a845f193148, type: 2}
+      - mesh: {fileID: 4300000, guid: 40ad9bc10597afb4ebbe1279dc1ce482, type: 2}
+        material: {fileID: 2100000, guid: 40610d80312913e4ba6608003ff13cd3, type: 2}
+    - parts:
+      - mesh: {fileID: 4300000, guid: b5e48bdd92126bf4a93b986af78b02cb, type: 2}
+        material: {fileID: 2100000, guid: b14ce22f0e93e7549a2a8a845f193148, type: 2}
+      - mesh: {fileID: 4300000, guid: 46d8eba54b2fbb049bdf46d2bc629cda, type: 2}
+        material: {fileID: 2100000, guid: 40610d80312913e4ba6608003ff13cd3, type: 2}
+    - parts:
+      - mesh: {fileID: 4300000, guid: dc7cd28761c74df45b25a0d64ede808e, type: 2}
+        material: {fileID: 2100000, guid: b14ce22f0e93e7549a2a8a845f193148, type: 2}
+      - mesh: {fileID: 4300000, guid: 99b881d0f6154e34b97c75b2183278b6, type: 2}
+        material: {fileID: 2100000, guid: 40610d80312913e4ba6608003ff13cd3, type: 2}
+    impostor:
+      mesh: {fileID: 4300000, guid: 786f699f642e7fa499ac9339d0d29f00, type: 2}
+      material: {fileID: 2100000, guid: 93c93afd946516344b5508d725d52469, type: 2}
+  - id: grass_medium_01
+    height: 0.55
+    lods:
+    - parts:
+      - mesh: {fileID: 4300000, guid: 1a0133ae0f64abc42aea1f10e88e9119, type: 2}
+        material: {fileID: 2100000, guid: 748bcd0a2f873af41a144fc7e6a44756, type: 2}
+    - parts:
+      - mesh: {fileID: 4300000, guid: 4077bfa8059c9dd4781f4befcd9c25bd, type: 2}
+        material: {fileID: 2100000, guid: 748bcd0a2f873af41a144fc7e6a44756, type: 2}
+    - parts:
+      - mesh: {fileID: 4300000, guid: 475ed90c54624e94f9dbf8a3b91e9804, type: 2}
+        material: {fileID: 2100000, guid: 748bcd0a2f873af41a144fc7e6a44756, type: 2}
+    impostor:
+      mesh: {fileID: 0}
+      material: {fileID: 0}
+  - id: fern_02
+    height: 0.65
+    lods:
+    - parts:
+      - mesh: {fileID: 4300000, guid: f009d59fbcbc75f499c6e2b2fc123310, type: 2}
+        material: {fileID: 2100000, guid: 1b72cdbd5398df841a66b698dc4357c4, type: 2}
+    - parts:
+      - mesh: {fileID: 4300000, guid: 5472a812e515de44a8e948e36b4f0922, type: 2}
+        material: {fileID: 2100000, guid: 1b72cdbd5398df841a66b698dc4357c4, type: 2}
+    - parts:
+      - mesh: {fileID: 4300000, guid: c2f6d4c7dc4f18c4dbb675158429b6fa, type: 2}
+        material: {fileID: 2100000, guid: 1b72cdbd5398df841a66b698dc4357c4, type: 2}
+    impostor:
+      mesh: {fileID: 0}
+      material: {fileID: 0}
+  - id: shrub_01
+    height: 1.1
+    lods:
+    - parts:
+      - mesh: {fileID: 4300000, guid: dc37aca0f7c0bd04a8e74d6d85c170d0, type: 2}
+        material: {fileID: 2100000, guid: 9ba591c39bbbd024296e3000f1484a23, type: 2}
+    - parts:
+      - mesh: {fileID: 4300000, guid: 3ea8bf2dd2f69c34abf256575c9957ec, type: 2}
+        material: {fileID: 2100000, guid: 9ba591c39bbbd024296e3000f1484a23, type: 2}
+    - parts:
+      - mesh: {fileID: 4300000, guid: d73d5944019cc0842acfa96df10b10b4, type: 2}
+        material: {fileID: 2100000, guid: 9ba591c39bbbd024296e3000f1484a23, type: 2}
+    impostor:
+      mesh: {fileID: 0}
+      material: {fileID: 0}
+  - id: wooden_crate_01
+    height: 0.8
+    lods:
+    - parts:
+      - mesh: {fileID: 4300000, guid: 3b4c5ff2a300bb441b276d14f333bcfa, type: 2}
+        material: {fileID: 2100000, guid: fa14c1c77e5f2b445aef77b8a4b5d0ae, type: 2}
+    - parts:
+      - mesh: {fileID: 4300000, guid: d36b61bb21515cc48bee080b1aaee2fb, type: 2}
+        material: {fileID: 2100000, guid: fa14c1c77e5f2b445aef77b8a4b5d0ae, type: 2}
+    - parts:
+      - mesh: {fileID: 4300000, guid: 3052c320169d4ea4ba01c8771e9f0533, type: 2}
+        material: {fileID: 2100000, guid: fa14c1c77e5f2b445aef77b8a4b5d0ae, type: 2}
+    impostor:
+      mesh: {fileID: 0}
+      material: {fileID: 0}
+  sky: {fileID: 2800000, guid: d11e7de427284f640932dacc63470cdf, type: 3}
+  reflection: {fileID: 8900000, guid: c9f2bb5ad5343e341b8c38adaa1aeb68, type: 3}
+  postProcessing: {fileID: 11400000, guid: d82512f9c8e5d4a4d938b575d47f88d4, type: 2}

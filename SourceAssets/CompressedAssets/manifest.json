@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "path": "Assets/ThirdParty/GithubCharacters/HuTao/Prepared/Mesh-0.asset",
+      "archive": "SourceAssets/CompressedAssets/HuTao-Mesh-0.asset.gz",
+      "size": 180376519,
+      "sha256": "dc9faa7df04a63d223281dc567843261f430ca8a41b85edfd7c77f25c73fd9a8"
+    }
+  ]
+}

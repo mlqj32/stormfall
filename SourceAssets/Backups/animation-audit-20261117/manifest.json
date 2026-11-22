@@ -1,0 +1,84 @@
+{
+  "reason": "2026-11-17 explicit user request to audit and undo residual TOY animation changes in main. Six unreferenced TOY clips removed from Assets; no runtime source or installed build changed.",
+  "originalSync": "network-20261107-152608",
+  "files": [
+    {
+      "path": "Assets/Art/ToyAnimations/CrouchIdle.anim",
+      "before": null,
+      "after": "92eb1439c28e99a995d39dbd9dd7ece9e08ac08641937fc055ddd50df18e735f",
+      "new": true
+    },
+    {
+      "path": "Assets/Art/ToyAnimations/CrouchIdle.anim.meta",
+      "before": null,
+      "after": "b8ba85082bb9d282243ef8bd1f1a839c685b9c266885ecbb5954746e4af94226",
+      "new": true
+    },
+    {
+      "path": "Assets/Art/ToyAnimations/CrouchWalk.anim",
+      "before": null,
+      "after": "62404c672cc2b302aec53d5fe88b0a0cfcac46de8d392568e1a6009dca1bbd97",
+      "new": true
+    },
+    {
+      "path": "Assets/Art/ToyAnimations/CrouchWalk.anim.meta",
+      "before": null,
+      "after": "1c2df1a906b08e6406c8f3b137e5e555978ce0e3ae555c07d40ad99f037a381f",
+      "new": true
+    },
+    {
+      "path": "Assets/Art/ToyAnimations/Idle.anim",
+      "before": null,
+      "after": "d79439050e6a8c9bd579f6faa36569256e1fcf983ad9be6b23d74176edcc0a93",
+      "new": true
+    },
+    {
+      "path": "Assets/Art/ToyAnimations/Idle.anim.meta",
+      "before": null,
+      "after": "12b8feba82c58a48046ad56c91a8a6a77fae37c4c821c340450240189376e1d6",
+      "new": true
+    },
+    {
+      "path": "Assets/Art/ToyAnimations/Jog.anim",
+      "before": null,
+      "after": "9b61581d429288aedeb9df76fc324790afe1b7f1d94cf6f2bcebe49030ad5c44",
+      "new": true
+    },
+    {
+      "path": "Assets/Art/ToyAnimations/Jog.anim.meta",
+      "before": null,
+      "after": "3196e89af0609c02f15762fe001f5c8a2cb88d6548a21613208f77de2cb9db17",
+      "new": true
+    },
+    {
+      "path": "Assets/Art/ToyAnimations/Run.anim",
+      "before": null,
+      "after": "6f9c0ee2ec9feeacca2f231e6230013995431ce95e8b82ae8068186089ab0681",
+      "new": true
+    },
+    {
+      "path": "Assets/Art/ToyAnimations/Run.anim.meta",
+      "before": null,
+      "after": "6f57f499464b4822fcd22993ad84cd4c9e368e144025214d4ef2b7e337fc7cbd",
+      "new": true
+    },
+    {
+      "path": "Assets/Art/ToyAnimations/Walk.anim",
+      "before": null,
+      "after": "1d67102e3863d401f60109b3a9f9e02438979a117abea56ea6c15f5374185228",
+      "new": true
+    },
+    {
+      "path": "Assets/Art/ToyAnimations/Walk.anim.meta",
+      "before": null,
+      "after": "bebbffdcb32bf739752af798bbe8894e37b2c4d3e325e98d208aedbbad8f7c2a",
+      "new": true
+    },
+    {
+      "path": "Assets/Art/ToyAnimations.meta",
+      "before": null,
+      "after": "2eb2e402f9f5d36cdaa6ac6eec8e13dbce6659394fd2b498bcac768958d77105",
+      "new": true
+    }
+  ]
+}

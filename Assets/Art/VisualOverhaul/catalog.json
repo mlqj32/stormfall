@@ -1,0 +1,87 @@
+{
+  "textures": [
+    {
+      "id": "grass_ground",
+      "meters": 3,
+      "resolution": 2048
+    },
+    {
+      "id": "leafy_grass",
+      "meters": 2,
+      "resolution": 2048
+    },
+    {
+      "id": "forest_floor",
+      "meters": 3,
+      "resolution": 2048
+    },
+    {
+      "id": "dry_ground_rocks",
+      "meters": 4,
+      "resolution": 2048
+    },
+    {
+      "id": "coast_sand_01",
+      "meters": 4,
+      "resolution": 2048
+    },
+    {
+      "id": "rock_face_03",
+      "meters": 3,
+      "resolution": 2048
+    },
+    {
+      "id": "red_brick",
+      "meters": 2.4,
+      "resolution": 4096
+    },
+    {
+      "id": "worn_plaster_wall",
+      "meters": 3,
+      "resolution": 4096
+    },
+    {
+      "id": "clay_roof_tiles",
+      "meters": 2,
+      "resolution": 4096
+    },
+    {
+      "id": "weathered_brown_planks",
+      "meters": 2,
+      "resolution": 4096
+    },
+    {
+      "id": "bark_brown_02",
+      "meters": 2,
+      "resolution": 2048
+    },
+    {
+      "id": "asphalt_02",
+      "meters": 4,
+      "resolution": 2048
+    }
+  ],
+  "models": [
+    {
+      "id": "island_tree_01"
+    },
+    {
+      "id": "island_tree_02"
+    },
+    {
+      "id": "quiver_tree_01"
+    },
+    {
+      "id": "grass_medium_01"
+    },
+    {
+      "id": "fern_02"
+    },
+    {
+      "id": "shrub_01"
+    },
+    {
+      "id": "wooden_crate_01"
+    }
+  ]
+}

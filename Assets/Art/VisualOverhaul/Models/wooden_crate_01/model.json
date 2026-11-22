@@ -1,0 +1,43 @@
+{
+  "id": "wooden_crate_01",
+  "height": 0.8,
+  "materials": [
+    {
+      "stem": "material_0",
+      "name": "wooden_crate_01",
+      "cutout": false
+    }
+  ],
+  "lods": [
+    {
+      "parts": [
+        {
+          "file": "lod0_part0.bytes",
+          "material": 0,
+          "vertices": 596,
+          "triangles": 692
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "file": "lod1_part0.bytes",
+          "material": 0,
+          "vertices": 336,
+          "triangles": 320
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "file": "lod2_part0.bytes",
+          "material": 0,
+          "vertices": 174,
+          "triangles": 120
+        }
+      ]
+    }
+  ]
+}

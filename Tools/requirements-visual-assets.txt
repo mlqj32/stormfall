@@ -1,0 +1,4 @@
+numpy==2.5.4
+Pillow==13.0.0
+requests==2.34.2
+meshoptimizer==0.2.30a0

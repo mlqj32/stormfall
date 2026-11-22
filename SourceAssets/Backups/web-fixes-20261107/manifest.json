@@ -1,0 +1,102 @@
+[
+  {
+    "path": "Assets/Scripts/IslandWorld.cs",
+    "before": "418d94b8e1077371225f7358f3295ec799415d50f31df2267fbf21e2777cd01c",
+    "after": "b60b713f0caf17622f4e4148a98ba06633d92f12fb82d22f2b3a58b73236825f"
+  },
+  {
+    "path": "Assets/Scripts/IslandWorld.cs.meta",
+    "before": "6429a5c54a73c74bc05964ff3ebdc21cb4b67fb7ade3a96dce00778a6a9ccdb2",
+    "after": "6429a5c54a73c74bc05964ff3ebdc21cb4b67fb7ade3a96dce00778a6a9ccdb2"
+  },
+  {
+    "path": "Assets/Scripts/MenuMapLoader.cs",
+    "before": "9b96a01b0f1ed06846a2f3595a1dcbe7a8188e61987b62f6863f6747d658d0ee",
+    "after": "ff598f204b587b30b1f0bbd2d10892db81e8caab39c5ecb204d445089d9a88bd"
+  },
+  {
+    "path": "Assets/Scripts/MenuMapLoader.cs.meta",
+    "before": "dc357ca4846ea47d52a339c2e7d20209be00b50e3bfaaa0ecd29f6c0638cd724",
+    "after": "dc357ca4846ea47d52a339c2e7d20209be00b50e3bfaaa0ecd29f6c0638cd724"
+  },
+  {
+    "path": "Assets/Scripts/MenuStartup.cs",
+    "before": "97d36d2f8270baad8e4d9f6a146dc06ad10cd5ee492862eb02ed34601993576f",
+    "after": "416f9e337aa11ea777659d3edef799d5537183b90c395421b7e237165494fe59"
+  },
+  {
+    "path": "Assets/Scripts/MenuStartup.cs.meta",
+    "before": "2ee8a9a459d48a44bfe33523459e27fdf3afe1f4dca703ba5344ded15a4fa478",
+    "after": "2ee8a9a459d48a44bfe33523459e27fdf3afe1f4dca703ba5344ded15a4fa478"
+  },
+  {
+    "path": "Assets/Scripts/MenuArenaPreview.cs",
+    "before": "07f40e2e55d42014b5d473071f1b7ba073deae4d3c07c8da0336cc2f8b7a6aec",
+    "after": "96f19d3c3bbdf44bef03a840dcc1c2533f4bd29fb48527ba556130bfb2e7cfad"
+  },
+  {
+    "path": "Assets/Scripts/MenuArenaPreview.cs.meta",
+    "before": "54391d63f9af5d2902de9707bcd1a14972380a101395bc70a4244352954f44fe",
+    "after": "54391d63f9af5d2902de9707bcd1a14972380a101395bc70a4244352954f44fe"
+  },
+  {
+    "path": "Assets/Scripts/StormHUD.cs",
+    "before": "a93f5cdfbc1c47bb466f610d1898e66726182a02828aa76be83bc66ed631efd3",
+    "after": "baeb829d1ea2d280a0509213b7b9fcba16e6518e0410863cee19d39b83fa40c3"
+  },
+  {
+    "path": "Assets/Scripts/StormHUD.cs.meta",
+    "before": "894b4b2d27c66bd964b40d3ebfed6aa727b3934c1f6c94929306df452e515a44",
+    "after": "894b4b2d27c66bd964b40d3ebfed6aa727b3934c1f6c94929306df452e515a44"
+  },
+  {
+    "path": "Assets/Scripts/GameExit.cs",
+    "before": null,
+    "after": "882d4b316692efa671639ebd734b19c1a533d112dc643f749856bc64e091be89"
+  },
+  {
+    "path": "Assets/Scripts/GameExit.cs.meta",
+    "before": null,
+    "after": "27d0bf90a59cf779956e213f7a51d937eda176ae7a0f2796d16824ce2e3bda12"
+  },
+  {
+    "path": "Assets/Scripts/StartupMapsValidation.cs",
+    "before": null,
+    "after": "cdb636bc54000d5b4e27b5b3dab273a15d6a99730220339f7339ef84950dc08b"
+  },
+  {
+    "path": "Assets/Scripts/StartupMapsValidation.cs.meta",
+    "before": null,
+    "after": "f981d47f914e818889514c33f7d3dbd24df70547b1aa505ea88d78b138238ae6"
+  },
+  {
+    "path": "Assets/Scripts/TeamArena.cs",
+    "before": "80eb2f7a9098f91afcefea8d0d90a567cf35928bf0f87f041e5c6333b6d8a9ab",
+    "after": "cdb080a6bb6d01e4d23d5716c587a9bff22c6880ee9112c63fee6c742229ccf4"
+  },
+  {
+    "path": "Assets/Scripts/TeamArena.cs.meta",
+    "before": "cb8a6d244a1a1cc8076a0147015b0ca04ee936f85e8edcd18d1ce7f2ce888c87",
+    "after": "cb8a6d244a1a1cc8076a0147015b0ca04ee936f85e8edcd18d1ce7f2ce888c87"
+  },
+  {
+    "path": "Assets/Scripts/ArenaLayout.cs",
+    "before": "21b135d31a79af6875fb42a51327a67df1fa90e71f91eb51c11322f39f0ed31b",
+    "after": "13662a404f35a1fb11ebe8a65a4ffe76fd391ccf9636078b00b3b7d370669db8"
+  },
+  {
+    "path": "Assets/Scripts/ArenaLayout.cs.meta",
+    "before": "621e16b4a1b21bf130fea99c9bb16fb2645c0798ce69ff6a346bbb21a6ec61f7",
+    "after": "621e16b4a1b21bf130fea99c9bb16fb2645c0798ce69ff6a346bbb21a6ec61f7"
+  },
+  {
+    "path": "Assets/Resources/Toy/NotoSansSC.ttf",
+    "before": "cd5384692f91bb2fef3a943a7e995e6cdfae93ff7ca4a191a9bb5cc4df8dfdf0",
+    "after": "cf858ddeb7afcfae2e7edc9c71af82238898540e48d13faeee9ab64f32fee7e2"
+  },
+  {
+    "path": "Tools/Invoke-MemoryGuardedPlayer.ps1",
+    "before": "f5c48b383ddb4fbb9b36c8ede48e0bd5133617a33e8f786a679456c6c0464271",
+    "after": "c9bae0e65525a278a4a1d797193d9c24c014eaf1d5de3cd84731ff8590934037"
+  }
+]

@@ -1,0 +1,326 @@
+[
+  {
+    "path": "Assets/Scripts/StormGame.cs",
+    "before": "be91722b3d08a12827ce274ea8e13e24aa2692aa0d924e0d7d98ad3e4b39d0e6",
+    "after": "33909cf457265817a1c50525f4c067e1370bf5f87846ac35ef94e7d6aafcd157",
+    "new": false
+  },
+  {
+    "path": "Assets/Scripts/Combatant.cs",
+    "before": "d940ce70b2b67cfe2789e8f1bd5486a14b5e3aa24d017d87ff51861af395807c",
+    "after": "9dade34745298ee6a0a58c23b31bef7124ccd2997fced53e4cab7254f8a7a23d",
+    "new": false
+  },
+  {
+    "path": "Assets/Scripts/PlayerAgent.cs",
+    "before": "d8eb7e1693f1aecce6daf0cd13c1961a754f69043e725b76164333095d465834",
+    "after": "123a87f958c530189a0de04393362c8dad12931a4b62c043d9f07bbdf197ad3a",
+    "new": false
+  },
+  {
+    "path": "Assets/Scripts/AirborneDeployment.cs",
+    "before": "4b1a195e2dcb1ffb7da6000d458d8053cfc19b9fadf06ce29532b444afc10d16",
+    "after": "5e002cce9d07b361dc4b2ef912281786d2fef9af1a56604164965ca8bc778734",
+    "new": false
+  },
+  {
+    "path": "Assets/Scripts/BotAgent.cs",
+    "before": "9dba393ce1b9094658bfab3baa02c95b02e86c938195ae54614161b86c271a72",
+    "after": "11e264f041d5fc6d682ca43e0803c02b980421bb6d6f8dda2c2b0eb152bc4e6b",
+    "new": false
+  },
+  {
+    "path": "Assets/Scripts/TeamArena.cs",
+    "before": "182e0028ab0a6b026b5da5f2e6c8d0c85ef1b373957aead625b8c50d0c765f17",
+    "after": "80eb2f7a9098f91afcefea8d0d90a567cf35928bf0f87f041e5c6333b6d8a9ab",
+    "new": false
+  },
+  {
+    "path": "Assets/Scripts/RoverVehicle.cs",
+    "before": "b263b74c8530900559f2fcf14e0ed6839ed76061d12509293a5ca47640a0e286",
+    "after": "2d9363de889a2721fa33bd837b934e70ca6e85a74946b9964be99b598cb5992c",
+    "new": false
+  },
+  {
+    "path": "Assets/Scripts/WeaponInventory.cs",
+    "before": "30b9c1134331da1b4d2005a0dbc46bed0c04054b74e2af22313d30e04bf7510a",
+    "after": "2f421f99712cdbc9ca2a87cc372e600b20bed0363c131c4d09f84b3ac4707baf",
+    "new": false
+  },
+  {
+    "path": "Assets/Scripts/AuthoredLocomotion.cs",
+    "before": "b1e758fa8dbf0eaa27be38e445c4dee41bd3565b140bacdbf6ca20d6f3960c81",
+    "after": "17138a8509aee6f78ea0407da8e0cdcd0fa4652c0bca2e3b26af170ce60ea651",
+    "new": false
+  },
+  {
+    "path": "Assets/Scripts/LocomotionClipSet.cs",
+    "before": "c47b23dd10bf7999273d8c160f77f238433a1a26043066970dc8b367ee4e0b55",
+    "after": "b7f3f4af2e5d419aaecd2dba5e07e84aeb612ceaf7a117baed5df6ee53f94baf",
+    "new": false
+  },
+  {
+    "path": "Assets/Scripts/FemaleCharacterRig.cs",
+    "before": "7d78bbcabd32609e5634dfe00babe1c8d66a86d12b6eec4a283f30d5c0634bb4",
+    "after": "4bdb11b780885a81ea4c9225f4f54a69c4407b039be6bc068abaeca1a120b8d9",
+    "new": false
+  },
+  {
+    "path": "Assets/Scripts/Networking/LobbyProtocol.cs",
+    "before": null,
+    "after": "314f1ced858fa685cf42742e518ca2dd85ed36d5a1114d205842241e6ad84579",
+    "new": true
+  },
+  {
+    "path": "Assets/Scripts/Networking/LobbyProtocol.cs.meta",
+    "before": null,
+    "after": "8700f37013807011f1ce2f635f9b2c4336cd1a66742a0a069f3c4acd9646d502",
+    "new": true
+  },
+  {
+    "path": "Assets/Scripts/Networking/LobbyTransport.cs",
+    "before": null,
+    "after": "65bbae12764cbba7d838c2850a8af97ca8f677c24ab23c29e0c341a946422bf6",
+    "new": true
+  },
+  {
+    "path": "Assets/Scripts/Networking/LobbyTransport.cs.meta",
+    "before": null,
+    "after": "ecf3a9fb15383cb8a453fa968c03730735c349fc9f5b546e4ce2cd470616465f",
+    "new": true
+  },
+  {
+    "path": "Assets/Scripts/Networking/NetworkAcceptance.cs",
+    "before": null,
+    "after": "960ee14c6054b129d6fd702aecb06750476025c0ebdb8dcedf2bb16693087d3e",
+    "new": true
+  },
+  {
+    "path": "Assets/Scripts/Networking/NetworkAcceptance.cs.meta",
+    "before": null,
+    "after": "aa695a521ddd21d432d368ba8a25f90a889171b82a9acdb0db266769b6b66423",
+    "new": true
+  },
+  {
+    "path": "Assets/Scripts/Networking/NetworkActorProxy.cs",
+    "before": null,
+    "after": "1d1035e25e0e5480c92b3fd536a8053aae0e1922d8254e3004b069350b861fca",
+    "new": true
+  },
+  {
+    "path": "Assets/Scripts/Networking/NetworkActorProxy.cs.meta",
+    "before": null,
+    "after": "80350af67f1ee8123f771716d7d2a455a269dd273cb334276da5bda4ec9c4b65",
+    "new": true
+  },
+  {
+    "path": "Assets/Scripts/Networking/NetworkInput.cs",
+    "before": null,
+    "after": "f55101d503f06d4def31e8223a68e6cc0627718e9c1f5eab36c3ef970e83ba7b",
+    "new": true
+  },
+  {
+    "path": "Assets/Scripts/Networking/NetworkInput.cs.meta",
+    "before": null,
+    "after": "e5d2fd226d45efe4357e278ca8e74059d1962c6a77fdb0628c50712e88360e87",
+    "new": true
+  },
+  {
+    "path": "Assets/Scripts/Networking/NetworkLobbyUI.cs",
+    "before": null,
+    "after": "9e445d6d786d227c704c0c8f4b2a27ffd1b7b3ad7b367ff14c920402fff5422a",
+    "new": true
+  },
+  {
+    "path": "Assets/Scripts/Networking/NetworkLobbyUI.cs.meta",
+    "before": null,
+    "after": "e6c885fa253e6631c7b17dca0781e40e296f60b9ae9faf10d455c0b79acafb46",
+    "new": true
+  },
+  {
+    "path": "Assets/Scripts/Networking/NetworkSession.cs",
+    "before": null,
+    "after": "3e3259860fee983b7ee7aa45f0d251b9e0df238e867f4c2dff129d648a8c8e10",
+    "new": true
+  },
+  {
+    "path": "Assets/Scripts/Networking/NetworkSession.cs.meta",
+    "before": null,
+    "after": "0f3e6ef6e8c8d4e0009042868e653b09942ffd0e8f0c89d276f869d3741eaa1f",
+    "new": true
+  },
+  {
+    "path": "Assets/Scripts/Networking/PlayerNetworkState.cs",
+    "before": null,
+    "after": "fd097d6c4076f93e84bbb90a9e7ca744f18c00d4284639e566947d64c0f18cb3",
+    "new": true
+  },
+  {
+    "path": "Assets/Scripts/Networking/PlayerNetworkState.cs.meta",
+    "before": null,
+    "after": "4f32402fec92dfc929b80458c159b205136d576afb15af9818917e32a0da7c4f",
+    "new": true
+  },
+  {
+    "path": "Assets/Art/ToyAnimations/CrouchIdle.anim",
+    "before": null,
+    "after": "92eb1439c28e99a995d39dbd9dd7ece9e08ac08641937fc055ddd50df18e735f",
+    "new": true
+  },
+  {
+    "path": "Assets/Art/ToyAnimations/CrouchIdle.anim.meta",
+    "before": null,
+    "after": "b8ba85082bb9d282243ef8bd1f1a839c685b9c266885ecbb5954746e4af94226",
+    "new": true
+  },
+  {
+    "path": "Assets/Art/ToyAnimations/CrouchWalk.anim",
+    "before": null,
+    "after": "62404c672cc2b302aec53d5fe88b0a0cfcac46de8d392568e1a6009dca1bbd97",
+    "new": true
+  },
+  {
+    "path": "Assets/Art/ToyAnimations/CrouchWalk.anim.meta",
+    "before": null,
+    "after": "1c2df1a906b08e6406c8f3b137e5e555978ce0e3ae555c07d40ad99f037a381f",
+    "new": true
+  },
+  {
+    "path": "Assets/Art/ToyAnimations/Idle.anim",
+    "before": null,
+    "after": "d79439050e6a8c9bd579f6faa36569256e1fcf983ad9be6b23d74176edcc0a93",
+    "new": true
+  },
+  {
+    "path": "Assets/Art/ToyAnimations/Idle.anim.meta",
+    "before": null,
+    "after": "12b8feba82c58a48046ad56c91a8a6a77fae37c4c821c340450240189376e1d6",
+    "new": true
+  },
+  {
+    "path": "Assets/Art/ToyAnimations/Jog.anim",
+    "before": null,
+    "after": "9b61581d429288aedeb9df76fc324790afe1b7f1d94cf6f2bcebe49030ad5c44",
+    "new": true
+  },
+  {
+    "path": "Assets/Art/ToyAnimations/Jog.anim.meta",
+    "before": null,
+    "after": "3196e89af0609c02f15762fe001f5c8a2cb88d6548a21613208f77de2cb9db17",
+    "new": true
+  },
+  {
+    "path": "Assets/Art/ToyAnimations/Run.anim",
+    "before": null,
+    "after": "6f9c0ee2ec9feeacca2f231e6230013995431ce95e8b82ae8068186089ab0681",
+    "new": true
+  },
+  {
+    "path": "Assets/Art/ToyAnimations/Run.anim.meta",
+    "before": null,
+    "after": "6f57f499464b4822fcd22993ad84cd4c9e368e144025214d4ef2b7e337fc7cbd",
+    "new": true
+  },
+  {
+    "path": "Assets/Art/ToyAnimations/Walk.anim",
+    "before": null,
+    "after": "1d67102e3863d401f60109b3a9f9e02438979a117abea56ea6c15f5374185228",
+    "new": true
+  },
+  {
+    "path": "Assets/Art/ToyAnimations/Walk.anim.meta",
+    "before": null,
+    "after": "bebbffdcb32bf739752af798bbe8894e37b2c4d3e325e98d208aedbbad8f7c2a",
+    "new": true
+  },
+  {
+    "path": "Assets/Resources/Toy/NotoSansSC.ttf",
+    "before": null,
+    "after": "cd5384692f91bb2fef3a943a7e995e6cdfae93ff7ca4a191a9bb5cc4df8dfdf0",
+    "new": true
+  },
+  {
+    "path": "Assets/Resources/Toy/NotoSansSC.ttf.meta",
+    "before": null,
+    "after": "8adb4bcad8fc8f1d5c4ee17163d683eb41d1c79b6744f1e34fe69e9518e23787",
+    "new": true
+  },
+  {
+    "path": "Assets/Scripts/Networking.meta",
+    "before": null,
+    "after": "7ce46542cd04cf01ecd8b1ce16a7a64965286c371e9c8385377d061a7eb89efa",
+    "new": true
+  },
+  {
+    "path": "Assets/Art/ToyAnimations.meta",
+    "before": null,
+    "after": "2eb2e402f9f5d36cdaa6ac6eec8e13dbce6659394fd2b498bcac768958d77105",
+    "new": true
+  },
+  {
+    "path": "Assets/Resources/Toy.meta",
+    "before": null,
+    "after": "ec7379a24c3ae94a65081cd164b83ece3e97badaa7ab1ba0d09ae4fa1cc3d770",
+    "new": true
+  },
+  {
+    "path": "Assets/Resources/Stormfall/Locomotion.asset",
+    "before": "2201998fecbd2c93cf9a6aa536ff04639baaac5536dc04c522549e4aa2a40e05",
+    "after": "2bbda269e96bc13fa218e325e1c4f27b6f5fe98c43b210a602b4ecae566b8639",
+    "new": false
+  },
+  {
+    "path": "Server/server.mjs",
+    "before": null,
+    "after": "1349dc30b6b947b368c90b58967f7aef917daacf097c53a7958c1cac44f08e3f",
+    "new": true
+  },
+  {
+    "path": "Server/package.json",
+    "before": null,
+    "after": "a9134aa7dc77ca5565fbf64ce9f11bbc8b5cc7d712c2f8e4b0a4c96703397524",
+    "new": true
+  },
+  {
+    "path": "Server/package-lock.json",
+    "before": null,
+    "after": "0613992d1f4f640bc0f62ff30f4a557de7dfb8bd8510da4ae02be31a1b838ecf",
+    "new": true
+  },
+  {
+    "path": "Server/.gitignore",
+    "before": null,
+    "after": "e3e1f38fc29a08f8095eecfa53e2ab766e3d82300372edd1832a7d911a19c797",
+    "new": true
+  },
+  {
+    "path": "Server/server.test.mjs",
+    "before": null,
+    "after": "aa12c9d9ac7efdd789f96b2ada992fbde37ca78f99ce72a2df8366136a175701",
+    "new": true
+  },
+  {
+    "path": "Server/Dockerfile",
+    "before": null,
+    "after": "c816277c369c8abee602824439cd663dd061c3d5fe2f8c8042830090489aa84b",
+    "new": true
+  },
+  {
+    "path": "Server/.dockerignore",
+    "before": null,
+    "after": "5c037207af5e5cab90455c4740bd4f47ea56681be129ee53de09bce9424b4a5a",
+    "new": true
+  },
+  {
+    "path": "Docs/NETWORKING.md",
+    "before": null,
+    "after": "7c5e38741e216d62d71680e5417c829696e993909d467f54210cd884d18521da",
+    "new": true
+  },
+  {
+    "path": "Tools/Start-LanLobby.ps1",
+    "before": null,
+    "after": "f7f2c78d621e5bf40416d58965e21d6cfd28c630805463cd64ce77b49cd479b7",
+    "new": true
+  }
+]

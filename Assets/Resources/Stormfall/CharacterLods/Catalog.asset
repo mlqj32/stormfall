@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee370a4a25ce2f447a4fa13c29c8e204, type: 3}
+  m_Name: Catalog
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterLodCatalog
+  entries:
+  - source: {fileID: 4300000, guid: b2175b004085cb2409e67b27637df53a, type: 2}
+    medium: {fileID: 4300000, guid: de5c126e8bad99e4f8f2dbc716d327d9, type: 2}
+    far: {fileID: 4300000, guid: e779530c78c6e9949b3c6a2b3cf68977, type: 2}
+    hairIndices: {fileID: 0}
+  - source: {fileID: 4300000, guid: 75a7c25a1a50ecc479d968f2bab5a2e8, type: 2}
+    medium: {fileID: 4300000, guid: 8a192903f2260cb4399ab1bb6b960c8a, type: 2}
+    far: {fileID: 4300000, guid: 98cfd5c7ac3b16142b803aca4d1561f4, type: 2}
+    hairIndices: {fileID: 0}
+  - source: {fileID: 4300000, guid: bf310b5443237ae449446c8640b22604, type: 2}
+    medium: {fileID: 4300000, guid: 266ad0edeabe4a94f8e7c92939fcc4f3, type: 2}
+    far: {fileID: 4300000, guid: 595956f1e0d332742860d7cb92c10225, type: 2}
+    hairIndices: {fileID: 0}
+  - source: {fileID: 4300000, guid: 024ab100a9a5e3e489b15e261ef2be19, type: 2}
+    medium: {fileID: 4300000, guid: 8317707c82193164296bf4af5d8e48c3, type: 2}
+    far: {fileID: 4300000, guid: c7f951bf90e622e46a31adce79bc82bd, type: 2}
+    hairIndices: {fileID: 0}
+  - source: {fileID: 4300000, guid: 6b430d92f3e90de47846fcda37765e63, type: 2}
+    medium: {fileID: 4300000, guid: 5b6612a8688291c41a28b212bb865dce, type: 2}
+    far: {fileID: 4300000, guid: 7ff70de226030934f91a553b8ee543cb, type: 2}
+    hairIndices: {fileID: 0}
+  - source: {fileID: 4300000, guid: c375cdf66d90b4b40a92f464a0dacfec, type: 2}
+    medium: {fileID: 4300000, guid: 57bb0927ffef3cb4bab8af3b102a7be2, type: 2}
+    far: {fileID: 4300000, guid: c4ae98b0eb5514d41bce1273882ac332, type: 2}
+    hairIndices: {fileID: 0}
+  - source: {fileID: 4300000, guid: 0715045af04a4664b97273ba708004c9, type: 2}
+    medium: {fileID: 4300000, guid: 9964a178a0fd34e479a90e45b298cef3, type: 2}
+    far: {fileID: 4300000, guid: f478dc04f17a9a142b0f1ecaaaf5b99d, type: 2}
+    hairIndices: {fileID: 0}
+  - source: {fileID: 4300000, guid: db3e73a4d3b7e7043936911c2a4a610f, type: 2}
+    medium: {fileID: 4300000, guid: 9676814b3f6ec82449a7a884b03e0661, type: 2}
+    far: {fileID: 4300000, guid: bf669fef56524c74fb62fc33abdc3794, type: 2}
+    hairIndices: {fileID: 0}
+  - source: {fileID: 4300000, guid: 096239dc82e83f7419dacd809215f82e, type: 2}
+    medium: {fileID: 4300000, guid: f95d52e568724284c9ea3883eaefb269, type: 2}
+    far: {fileID: 4300000, guid: cd512f3674351224385f6a71051cf427, type: 2}
+    hairIndices: {fileID: 0}
+  - source: {fileID: 4300000, guid: ff23ed7e3b763b4458c564bfce53e4bf, type: 2}
+    medium: {fileID: 4300000, guid: 55ee0302a7299474d9ce76a3775bb726, type: 2}
+    far: {fileID: 4300000, guid: d429011b80dc0184ca6522ffc9b5ed9e, type: 2}
+    hairIndices: {fileID: 0}
+  - source: {fileID: 4300000, guid: f7893370e1c7ebe48b43980d13776ac3, type: 2}
+    medium: {fileID: 4300000, guid: 79f2dd4f99a5ab0469e5e9d60260dbb6, type: 2}
+    far: {fileID: 4300000, guid: 74f58673013bb7e43930bce536313052, type: 2}
+    hairIndices: {fileID: 0}
+  - source: {fileID: 4300000, guid: 5f4bae2913b948547b6b63dc820dbe0d, type: 2}
+    medium: {fileID: 4300000, guid: 979ceb0d07baf594a82b4ece44cea4b9, type: 2}
+    far: {fileID: 4300000, guid: 861e6f8267ea2a14aa2bface17eaf039, type: 2}
+    hairIndices: {fileID: 0}
+  - source: {fileID: 4300000, guid: 0c94e9d6d8aa30a43a7de078155637da, type: 2}
+    medium: {fileID: 4300000, guid: 20111eb0a3d2b8146b11d7c3d443af6d, type: 2}
+    far: {fileID: 4300000, guid: d310e4539fb4e1b43b2d9f51dc923e3b, type: 2}
+    hairIndices: {fileID: 0}
+  - source: {fileID: 4300000, guid: 619e15a49d9d81e4f9fdcc64a3b583de, type: 2}
+    medium: {fileID: 4300000, guid: 45f6dd9d6daa9fa4ba8751c266f6754a, type: 2}
+    far: {fileID: 4300000, guid: e3ee8c7409854ad4a9f15cb1eb151701, type: 2}
+    hairIndices: {fileID: 0}
+  - source: {fileID: 4300000, guid: d14b96b5338e43e428ed5832f4945464, type: 2}
+    medium: {fileID: 4300000, guid: 84bb9e89fda27f443b19427002c765a2, type: 2}
+    far: {fileID: 4300000, guid: 42ce45ff26082884691096cd3cb39f10, type: 2}
+    hairIndices: {fileID: 0}
+  - source: {fileID: 4300000, guid: 6278161f9f42a684598df1101b8402fd, type: 2}
+    medium: {fileID: 4300000, guid: 979d70cfeede3854386f7f70a6f84cb7, type: 2}
+    far: {fileID: 4300000, guid: adfe4509e2cb9984c9ee3d951f513658, type: 2}
+    hairIndices: {fileID: 0}
+  hairCoveragePreserved: 0

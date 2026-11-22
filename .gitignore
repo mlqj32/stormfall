@@ -1,0 +1,15 @@
+/Library/
+/Temp/
+/Obj/
+/Logs/
+/Builds/
+/Validation/
+/UserSettings/
+.zcode/
+_zcode_tmp/
+*.csproj
+*.sln
+*.pidb
+*.suo
+*.user
+/Assets/ThirdParty/GithubCharacters/HuTao/Prepared/Mesh-0.asset

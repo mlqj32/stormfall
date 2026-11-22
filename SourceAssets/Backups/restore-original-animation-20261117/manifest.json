@@ -1,0 +1,26 @@
+[
+  {
+    "path": "Assets/Scripts/AuthoredLocomotion.cs",
+    "before": "fc381536b2cac2415bc9008d394e2e4872e83a89a06c1ee2f592ac4d41d073ff",
+    "restored": "b1e758fa8dbf0eaa27be38e445c4dee41bd3565b140bacdbf6ca20d6f3960c81",
+    "source": "SourceAssets\\Backups\\network-20261107-152608\\Assets\\Scripts\\AuthoredLocomotion.cs"
+  },
+  {
+    "path": "Assets/Scripts/LocomotionClipSet.cs",
+    "before": "b7f3f4af2e5d419aaecd2dba5e07e84aeb612ceaf7a117baed5df6ee53f94baf",
+    "restored": "c47b23dd10bf7999273d8c160f77f238433a1a26043066970dc8b367ee4e0b55",
+    "source": "SourceAssets\\Backups\\network-20261107-152608\\Assets\\Scripts\\LocomotionClipSet.cs"
+  },
+  {
+    "path": "Assets/Scripts/FemaleCharacterRig.cs",
+    "before": "ecedfe3c973f5ef69b10a42bf8f9bd5c88f4d95343b6bcd478d392a6ae46296a",
+    "restored": "7d78bbcabd32609e5634dfe00babe1c8d66a86d12b6eec4a283f30d5c0634bb4",
+    "source": "SourceAssets\\Backups\\network-20261107-152608\\Assets\\Scripts\\FemaleCharacterRig.cs"
+  },
+  {
+    "path": "Assets/Resources/Stormfall/Locomotion.asset",
+    "before": "2bbda269e96bc13fa218e325e1c4f27b6f5fe98c43b210a602b4ecae566b8639",
+    "restored": "2201998fecbd2c93cf9a6aa536ff04639baaac5536dc04c522549e4aa2a40e05",
+    "source": "SourceAssets\\Backups\\network-20261107-152608\\Assets\\Resources\\Stormfall\\Locomotion.asset"
+  }
+]

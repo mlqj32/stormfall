@@ -1,0 +1,43 @@
+{
+  "id": "fern_02",
+  "height": 0.65,
+  "materials": [
+    {
+      "stem": "material_0",
+      "name": "fern_02",
+      "cutout": true
+    }
+  ],
+  "lods": [
+    {
+      "parts": [
+        {
+          "file": "lod0_part0.bytes",
+          "material": 0,
+          "vertices": 846,
+          "triangles": 1198
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "file": "lod1_part0.bytes",
+          "material": 0,
+          "vertices": 355,
+          "triangles": 415
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "file": "lod2_part0.bytes",
+          "material": 0,
+          "vertices": 121,
+          "triangles": 141
+        }
+      ]
+    }
+  ]
+}

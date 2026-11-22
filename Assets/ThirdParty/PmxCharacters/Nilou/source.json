@@ -1,0 +1,8841 @@
+{
+  "name": "Nilou",
+  "source": "SourceAssets\\Nilou\\Official\\妮露.pmx",
+  "bones": [
+    {
+      "name": "操作中心",
+      "english": "",
+      "position": [
+        0.0,
+        0.15349681675434113,
+        0.0
+      ],
+      "parent": -1,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 30,
+      "influence": 0.0
+    },
+    {
+      "name": "全ての親",
+      "english": "",
+      "position": [
+        0.0,
+        0.15349681675434113,
+        0.0
+      ],
+      "parent": -1,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 31,
+      "influence": 0.0
+    },
+    {
+      "name": "センター",
+      "english": "",
+      "position": [
+        0.0,
+        8.816325187683105,
+        0.0
+      ],
+      "parent": 1,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 30,
+      "influence": 0.0
+    },
+    {
+      "name": "センター2",
+      "english": "",
+      "position": [
+        0.0,
+        8.816325187683105,
+        0.0
+      ],
+      "parent": 2,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 30,
+      "influence": 0.0
+    },
+    {
+      "name": "グルーブ",
+      "english": "",
+      "position": [
+        0.0,
+        8.816325187683105,
+        0.0
+      ],
+      "parent": 3,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 30,
+      "influence": 0.0
+    },
+    {
+      "name": "グルーブ2",
+      "english": "",
+      "position": [
+        0.0,
+        8.816325187683105,
+        0.0
+      ],
+      "parent": 4,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 30,
+      "influence": 0.0
+    },
+    {
+      "name": "腰",
+      "english": "",
+      "position": [
+        0.0,
+        11.17339038848877,
+        0.2507372498512268
+      ],
+      "parent": 5,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 26,
+      "influence": 0.0
+    },
+    {
+      "name": "下半身",
+      "english": "",
+      "position": [
+        0.0,
+        11.886992454528809,
+        -0.6779861450195312
+      ],
+      "parent": 6,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 26,
+      "influence": 2250.6558326482773
+    },
+    {
+      "name": "上半身",
+      "english": "",
+      "position": [
+        0.0,
+        11.958281517028809,
+        -0.6779861450195312
+      ],
+      "parent": 6,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 405.99999487400055
+    },
+    {
+      "name": "上半身3",
+      "english": "",
+      "position": [
+        2.5191102395183407e-06,
+        12.612649917602539,
+        -0.7593227624893188
+      ],
+      "parent": 8,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 194.66000652313232
+    },
+    {
+      "name": "上半身2",
+      "english": "",
+      "position": [
+        4.184289082331816e-06,
+        13.426087379455566,
+        -0.6561187505722046
+      ],
+      "parent": 9,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 898.0399864912033
+    },
+    {
+      "name": "首",
+      "english": "",
+      "position": [
+        9.35825846681837e-06,
+        15.501501083374023,
+        -0.004881811328232288
+      ],
+      "parent": 10,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 142.86999958753586
+    },
+    {
+      "name": "頭",
+      "english": "",
+      "position": [
+        1.188448368338868e-05,
+        16.428936004638672,
+        -0.13843072950839996
+      ],
+      "parent": 11,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 26,
+      "influence": 5627.078288197517
+    },
+    {
+      "name": "両目",
+      "english": "",
+      "position": [
+        0.0,
+        20.48586654663086,
+        0.0
+      ],
+      "parent": 12,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 26,
+      "influence": 0.0
+    },
+    {
+      "name": "右目",
+      "english": "otB CB A21",
+      "position": [
+        -0.402660995721817,
+        17.088544845581055,
+        -0.7309941053390503
+      ],
+      "parent": 12,
+      "grant": 13,
+      "grantWeight": 0.8999999761581421,
+      "flags": 282,
+      "influence": 110.0
+    },
+    {
+      "name": "左目",
+      "english": "F L A21",
+      "position": [
+        0.402660995721817,
+        17.088544845581055,
+        -0.7309941053390503
+      ],
+      "parent": 12,
+      "grant": 13,
+      "grantWeight": 0.8999999761581421,
+      "flags": 282,
+      "influence": 110.0
+    },
+    {
+      "name": "齿下",
+      "english": " L Thigh",
+      "position": [
+        1.2982542102690786e-05,
+        16.425537109375,
+        -1.2202037572860718
+      ],
+      "parent": 12,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 26,
+      "influence": 78.0
+    },
+    {
+      "name": "齿上",
+      "english": " R Thigh",
+      "position": [
+        1.3210362340032589e-05,
+        16.49982261657715,
+        -1.2204432487487793
+      ],
+      "parent": 12,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 26,
+      "influence": 79.02000105381012
+    },
+    {
+      "name": "左肩P",
+      "english": "shoulderP_L",
+      "position": [
+        0.20674093067646027,
+        15.201933860778809,
+        0.010242599062621593
+      ],
+      "parent": 10,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 26,
+      "influence": 0.0
+    },
+    {
+      "name": "左肩",
+      "english": "",
+      "position": [
+        0.20674093067646027,
+        15.201933860778809,
+        0.010242599062621593
+      ],
+      "parent": 18,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 135.35000252723694
+    },
+    {
+      "name": "左肩C",
+      "english": "",
+      "position": [
+        1.2837296724319458,
+        15.004803657531738,
+        0.06228523328900337
+      ],
+      "parent": 19,
+      "grant": 18,
+      "grantWeight": -1.0,
+      "flags": 274,
+      "influence": 0.0
+    },
+    {
+      "name": "左腕",
+      "english": "R A21",
+      "position": [
+        1.2837296724319458,
+        15.004803657531738,
+        0.06228523328900337
+      ],
+      "parent": 20,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 84.29000180959702
+    },
+    {
+      "name": "左腕捩",
+      "english": "arm twist_L",
+      "position": [
+        2.4915435314178467,
+        14.015575408935547,
+        0.09108264744281769
+      ],
+      "parent": 21,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 1050,
+      "influence": 36.160001039505005
+    },
+    {
+      "name": "左腕捩1",
+      "english": "",
+      "position": [
+        1.9092488288879395,
+        14.492488861083984,
+        0.07719923555850983
+      ],
+      "parent": 21,
+      "grant": 22,
+      "grantWeight": 0.25,
+      "flags": 274,
+      "influence": 82.97999912500381
+    },
+    {
+      "name": "左腕捩2",
+      "english": "",
+      "position": [
+        2.3180694580078125,
+        14.157654762268066,
+        0.08694656938314438
+      ],
+      "parent": 21,
+      "grant": 22,
+      "grantWeight": 0.5,
+      "flags": 274,
+      "influence": 20.46999967098236
+    },
+    {
+      "name": "左腕捩3",
+      "english": "",
+      "position": [
+        2.7268898487091064,
+        13.822821617126465,
+        0.09669391065835953
+      ],
+      "parent": 21,
+      "grant": 22,
+      "grantWeight": 0.75,
+      "flags": 274,
+      "influence": 18.320000290870667
+    },
+    {
+      "name": "左ひじ",
+      "english": "L A21",
+      "position": [
+        3.2967522144317627,
+        13.35609245300293,
+        0.11673110723495483
+      ],
+      "parent": 22,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 81.0199990272522
+    },
+    {
+      "name": "左手捩",
+      "english": "wrist twist_L",
+      "position": [
+        4.32566499710083,
+        12.513294219970703,
+        0.055884361267089844
+      ],
+      "parent": 26,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 1050,
+      "influence": 79.50000023841858
+    },
+    {
+      "name": "左手捩1",
+      "english": "",
+      "position": [
+        3.845505475997925,
+        12.906599998474121,
+        0.08427949994802475
+      ],
+      "parent": 26,
+      "grant": 27,
+      "grantWeight": 0.25,
+      "flags": 274,
+      "influence": 72.24000006914139
+    },
+    {
+      "name": "左手捩2",
+      "english": "",
+      "position": [
+        4.1884765625,
+        12.625666618347168,
+        0.06399725377559662
+      ],
+      "parent": 26,
+      "grant": 27,
+      "grantWeight": 0.5,
+      "flags": 274,
+      "influence": 141.7399999499321
+    },
+    {
+      "name": "左手捩3",
+      "english": "",
+      "position": [
+        4.531447410583496,
+        12.344735145568848,
+        0.043715011328458786
+      ],
+      "parent": 26,
+      "grant": 27,
+      "grantWeight": 0.75,
+      "flags": 274,
+      "influence": 41.019999980926514
+    },
+    {
+      "name": "左手首",
+      "english": "ne L A02",
+      "position": [
+        5.011606216430664,
+        11.95142936706543,
+        0.015319871716201305
+      ],
+      "parent": 27,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 26,
+      "influence": 299.14000046253204
+    },
+    {
+      "name": "左ダミー",
+      "english": "dummy_L",
+      "position": [
+        5.190439224243164,
+        11.48231315612793,
+        0.015319871716201305
+      ],
+      "parent": 31,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 30,
+      "influence": 0.0
+    },
+    {
+      "name": "左親指０",
+      "english": " L A32",
+      "position": [
+        5.177979946136475,
+        11.654891967773438,
+        -0.2557986378669739
+      ],
+      "parent": 31,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 2079,
+      "influence": 56.72000050544739
+    },
+    {
+      "name": "左人指１",
+      "english": " L A33",
+      "position": [
+        5.6882195472717285,
+        11.405789375305176,
+        -0.20805756747722626
+      ],
+      "parent": 31,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 89.0
+    },
+    {
+      "name": "左中指１",
+      "english": " R A32",
+      "position": [
+        5.6885666847229,
+        11.41970157623291,
+        0.013040168210864067
+      ],
+      "parent": 31,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 91.10000014305115
+    },
+    {
+      "name": "左薬指１",
+      "english": " R A33",
+      "position": [
+        5.646873950958252,
+        11.414527893066406,
+        0.21710924804210663
+      ],
+      "parent": 31,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 100.55999946594238
+    },
+    {
+      "name": "左小指１",
+      "english": "CB A22",
+      "position": [
+        5.549034595489502,
+        11.431289672851562,
+        0.36768120527267456
+      ],
+      "parent": 31,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 71.40000033378601
+    },
+    {
+      "name": "左親指１",
+      "english": "L A23",
+      "position": [
+        5.243048667907715,
+        11.389555931091309,
+        -0.407570481300354
+      ],
+      "parent": 33,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 2075,
+      "influence": 56.27999925613403
+    },
+    {
+      "name": "左親指２",
+      "english": "L A24",
+      "position": [
+        5.389498710632324,
+        11.202521324157715,
+        -0.4836964011192322
+      ],
+      "parent": 38,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 2075,
+      "influence": 91.32000052928925
+    },
+    {
+      "name": "左親指先",
+      "english": "R A22",
+      "position": [
+        5.540517330169678,
+        11.004085540771484,
+        -0.5751634836196899
+      ],
+      "parent": 39,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 19,
+      "influence": 0.0
+    },
+    {
+      "name": "左人指２",
+      "english": "R A23",
+      "position": [
+        5.933614730834961,
+        11.222688674926758,
+        -0.21824701130390167
+      ],
+      "parent": 34,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 71.49999988079071
+    },
+    {
+      "name": "左人指３",
+      "english": "R A24",
+      "position": [
+        6.135079860687256,
+        11.085506439208984,
+        -0.22524495422840118
+      ],
+      "parent": 41,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 97.80000030994415
+    },
+    {
+      "name": "左人指先",
+      "english": " L A42",
+      "position": [
+        6.323038578033447,
+        10.984933853149414,
+        -0.2289206087589264
+      ],
+      "parent": 42,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 19,
+      "influence": 0.0
+    },
+    {
+      "name": "左中指２",
+      "english": " L A43",
+      "position": [
+        5.984233379364014,
+        11.233200073242188,
+        0.004323876928538084
+      ],
+      "parent": 35,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 69.85999941825867
+    },
+    {
+      "name": "左中指３",
+      "english": " L A44",
+      "position": [
+        6.219515323638916,
+        11.060198783874512,
+        -0.003169004339724779
+      ],
+      "parent": 44,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 105.14000022411346
+    },
+    {
+      "name": "左中指先",
+      "english": " L A45",
+      "position": [
+        6.4415998458862305,
+        10.929028511047363,
+        -0.00951423216611147
+      ],
+      "parent": 45,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 19,
+      "influence": 0.0
+    },
+    {
+      "name": "左薬指２",
+      "english": " R A42",
+      "position": [
+        5.938091278076172,
+        11.236152648925781,
+        0.21490058302879333
+      ],
+      "parent": 36,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 75.37999927997589
+    },
+    {
+      "name": "左薬指３",
+      "english": " R A43",
+      "position": [
+        6.163762092590332,
+        11.096585273742676,
+        0.21320022642612457
+      ],
+      "parent": 47,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 99.7000002861023
+    },
+    {
+      "name": "左薬指先",
+      "english": " R A44",
+      "position": [
+        6.388147830963135,
+        10.97739315032959,
+        0.21134953200817108
+      ],
+      "parent": 48,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 19,
+      "influence": 0.0
+    },
+    {
+      "name": "左小指２",
+      "english": " R A45",
+      "position": [
+        5.769719123840332,
+        11.277368545532227,
+        0.40273961424827576
+      ],
+      "parent": 37,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 71.87999927997589
+    },
+    {
+      "name": "左小指３",
+      "english": " L UpperArm",
+      "position": [
+        5.917264461517334,
+        11.169443130493164,
+        0.4088704288005829
+      ],
+      "parent": 50,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 99.7200003862381
+    },
+    {
+      "name": "左小指先",
+      "english": " L Forearm",
+      "position": [
+        6.085816383361816,
+        11.064723014831543,
+        0.41517558693885803
+      ],
+      "parent": 51,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 19,
+      "influence": 0.0
+    },
+    {
+      "name": "右肩P",
+      "english": "shoulderP_R",
+      "position": [
+        -0.20672351121902466,
+        15.201933860778809,
+        0.01024247519671917
+      ],
+      "parent": 10,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 26,
+      "influence": 0.0
+    },
+    {
+      "name": "右肩",
+      "english": "",
+      "position": [
+        -0.20672351121902466,
+        15.201933860778809,
+        0.01024247519671917
+      ],
+      "parent": 53,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 136.26000249385834
+    },
+    {
+      "name": "右肩C",
+      "english": "",
+      "position": [
+        -1.283713459968567,
+        15.004810333251953,
+        0.06228494644165039
+      ],
+      "parent": 54,
+      "grant": 53,
+      "grantWeight": -1.0,
+      "flags": 274,
+      "influence": 0.0
+    },
+    {
+      "name": "右腕",
+      "english": "ArmTwist L A01+Upper",
+      "position": [
+        -1.283713459968567,
+        15.004810333251953,
+        0.06228494644165039
+      ],
+      "parent": 55,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 84.08000195026398
+    },
+    {
+      "name": "右腕捩",
+      "english": "arm twist_R",
+      "position": [
+        -2.491523265838623,
+        14.015579223632812,
+        0.09063315391540527
+      ],
+      "parent": 56,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 1050,
+      "influence": 36.160001039505005
+    },
+    {
+      "name": "右腕捩1",
+      "english": "",
+      "position": [
+        -1.9092813730239868,
+        14.492451667785645,
+        0.07696749269962311
+      ],
+      "parent": 56,
+      "grant": 57,
+      "grantWeight": 0.25,
+      "flags": 274,
+      "influence": 82.93999916315079
+    },
+    {
+      "name": "右腕捩2",
+      "english": "",
+      "position": [
+        -2.3180835247039795,
+        14.157630920410156,
+        0.0865623950958252
+      ],
+      "parent": 56,
+      "grant": 57,
+      "grantWeight": 0.5,
+      "flags": 274,
+      "influence": 20.46999967098236
+    },
+    {
+      "name": "右腕捩3",
+      "english": "",
+      "position": [
+        -2.726886034011841,
+        13.822810173034668,
+        0.09615729749202728
+      ],
+      "parent": 56,
+      "grant": 57,
+      "grantWeight": 0.75,
+      "flags": 274,
+      "influence": 18.320000290870667
+    },
+    {
+      "name": "右ひじ",
+      "english": "ArmTwist L A02Bip001",
+      "position": [
+        -3.296729803085327,
+        13.35609245300293,
+        0.11680018156766891
+      ],
+      "parent": 57,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 81.0199990272522
+    },
+    {
+      "name": "右手捩",
+      "english": "wrist twist_R",
+      "position": [
+        -4.3256354331970215,
+        12.513294219970703,
+        0.05584973841905594
+      ],
+      "parent": 61,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 1050,
+      "influence": 80.45000022649765
+    },
+    {
+      "name": "右手捩1",
+      "english": "",
+      "position": [
+        -3.8454792499542236,
+        12.906599998474121,
+        0.08429328352212906
+      ],
+      "parent": 61,
+      "grant": 62,
+      "grantWeight": 0.25,
+      "flags": 274,
+      "influence": 72.24000006914139
+    },
+    {
+      "name": "右手捩2",
+      "english": "",
+      "position": [
+        -4.188447952270508,
+        12.625666618347168,
+        0.0639764666557312
+      ],
+      "parent": 61,
+      "grant": 62,
+      "grantWeight": 0.5,
+      "flags": 274,
+      "influence": 141.7399999499321
+    },
+    {
+      "name": "右手捩3",
+      "english": "",
+      "position": [
+        -4.531416893005371,
+        12.344735145568848,
+        0.043659649789333344
+      ],
+      "parent": 61,
+      "grant": 62,
+      "grantWeight": 0.75,
+      "flags": 274,
+      "influence": 41.019999980926514
+    },
+    {
+      "name": "右手首",
+      "english": " L Finger1",
+      "position": [
+        -5.01157283782959,
+        11.95142936706543,
+        0.015216117724776268
+      ],
+      "parent": 62,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 26,
+      "influence": 297.5500004887581
+    },
+    {
+      "name": "右ダミー",
+      "english": "dummy_R",
+      "position": [
+        -5.190403461456299,
+        11.482312202453613,
+        0.015216117724776268
+      ],
+      "parent": 66,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 30,
+      "influence": 0.0
+    },
+    {
+      "name": "右親指０",
+      "english": " L Finger2",
+      "position": [
+        -5.177928447723389,
+        11.654905319213867,
+        -0.25592705607414246
+      ],
+      "parent": 66,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 2079,
+      "influence": 56.72000050544739
+    },
+    {
+      "name": "右人指１",
+      "english": " L Finger3",
+      "position": [
+        -5.688170433044434,
+        11.40579605102539,
+        -0.20822875201702118
+      ],
+      "parent": 66,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 89.0
+    },
+    {
+      "name": "右中指１",
+      "english": " L Finger4",
+      "position": [
+        -5.688531398773193,
+        11.419696807861328,
+        0.01286961231380701
+      ],
+      "parent": 66,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 91.10000014305115
+    },
+    {
+      "name": "右薬指１",
+      "english": "L",
+      "position": [
+        -5.646852016448975,
+        11.414512634277344,
+        0.2169409841299057
+      ],
+      "parent": 66,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 100.19999945163727
+    },
+    {
+      "name": "右小指１",
+      "english": " L Finger01",
+      "position": [
+        -5.549020767211914,
+        11.431266784667969,
+        0.36751943826675415
+      ],
+      "parent": 66,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 71.40000033378601
+    },
+    {
+      "name": "右親指１",
+      "english": " L Finger0Nub",
+      "position": [
+        -5.242983341217041,
+        11.389575004577637,
+        -0.4077148139476776
+      ],
+      "parent": 68,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 2075,
+      "influence": 56.27999925613403
+    },
+    {
+      "name": "右親指２",
+      "english": " L Finger11",
+      "position": [
+        -5.389418125152588,
+        11.202534675598145,
+        -0.4838527739048004
+      ],
+      "parent": 73,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 2075,
+      "influence": 93.32000052928925
+    },
+    {
+      "name": "右親指先",
+      "english": " L Finger12",
+      "position": [
+        -5.540422439575195,
+        11.004094123840332,
+        -0.575330913066864
+      ],
+      "parent": 74,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 19,
+      "influence": 0.0
+    },
+    {
+      "name": "右人指２",
+      "english": " L Finger1Nub",
+      "position": [
+        -5.933565139770508,
+        11.222698211669922,
+        -0.21844230592250824
+      ],
+      "parent": 69,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 71.49999988079071
+    },
+    {
+      "name": "右人指３",
+      "english": " L Finger21",
+      "position": [
+        -6.135031700134277,
+        11.085515975952148,
+        -0.2254590094089508
+      ],
+      "parent": 76,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 97.80000030994415
+    },
+    {
+      "name": "右人指先",
+      "english": " L Finger22",
+      "position": [
+        -6.322990894317627,
+        10.98494815826416,
+        -0.22915099561214447
+      ],
+      "parent": 77,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 19,
+      "influence": 0.0
+    },
+    {
+      "name": "右中指２",
+      "english": " L Finger2Nub",
+      "position": [
+        -5.984197616577148,
+        11.233194351196289,
+        0.004126418381929398
+      ],
+      "parent": 70,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 69.85999941825867
+    },
+    {
+      "name": "右中指３",
+      "english": " L Finger31",
+      "position": [
+        -6.21947717666626,
+        11.06019401550293,
+        -0.003389104502275586
+      ],
+      "parent": 79,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 105.14000022411346
+    },
+    {
+      "name": "右中指先",
+      "english": " L Finger32",
+      "position": [
+        -6.441561222076416,
+        10.9290189743042,
+        -0.009754115715622902
+      ],
+      "parent": 80,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 19,
+      "influence": 0.0
+    },
+    {
+      "name": "右薬指２",
+      "english": " L Finger3Nub",
+      "position": [
+        -5.938065052032471,
+        11.236135482788086,
+        0.21470673382282257
+      ],
+      "parent": 71,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 75.37999927997589
+    },
+    {
+      "name": "右薬指３",
+      "english": " L Finger41",
+      "position": [
+        -6.163733959197998,
+        11.096563339233398,
+        0.21298640966415405
+      ],
+      "parent": 82,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 99.7000002861023
+    },
+    {
+      "name": "右薬指先",
+      "english": " L Finger42",
+      "position": [
+        -6.38811731338501,
+        10.977368354797363,
+        0.21111702919006348
+      ],
+      "parent": 83,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 19,
+      "influence": 0.0
+    },
+    {
+      "name": "右小指２",
+      "english": " L Finger4Nub",
+      "position": [
+        -5.769700527191162,
+        11.277332305908203,
+        0.4025574028491974
+      ],
+      "parent": 72,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 71.87999927997589
+    },
+    {
+      "name": "右小指３",
+      "english": " R UpperArm",
+      "position": [
+        -5.91724157333374,
+        11.169398307800293,
+        0.40867507457733154
+      ],
+      "parent": 85,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 99.7200003862381
+    },
+    {
+      "name": "右小指先",
+      "english": " R Forearm",
+      "position": [
+        -6.085788249969482,
+        11.064671516418457,
+        0.4149659276008606
+      ],
+      "parent": 86,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 19,
+      "influence": 0.0
+    },
+    {
+      "name": "左足",
+      "english": "x",
+      "position": [
+        0.9333593249320984,
+        10.877161979675293,
+        -0.4722602963447571
+      ],
+      "parent": 7,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 829.9199898838997
+    },
+    {
+      "name": "左ひざ",
+      "english": "B R A24",
+      "position": [
+        0.6298666596412659,
+        6.039968967437744,
+        -0.28587380051612854
+      ],
+      "parent": 88,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 567.9400025606155
+    },
+    {
+      "name": "左足首",
+      "english": "B R A25",
+      "position": [
+        0.3028298616409302,
+        0.9930402636528015,
+        0.13550160825252533
+      ],
+      "parent": 89,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 330.80563151836395
+    },
+    {
+      "name": "右足",
+      "english": "",
+      "position": [
+        -0.9333593249320984,
+        10.877165794372559,
+        -0.4722605347633362
+      ],
+      "parent": 7,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 247.50999701023102
+    },
+    {
+      "name": "右ひざ",
+      "english": "F R A24",
+      "position": [
+        -0.6298725008964539,
+        6.03997802734375,
+        -0.2857157289981842
+      ],
+      "parent": 91,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 569.2400025129318
+    },
+    {
+      "name": "右足首",
+      "english": "S R A22",
+      "position": [
+        -0.3028298616409302,
+        0.9930402636528015,
+        0.13550160825252533
+      ],
+      "parent": 92,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 331.50563156604767
+    },
+    {
+      "name": "おっぱい調整",
+      "english": "",
+      "position": [
+        0.0,
+        14.065507888793945,
+        -0.18071386218070984
+      ],
+      "parent": 10,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 30,
+      "influence": 0.0
+    },
+    {
+      "name": "左胸上",
+      "english": "左胸上",
+      "position": [
+        0.5220620632171631,
+        14.550812721252441,
+        -0.38314151763916016
+      ],
+      "parent": 94,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.0
+    },
+    {
+      "name": "左胸上2",
+      "english": "",
+      "position": [
+        0.6073052287101746,
+        14.532770156860352,
+        -1.226223111152649
+      ],
+      "parent": 10,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 34.19000065326691
+    },
+    {
+      "name": "左胸先",
+      "english": "左胸先",
+      "position": [
+        0.6172208189964294,
+        13.76882553100586,
+        -1.3497759103775024
+      ],
+      "parent": 96,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 19,
+      "influence": 0.0
+    },
+    {
+      "name": "左胸下",
+      "english": "左胸下",
+      "position": [
+        0.5433366894721985,
+        13.667807579040527,
+        -0.30277881026268005
+      ],
+      "parent": 94,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.0
+    },
+    {
+      "name": "左胸下先",
+      "english": "左胸下先",
+      "position": [
+        0.6194729208946228,
+        13.768757820129395,
+        -1.3443340063095093
+      ],
+      "parent": 98,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 19,
+      "influence": 0.0
+    },
+    {
+      "name": "右胸上",
+      "english": "右胸上",
+      "position": [
+        -0.5220620632171631,
+        14.550812721252441,
+        -0.38314151763916016
+      ],
+      "parent": 94,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.0
+    },
+    {
+      "name": "右胸上2",
+      "english": "",
+      "position": [
+        -0.6072364449501038,
+        14.532770156860352,
+        -1.226222038269043
+      ],
+      "parent": 10,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 39.85000205039978
+    },
+    {
+      "name": "右胸先",
+      "english": "右胸先",
+      "position": [
+        -0.6172211170196533,
+        13.76882553100586,
+        -1.3497759103775024
+      ],
+      "parent": 101,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 19,
+      "influence": 0.0
+    },
+    {
+      "name": "右胸下",
+      "english": "右胸下",
+      "position": [
+        -0.5433366894721985,
+        13.667807579040527,
+        -0.30277881026268005
+      ],
+      "parent": 94,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.0
+    },
+    {
+      "name": "右胸下先",
+      "english": "右胸下先",
+      "position": [
+        -0.6194730401039124,
+        13.768757820129395,
+        -1.3443340063095093
+      ],
+      "parent": 103,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 19,
+      "influence": 0.0
+    },
+    {
+      "name": "左つま先",
+      "english": "",
+      "position": [
+        0.5391218066215515,
+        0.09334862977266312,
+        -1.1767761707305908
+      ],
+      "parent": 90,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 1,
+      "influence": 0.0
+    },
+    {
+      "name": "右つま先",
+      "english": "",
+      "position": [
+        -0.5391218066215515,
+        0.09334862977266312,
+        -1.1767761707305908
+      ],
+      "parent": 93,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 1,
+      "influence": 0.0
+    },
+    {
+      "name": "左足IK親",
+      "english": "",
+      "position": [
+        0.3028298318386078,
+        -1.2712907791137695,
+        0.13550160825252533
+      ],
+      "parent": 1,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 31,
+      "influence": 0.0
+    },
+    {
+      "name": "左足ＩＫ",
+      "english": "",
+      "position": [
+        0.3028298318386078,
+        0.9930402636528015,
+        0.13550160825252533
+      ],
+      "parent": 107,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 63,
+      "influence": 0.0
+    },
+    {
+      "name": "左つま先ＩＫ",
+      "english": "",
+      "position": [
+        0.5391257405281067,
+        0.09334935992956161,
+        -1.1767759323120117
+      ],
+      "parent": 108,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 62,
+      "influence": 0.0
+    },
+    {
+      "name": "右足IK親",
+      "english": "",
+      "position": [
+        -0.3028298318386078,
+        -1.2712907791137695,
+        0.13550160825252533
+      ],
+      "parent": 1,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 31,
+      "influence": 0.0
+    },
+    {
+      "name": "右足ＩＫ",
+      "english": "",
+      "position": [
+        -0.3028298318386078,
+        0.9930402636528015,
+        0.13550160825252533
+      ],
+      "parent": 110,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 63,
+      "influence": 0.0
+    },
+    {
+      "name": "右つま先ＩＫ",
+      "english": "",
+      "position": [
+        -0.5391257405281067,
+        0.09334935992956161,
+        -1.1767759323120117
+      ],
+      "parent": 111,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 62,
+      "influence": 0.0
+    },
+    {
+      "name": "右CF_0_1",
+      "english": "Skirt_0_1",
+      "position": [
+        -1.0591214895248413,
+        17.576894760131836,
+        -0.7036692500114441
+      ],
+      "parent": 12,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 58.27610743045807
+    },
+    {
+      "name": "右CF_1_1",
+      "english": "Skirt_1_1",
+      "position": [
+        -1.0855380296707153,
+        17.145063400268555,
+        -0.6861291527748108
+      ],
+      "parent": 113,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 73.14945340156555
+    },
+    {
+      "name": "右CF_2_1",
+      "english": "Skirt_2_1",
+      "position": [
+        -1.1045494079589844,
+        16.714818954467773,
+        -0.6711596250534058
+      ],
+      "parent": 114,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 166.9636206626892
+    },
+    {
+      "name": "右CF_3_1",
+      "english": "Skirt_3_1",
+      "position": [
+        -1.1268012523651123,
+        16.28358268737793,
+        -0.6537032127380371
+      ],
+      "parent": 115,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 220.83489346504211
+    },
+    {
+      "name": "右CF_4_1",
+      "english": "Skirt_4_1",
+      "position": [
+        -1.1555283069610596,
+        15.853250503540039,
+        -0.6443514227867126
+      ],
+      "parent": 116,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 132.60255765914917
+    },
+    {
+      "name": "右CF_5_1",
+      "english": "Skirt_5_1",
+      "position": [
+        -1.1865547895431519,
+        15.43020248413086,
+        -0.6693450808525085
+      ],
+      "parent": 117,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 161.17178201675415
+    },
+    {
+      "name": "右CF_6_1",
+      "english": "Skirt_6_1",
+      "position": [
+        -1.2082947492599487,
+        15.025303840637207,
+        -0.7705739140510559
+      ],
+      "parent": 118,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 185.23485779762268
+    },
+    {
+      "name": "右CF_7_1",
+      "english": "Skirt_7_1",
+      "position": [
+        -1.2017505168914795,
+        14.653898239135742,
+        -1.0055770874023438
+      ],
+      "parent": 119,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "右HF_0_1",
+      "english": "Skirt_0_1",
+      "position": [
+        -0.665687084197998,
+        16.75519371032715,
+        0.6413649320602417
+      ],
+      "parent": 12,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 54.78117311000824
+    },
+    {
+      "name": "右HF_1_1",
+      "english": "Skirt_1_1",
+      "position": [
+        -0.7784403562545776,
+        16.343788146972656,
+        0.8031026721000671
+      ],
+      "parent": 121,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 102.20807826519012
+    },
+    {
+      "name": "右HF_2_1",
+      "english": "Skirt_2_1",
+      "position": [
+        -0.8612467050552368,
+        15.927494049072266,
+        0.9420381784439087
+      ],
+      "parent": 122,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 46.116055369377136
+    },
+    {
+      "name": "右HF_3_1",
+      "english": "Skirt_3_1",
+      "position": [
+        -0.9265899062156677,
+        15.50832748413086,
+        1.0711601972579956
+      ],
+      "parent": 123,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 45.642526030540466
+    },
+    {
+      "name": "右HF_4_1",
+      "english": "Skirt_4_1",
+      "position": [
+        -0.9848561882972717,
+        15.087998390197754,
+        1.2011727094650269
+      ],
+      "parent": 124,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 25.790281295776367
+    },
+    {
+      "name": "右HF_5_1",
+      "english": "Skirt_5_1",
+      "position": [
+        -1.0443341732025146,
+        14.667889595031738,
+        1.3404947519302368
+      ],
+      "parent": 125,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 22.310423970222473
+    },
+    {
+      "name": "右HF_6_1",
+      "english": "Skirt_6_1",
+      "position": [
+        -1.1112149953842163,
+        14.249074935913086,
+        1.4952603578567505
+      ],
+      "parent": 126,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 19.796255707740784
+    },
+    {
+      "name": "右HF_7_1",
+      "english": "Skirt_7_1",
+      "position": [
+        -1.1895920038223267,
+        13.83230209350586,
+        1.6693187952041626
+      ],
+      "parent": 127,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 21.139810919761658
+    },
+    {
+      "name": "右HF_8_1",
+      "english": "Skirt_8_1",
+      "position": [
+        -1.2814617156982422,
+        13.418004035949707,
+        1.8642348051071167
+      ],
+      "parent": 128,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 21.865960717201233
+    },
+    {
+      "name": "右HF_9_1",
+      "english": "Skirt_9_1",
+      "position": [
+        -1.3867223262786865,
+        13.006300926208496,
+        2.079287528991699
+      ],
+      "parent": 129,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 18.83307135105133
+    },
+    {
+      "name": "右HF_10_1",
+      "english": "Skirt_10_1",
+      "position": [
+        -1.5031747817993164,
+        12.596988677978516,
+        2.311471700668335
+      ],
+      "parent": 130,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 21.1503404378891
+    },
+    {
+      "name": "右HF_11_1",
+      "english": "Skirt_11_1",
+      "position": [
+        -1.6265225410461426,
+        12.18954849243164,
+        2.555497407913208
+      ],
+      "parent": 131,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 26.247610569000244
+    },
+    {
+      "name": "右HF_12_1",
+      "english": "Skirt_12_1",
+      "position": [
+        -1.7503715753555298,
+        11.783143997192383,
+        2.8037891387939453
+      ],
+      "parent": 132,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 35.747559785842896
+    },
+    {
+      "name": "右HF_13_1",
+      "english": "Skirt_13_1",
+      "position": [
+        -1.8662300109863281,
+        11.376619338989258,
+        3.0464866161346436
+      ],
+      "parent": 133,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 36.88357877731323
+    },
+    {
+      "name": "右HF_14_1",
+      "english": "Skirt_14_1",
+      "position": [
+        -1.9635088443756104,
+        10.968502044677734,
+        3.2714459896087646
+      ],
+      "parent": 134,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 48.93440055847168
+    },
+    {
+      "name": "右HF_15_1",
+      "english": "Skirt_15_1",
+      "position": [
+        -2.0295212268829346,
+        10.55700397491455,
+        3.4642367362976074
+      ],
+      "parent": 135,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 69.22118628025055
+    },
+    {
+      "name": "右HF_16_1",
+      "english": "Skirt_16_1",
+      "position": [
+        -2.049483060836792,
+        10.140015602111816,
+        3.608144521713257
+      ],
+      "parent": 136,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 26.4950909614563
+    },
+    {
+      "name": "右HF_17_1",
+      "english": "Skirt_17_1",
+      "position": [
+        -2.006512403488159,
+        9.715112686157227,
+        3.684169292449951
+      ],
+      "parent": 137,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 29.464910626411438
+    },
+    {
+      "name": "右HF_18_1",
+      "english": "Skirt_18_1",
+      "position": [
+        -1.8816298246383667,
+        9.279553413391113,
+        3.671027660369873
+      ],
+      "parent": 138,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 36.0243558883667
+    },
+    {
+      "name": "右HF_19_1",
+      "english": "Skirt_19_1",
+      "position": [
+        -1.6537584066390991,
+        8.83027458190918,
+        3.545149564743042
+      ],
+      "parent": 139,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 61.17183494567871
+    },
+    {
+      "name": "右HF_20_1",
+      "english": "Skirt_20_1",
+      "position": [
+        -1.2997238636016846,
+        8.363897323608398,
+        3.2806808948516846
+      ],
+      "parent": 140,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "右HF1_0_1",
+      "english": "Skirt_0_1",
+      "position": [
+        -1.305140495300293,
+        14.629040718078613,
+        1.693799614906311
+      ],
+      "parent": 124,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 14.147350788116455
+    },
+    {
+      "name": "右HF1_1_1",
+      "english": "Skirt_1_1",
+      "position": [
+        -1.458597183227539,
+        14.245376586914062,
+        1.782598853111267
+      ],
+      "parent": 142,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 13.19327712059021
+    },
+    {
+      "name": "右HF1_2_1",
+      "english": "Skirt_2_1",
+      "position": [
+        -1.5756853818893433,
+        13.928741455078125,
+        1.9300930500030518
+      ],
+      "parent": 143,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 15.637763142585754
+    },
+    {
+      "name": "右HF1_3_1",
+      "english": "Skirt_3_1",
+      "position": [
+        -1.6674607992172241,
+        13.651532173156738,
+        2.1168386936187744
+      ],
+      "parent": 144,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 16.097992062568665
+    },
+    {
+      "name": "右HF1_4_1",
+      "english": "Skirt_4_1",
+      "position": [
+        -1.7718857526779175,
+        13.390755653381348,
+        2.325347423553467
+      ],
+      "parent": 145,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 17.746575593948364
+    },
+    {
+      "name": "右HF1_5_1",
+      "english": "Skirt_5_1",
+      "position": [
+        -1.8931140899658203,
+        13.128035545349121,
+        2.5400872230529785
+      ],
+      "parent": 146,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 18.997236967086792
+    },
+    {
+      "name": "右HF1_6_1",
+      "english": "Skirt_6_1",
+      "position": [
+        -2.0312671661376953,
+        12.849607467651367,
+        2.7474818229675293
+      ],
+      "parent": 147,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 20.602283596992493
+    },
+    {
+      "name": "右HF1_7_1",
+      "english": "Skirt_7_1",
+      "position": [
+        -2.182433843612671,
+        12.5463228225708,
+        2.935910224914551
+      ],
+      "parent": 148,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 20.53852128982544
+    },
+    {
+      "name": "右HF1_8_1",
+      "english": "Skirt_8_1",
+      "position": [
+        -2.338670253753662,
+        12.213644981384277,
+        3.095708131790161
+      ],
+      "parent": 149,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 19.00365662574768
+    },
+    {
+      "name": "右HF1_9_1",
+      "english": "Skirt_9_1",
+      "position": [
+        -2.487999439239502,
+        11.851652145385742,
+        3.2191660404205322
+      ],
+      "parent": 150,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 19.137115240097046
+    },
+    {
+      "name": "右HF1_10_1",
+      "english": "Skirt_10_1",
+      "position": [
+        -2.614412307739258,
+        11.465038299560547,
+        3.3005313873291016
+      ],
+      "parent": 151,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 18.834397315979004
+    },
+    {
+      "name": "右HF1_11_1",
+      "english": "Skirt_11_1",
+      "position": [
+        -2.697866916656494,
+        11.063108444213867,
+        3.3360064029693604
+      ],
+      "parent": 152,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 17.0785870552063
+    },
+    {
+      "name": "右HF1_12_1",
+      "english": "Skirt_12_1",
+      "position": [
+        -2.7142887115478516,
+        10.659781455993652,
+        3.3237497806549072
+      ],
+      "parent": 153,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 18.020363092422485
+    },
+    {
+      "name": "右HF1_13_1",
+      "english": "Skirt_13_1",
+      "position": [
+        -2.635570526123047,
+        10.273592948913574,
+        3.263875961303711
+      ],
+      "parent": 154,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 20.792299032211304
+    },
+    {
+      "name": "右HF1_14_1",
+      "english": "Skirt_14_1",
+      "position": [
+        -2.429572820663452,
+        9.927690505981445,
+        3.158454179763794
+      ],
+      "parent": 155,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 36.9530131816864
+    },
+    {
+      "name": "右HF1_15_1",
+      "english": "Skirt_15_1",
+      "position": [
+        -2.0601229667663574,
+        9.649834632873535,
+        3.0115115642547607
+      ],
+      "parent": 156,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 41.88647723197937
+    },
+    {
+      "name": "右HF1_16_1",
+      "english": "Skirt_16_1",
+      "position": [
+        -1.4870154857635498,
+        9.472402572631836,
+        2.829028606414795
+      ],
+      "parent": 157,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "左HF_0_1",
+      "english": "Skirt_0_1",
+      "position": [
+        0.665687084197998,
+        16.75519371032715,
+        0.6413649320602417
+      ],
+      "parent": 12,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 54.78117311000824
+    },
+    {
+      "name": "左HF_1_1",
+      "english": "Skirt_1_1",
+      "position": [
+        0.7784403562545776,
+        16.343788146972656,
+        0.8031026721000671
+      ],
+      "parent": 159,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 102.20807826519012
+    },
+    {
+      "name": "左HF_2_1",
+      "english": "Skirt_2_1",
+      "position": [
+        0.8612467050552368,
+        15.927494049072266,
+        0.9420381784439087
+      ],
+      "parent": 160,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 46.116055369377136
+    },
+    {
+      "name": "左HF_3_1",
+      "english": "Skirt_3_1",
+      "position": [
+        0.9265899062156677,
+        15.50832748413086,
+        1.0711601972579956
+      ],
+      "parent": 161,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 45.642526030540466
+    },
+    {
+      "name": "左HF_4_1",
+      "english": "Skirt_4_1",
+      "position": [
+        0.9848561882972717,
+        15.087998390197754,
+        1.2011727094650269
+      ],
+      "parent": 162,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 25.790281295776367
+    },
+    {
+      "name": "左HF_5_1",
+      "english": "Skirt_5_1",
+      "position": [
+        1.0443341732025146,
+        14.667889595031738,
+        1.3404947519302368
+      ],
+      "parent": 163,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 22.310423970222473
+    },
+    {
+      "name": "左HF_6_1",
+      "english": "Skirt_6_1",
+      "position": [
+        1.1112149953842163,
+        14.249074935913086,
+        1.4952603578567505
+      ],
+      "parent": 164,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 19.796255707740784
+    },
+    {
+      "name": "左HF_7_1",
+      "english": "Skirt_7_1",
+      "position": [
+        1.1895920038223267,
+        13.83230209350586,
+        1.6693187952041626
+      ],
+      "parent": 165,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 21.139810919761658
+    },
+    {
+      "name": "左HF_8_1",
+      "english": "Skirt_8_1",
+      "position": [
+        1.2814617156982422,
+        13.418004035949707,
+        1.8642348051071167
+      ],
+      "parent": 166,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 21.865960717201233
+    },
+    {
+      "name": "左HF_9_1",
+      "english": "Skirt_9_1",
+      "position": [
+        1.3867223262786865,
+        13.006300926208496,
+        2.079287528991699
+      ],
+      "parent": 167,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 18.83307135105133
+    },
+    {
+      "name": "左HF_10_1",
+      "english": "Skirt_10_1",
+      "position": [
+        1.5031747817993164,
+        12.596988677978516,
+        2.311471700668335
+      ],
+      "parent": 168,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 21.1503404378891
+    },
+    {
+      "name": "左HF_11_1",
+      "english": "Skirt_11_1",
+      "position": [
+        1.6265225410461426,
+        12.18954849243164,
+        2.555497407913208
+      ],
+      "parent": 169,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 26.247610569000244
+    },
+    {
+      "name": "左HF_12_1",
+      "english": "Skirt_12_1",
+      "position": [
+        1.7503715753555298,
+        11.783143997192383,
+        2.8037891387939453
+      ],
+      "parent": 170,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 35.747559785842896
+    },
+    {
+      "name": "左HF_13_1",
+      "english": "Skirt_13_1",
+      "position": [
+        1.8662300109863281,
+        11.376619338989258,
+        3.0464866161346436
+      ],
+      "parent": 171,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 36.88357877731323
+    },
+    {
+      "name": "左HF_14_1",
+      "english": "Skirt_14_1",
+      "position": [
+        1.9635088443756104,
+        10.968502044677734,
+        3.2714459896087646
+      ],
+      "parent": 172,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 48.93440055847168
+    },
+    {
+      "name": "左HF_15_1",
+      "english": "Skirt_15_1",
+      "position": [
+        2.0295212268829346,
+        10.55700397491455,
+        3.4642367362976074
+      ],
+      "parent": 173,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 69.22118628025055
+    },
+    {
+      "name": "左HF_16_1",
+      "english": "Skirt_16_1",
+      "position": [
+        2.049483060836792,
+        10.140015602111816,
+        3.608144521713257
+      ],
+      "parent": 174,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 26.4950909614563
+    },
+    {
+      "name": "左HF_17_1",
+      "english": "Skirt_17_1",
+      "position": [
+        2.006512403488159,
+        9.715112686157227,
+        3.684169292449951
+      ],
+      "parent": 175,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 29.464910626411438
+    },
+    {
+      "name": "左HF_18_1",
+      "english": "Skirt_18_1",
+      "position": [
+        1.8816298246383667,
+        9.279553413391113,
+        3.671027660369873
+      ],
+      "parent": 176,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 36.0243558883667
+    },
+    {
+      "name": "左HF_19_1",
+      "english": "Skirt_19_1",
+      "position": [
+        1.6537584066390991,
+        8.83027458190918,
+        3.545149564743042
+      ],
+      "parent": 177,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 61.17183494567871
+    },
+    {
+      "name": "左HF_20_1",
+      "english": "Skirt_20_1",
+      "position": [
+        1.2997238636016846,
+        8.363897323608398,
+        3.2806808948516846
+      ],
+      "parent": 178,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "左HF1_0_1",
+      "english": "Skirt_0_1",
+      "position": [
+        1.305140495300293,
+        14.629040718078613,
+        1.693799614906311
+      ],
+      "parent": 162,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 14.147350788116455
+    },
+    {
+      "name": "左HF1_1_1",
+      "english": "Skirt_1_1",
+      "position": [
+        1.458597183227539,
+        14.245376586914062,
+        1.782598853111267
+      ],
+      "parent": 180,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 13.19327712059021
+    },
+    {
+      "name": "左HF1_2_1",
+      "english": "Skirt_2_1",
+      "position": [
+        1.5756853818893433,
+        13.928741455078125,
+        1.9300930500030518
+      ],
+      "parent": 181,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 15.637763142585754
+    },
+    {
+      "name": "左HF1_3_1",
+      "english": "Skirt_3_1",
+      "position": [
+        1.6674607992172241,
+        13.651532173156738,
+        2.1168386936187744
+      ],
+      "parent": 182,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 16.097992062568665
+    },
+    {
+      "name": "左HF1_4_1",
+      "english": "Skirt_4_1",
+      "position": [
+        1.7718857526779175,
+        13.390755653381348,
+        2.325347423553467
+      ],
+      "parent": 183,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 17.746575593948364
+    },
+    {
+      "name": "左HF1_5_1",
+      "english": "Skirt_5_1",
+      "position": [
+        1.8931140899658203,
+        13.128035545349121,
+        2.5400872230529785
+      ],
+      "parent": 184,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 18.997236967086792
+    },
+    {
+      "name": "左HF1_6_1",
+      "english": "Skirt_6_1",
+      "position": [
+        2.0312671661376953,
+        12.849607467651367,
+        2.7474818229675293
+      ],
+      "parent": 185,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 20.602283596992493
+    },
+    {
+      "name": "左HF1_7_1",
+      "english": "Skirt_7_1",
+      "position": [
+        2.182433843612671,
+        12.5463228225708,
+        2.935910224914551
+      ],
+      "parent": 186,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 20.53852128982544
+    },
+    {
+      "name": "左HF1_8_1",
+      "english": "Skirt_8_1",
+      "position": [
+        2.338670253753662,
+        12.213644981384277,
+        3.095708131790161
+      ],
+      "parent": 187,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 19.00365662574768
+    },
+    {
+      "name": "左HF1_9_1",
+      "english": "Skirt_9_1",
+      "position": [
+        2.487999439239502,
+        11.851652145385742,
+        3.2191660404205322
+      ],
+      "parent": 188,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 19.137115240097046
+    },
+    {
+      "name": "左HF1_10_1",
+      "english": "Skirt_10_1",
+      "position": [
+        2.614412307739258,
+        11.465038299560547,
+        3.3005313873291016
+      ],
+      "parent": 189,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 18.834397315979004
+    },
+    {
+      "name": "左HF1_11_1",
+      "english": "Skirt_11_1",
+      "position": [
+        2.697866916656494,
+        11.063108444213867,
+        3.3360064029693604
+      ],
+      "parent": 190,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 17.0785870552063
+    },
+    {
+      "name": "左HF1_12_1",
+      "english": "Skirt_12_1",
+      "position": [
+        2.7142887115478516,
+        10.659781455993652,
+        3.3237497806549072
+      ],
+      "parent": 191,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 18.020363092422485
+    },
+    {
+      "name": "左HF1_13_1",
+      "english": "Skirt_13_1",
+      "position": [
+        2.635570526123047,
+        10.273592948913574,
+        3.263875961303711
+      ],
+      "parent": 192,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 20.792299032211304
+    },
+    {
+      "name": "左HF1_14_1",
+      "english": "Skirt_14_1",
+      "position": [
+        2.429572820663452,
+        9.927690505981445,
+        3.158454179763794
+      ],
+      "parent": 193,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 36.9530131816864
+    },
+    {
+      "name": "左HF1_15_1",
+      "english": "Skirt_15_1",
+      "position": [
+        2.0601229667663574,
+        9.649834632873535,
+        3.0115115642547607
+      ],
+      "parent": 194,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 41.88647723197937
+    },
+    {
+      "name": "左HF1_16_1",
+      "english": "Skirt_16_1",
+      "position": [
+        1.4870154857635498,
+        9.472402572631836,
+        2.829028606414795
+      ],
+      "parent": 195,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "左CF_0_1",
+      "english": "Skirt_0_1",
+      "position": [
+        1.103572964668274,
+        17.57030487060547,
+        -0.6428422927856445
+      ],
+      "parent": 12,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 57.16590702533722
+    },
+    {
+      "name": "左CF_1_1",
+      "english": "Skirt_1_1",
+      "position": [
+        1.1077607870101929,
+        17.145076751708984,
+        -0.6120606064796448
+      ],
+      "parent": 197,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 75.20342528820038
+    },
+    {
+      "name": "左CF_2_1",
+      "english": "Skirt_2_1",
+      "position": [
+        1.1348966360092163,
+        16.720605850219727,
+        -0.5986202359199524
+      ],
+      "parent": 198,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 153.35027253627777
+    },
+    {
+      "name": "左CF_3_1",
+      "english": "Skirt_3_1",
+      "position": [
+        1.1477174758911133,
+        16.284643173217773,
+        -0.6019035577774048
+      ],
+      "parent": 199,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 226.13056910037994
+    },
+    {
+      "name": "左CF_4_1",
+      "english": "Skirt_4_1",
+      "position": [
+        1.122954249382019,
+        15.837214469909668,
+        -0.6328308582305908
+      ],
+      "parent": 200,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 158.41988003253937
+    },
+    {
+      "name": "左CF_5_1",
+      "english": "Skirt_5_1",
+      "position": [
+        1.0513310432434082,
+        15.390615463256836,
+        -0.7138604521751404
+      ],
+      "parent": 201,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 198.12291204929352
+    },
+    {
+      "name": "左CF_6_1",
+      "english": "Skirt_6_1",
+      "position": [
+        0.9375666379928589,
+        14.969411849975586,
+        -0.8789886832237244
+      ],
+      "parent": 202,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 144.95264196395874
+    },
+    {
+      "name": "左CF_7_1",
+      "english": "Skirt_7_1",
+      "position": [
+        0.8003725409507751,
+        14.61043930053711,
+        -1.1737498044967651
+      ],
+      "parent": 203,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "TS1",
+      "english": "",
+      "position": [
+        0.0,
+        17.924293518066406,
+        -1.6926167011260986
+      ],
+      "parent": 12,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 30,
+      "influence": 37.0
+    },
+    {
+      "name": "Q_0_0",
+      "english": "Skirt_0_0",
+      "position": [
+        4.9312632199871587e-08,
+        11.577392578125,
+        -1.619707465171814
+      ],
+      "parent": 7,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.151379883289337
+    },
+    {
+      "name": "Q_0_1",
+      "english": "Skirt_0_1",
+      "position": [
+        0.6305328607559204,
+        11.564933776855469,
+        -1.5247938632965088
+      ],
+      "parent": 7,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.968342363834381
+    },
+    {
+      "name": "Q_0_2",
+      "english": "Skirt_0_2",
+      "position": [
+        1.152040719985962,
+        11.53852653503418,
+        -1.256988286972046
+      ],
+      "parent": 7,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 6.769612014293671
+    },
+    {
+      "name": "Q_0_3",
+      "english": "Skirt_0_3",
+      "position": [
+        1.4743504524230957,
+        11.52334213256836,
+        -0.86381995677948
+      ],
+      "parent": 7,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 37.303690671920776
+    },
+    {
+      "name": "Q_0_4",
+      "english": "Skirt_0_4",
+      "position": [
+        1.541731357574463,
+        11.540582656860352,
+        -0.4175778925418854
+      ],
+      "parent": 7,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 12.52153331041336
+    },
+    {
+      "name": "Q_0_5",
+      "english": "Skirt_0_5",
+      "position": [
+        1.3425328731536865,
+        11.591402053833008,
+        -0.0019356809789314866
+      ],
+      "parent": 7,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 3.6122742891311646
+    },
+    {
+      "name": "Q_0_6",
+      "english": "Skirt_0_6",
+      "position": [
+        0.9111984968185425,
+        11.654836654663086,
+        0.32143405079841614
+      ],
+      "parent": 7,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 5.8633482456207275
+    },
+    {
+      "name": "Q_0_7",
+      "english": "Skirt_0_7",
+      "position": [
+        0.3223094642162323,
+        11.69836711883545,
+        0.4978969991207123
+      ],
+      "parent": 7,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 4.383009135723114
+    },
+    {
+      "name": "Q_0_8",
+      "english": "Skirt_0_8",
+      "position": [
+        -0.32231006026268005,
+        11.69836711883545,
+        0.49789687991142273
+      ],
+      "parent": 7,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 6.71980220079422
+    },
+    {
+      "name": "Q_0_9",
+      "english": "Skirt_0_9",
+      "position": [
+        -0.9111989736557007,
+        11.654836654663086,
+        0.3214337229728699
+      ],
+      "parent": 7,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 96.92234355211258
+    },
+    {
+      "name": "Q_0_10",
+      "english": "Skirt_0_10",
+      "position": [
+        -1.3425332307815552,
+        11.591402053833008,
+        -0.001936169108375907
+      ],
+      "parent": 7,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 34.744976699352264
+    },
+    {
+      "name": "Q_0_11",
+      "english": "Skirt_0_11",
+      "position": [
+        -1.541731595993042,
+        11.540582656860352,
+        -0.41757842898368835
+      ],
+      "parent": 7,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 21.657441556453705
+    },
+    {
+      "name": "Q_0_12",
+      "english": "Skirt_0_12",
+      "position": [
+        -1.4743504524230957,
+        11.523341178894043,
+        -0.8638203144073486
+      ],
+      "parent": 7,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 15.03646069765091
+    },
+    {
+      "name": "Q_0_13",
+      "english": "Skirt_0_13",
+      "position": [
+        -1.1520406007766724,
+        11.53852653503418,
+        -1.2569886445999146
+      ],
+      "parent": 7,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 44.52601355314255
+    },
+    {
+      "name": "Q_0_14",
+      "english": "Skirt_0_14",
+      "position": [
+        -0.6305326223373413,
+        11.564933776855469,
+        -1.524794101715088
+      ],
+      "parent": 7,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 60.81977182626724
+    },
+    {
+      "name": "Q_1_0",
+      "english": "Skirt_1_0",
+      "position": [
+        4.9312632199871587e-08,
+        11.132368087768555,
+        -1.6508264541625977
+      ],
+      "parent": 206,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 3.1225067377090454
+    },
+    {
+      "name": "Q_1_1",
+      "english": "Skirt_1_1",
+      "position": [
+        0.7051151990890503,
+        11.125800132751465,
+        -1.5486814975738525
+      ],
+      "parent": 207,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.9147929549217224
+    },
+    {
+      "name": "Q_1_2",
+      "english": "Skirt_1_2",
+      "position": [
+        1.2883094549179077,
+        11.110671997070312,
+        -1.2598202228546143
+      ],
+      "parent": 208,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 4.735820174217224
+    },
+    {
+      "name": "Q_1_3",
+      "english": "Skirt_1_3",
+      "position": [
+        1.6487431526184082,
+        11.097639083862305,
+        -0.8339827656745911
+      ],
+      "parent": 209,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 21.32051157951355
+    },
+    {
+      "name": "Q_1_4",
+      "english": "Skirt_1_4",
+      "position": [
+        1.724094271659851,
+        11.095954895019531,
+        -0.3264746069908142
+      ],
+      "parent": 210,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 39.58056843280792
+    },
+    {
+      "name": "Q_1_5",
+      "english": "Skirt_1_5",
+      "position": [
+        1.5013335943222046,
+        11.107044219970703,
+        0.21047966182231903
+      ],
+      "parent": 211,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 21.496601998806
+    },
+    {
+      "name": "Q_1_6",
+      "english": "Skirt_1_6",
+      "position": [
+        1.0189791917800903,
+        11.124964714050293,
+        0.6302871704101562
+      ],
+      "parent": 212,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.2803810238838196
+    },
+    {
+      "name": "Q_1_7",
+      "english": "Skirt_1_7",
+      "position": [
+        0.3604336977005005,
+        11.138213157653809,
+        0.860143780708313
+      ],
+      "parent": 213,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 4.110072195529938
+    },
+    {
+      "name": "Q_1_8",
+      "english": "Skirt_1_8",
+      "position": [
+        -0.36043432354927063,
+        11.138213157653809,
+        0.8601435422897339
+      ],
+      "parent": 214,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 4.110070586204529
+    },
+    {
+      "name": "Q_1_9",
+      "english": "Skirt_1_9",
+      "position": [
+        -1.018979549407959,
+        11.12496566772461,
+        0.6302866339683533
+      ],
+      "parent": 215,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 25.707599818706512
+    },
+    {
+      "name": "Q_1_10",
+      "english": "Skirt_1_10",
+      "position": [
+        -1.5013338327407837,
+        11.107044219970703,
+        0.2104790359735489
+      ],
+      "parent": 216,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 42.75798374414444
+    },
+    {
+      "name": "Q_1_11",
+      "english": "Skirt_1_11",
+      "position": [
+        -1.724094271659851,
+        11.095954895019531,
+        -0.3264752924442291
+      ],
+      "parent": 217,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 80.537981569767
+    },
+    {
+      "name": "Q_1_12",
+      "english": "Skirt_1_12",
+      "position": [
+        -1.6487430334091187,
+        11.097638130187988,
+        -0.8339831829071045
+      ],
+      "parent": 218,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 64.44633495807648
+    },
+    {
+      "name": "Q_1_13",
+      "english": "Skirt_1_13",
+      "position": [
+        -1.2883089780807495,
+        11.110671997070312,
+        -1.259820580482483
+      ],
+      "parent": 219,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 45.752608597278595
+    },
+    {
+      "name": "Q_1_14",
+      "english": "Skirt_1_14",
+      "position": [
+        -0.7051149606704712,
+        11.125800132751465,
+        -1.5486818552017212
+      ],
+      "parent": 220,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 27.126165628433228
+    },
+    {
+      "name": "Q_2_0",
+      "english": "Skirt_2_0",
+      "position": [
+        4.9312632199871587e-08,
+        10.687345504760742,
+        -1.6819456815719604
+      ],
+      "parent": 221,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.2102412581443787
+    },
+    {
+      "name": "Q_2_1",
+      "english": "Skirt_2_1",
+      "position": [
+        0.7796972393989563,
+        10.687067985534668,
+        -1.5718427896499634
+      ],
+      "parent": 222,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.9009483456611633
+    },
+    {
+      "name": "Q_2_2",
+      "english": "Skirt_2_2",
+      "position": [
+        1.4245775938034058,
+        10.683942794799805,
+        -1.2606165409088135
+      ],
+      "parent": 223,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.6015031933784485
+    },
+    {
+      "name": "Q_2_3",
+      "english": "Skirt_2_3",
+      "position": [
+        1.8231356143951416,
+        10.673019409179688,
+        -0.8021823763847351
+      ],
+      "parent": 224,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 9.383581042289734
+    },
+    {
+      "name": "Q_2_4",
+      "english": "Skirt_2_4",
+      "position": [
+        1.9064568281173706,
+        10.649317741394043,
+        -0.24051032960414886
+      ],
+      "parent": 225,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 13.905994415283203
+    },
+    {
+      "name": "Q_2_5",
+      "english": "Skirt_2_5",
+      "position": [
+        1.660134196281433,
+        10.612067222595215,
+        0.39649489521980286
+      ],
+      "parent": 226,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.2520726323127747
+    },
+    {
+      "name": "Q_2_6",
+      "english": "Skirt_2_6",
+      "position": [
+        1.1267595291137695,
+        10.576643943786621,
+        0.8941254615783691
+      ],
+      "parent": 227,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.8944361209869385
+    },
+    {
+      "name": "Q_2_7",
+      "english": "Skirt_2_7",
+      "position": [
+        0.3985578119754791,
+        10.554910659790039,
+        1.1664440631866455
+      ],
+      "parent": 228,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.9563440680503845
+    },
+    {
+      "name": "Q_2_8",
+      "english": "Skirt_2_8",
+      "position": [
+        -0.39855846762657166,
+        10.554910659790039,
+        1.166443943977356
+      ],
+      "parent": 229,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.9563452005386353
+    },
+    {
+      "name": "Q_2_9",
+      "english": "Skirt_2_9",
+      "position": [
+        -1.1267598867416382,
+        10.576644897460938,
+        0.8941249251365662
+      ],
+      "parent": 230,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.8944352269172668
+    },
+    {
+      "name": "Q_2_10",
+      "english": "Skirt_2_10",
+      "position": [
+        -1.6601344347000122,
+        10.612068176269531,
+        0.39649415016174316
+      ],
+      "parent": 231,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 15.861554026603699
+    },
+    {
+      "name": "Q_2_11",
+      "english": "Skirt_2_11",
+      "position": [
+        -1.906456470489502,
+        10.649317741394043,
+        -0.24051110446453094
+      ],
+      "parent": 232,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 33.2269868850708
+    },
+    {
+      "name": "Q_2_12",
+      "english": "Skirt_2_12",
+      "position": [
+        -1.823135256767273,
+        10.673019409179688,
+        -0.8021829128265381
+      ],
+      "parent": 233,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 55.76743704080582
+    },
+    {
+      "name": "Q_2_13",
+      "english": "Skirt_2_13",
+      "position": [
+        -1.424576997756958,
+        10.683942794799805,
+        -1.2606168985366821
+      ],
+      "parent": 234,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 41.287172734737396
+    },
+    {
+      "name": "Q_2_14",
+      "english": "Skirt_2_14",
+      "position": [
+        -0.7796970009803772,
+        10.687067985534668,
+        -1.5718432664871216
+      ],
+      "parent": 235,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.9770485758781433
+    },
+    {
+      "name": "Q_3_1",
+      "english": "Skirt_3_1",
+      "position": [
+        0.8542791604995728,
+        10.248530387878418,
+        -1.5944231748580933
+      ],
+      "parent": 237,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.4759026169776917
+    },
+    {
+      "name": "Q_3_2",
+      "english": "Skirt_3_2",
+      "position": [
+        1.5608456134796143,
+        10.257756233215332,
+        -1.25978422164917
+      ],
+      "parent": 238,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.55687415599823
+    },
+    {
+      "name": "Q_3_3",
+      "english": "Skirt_3_3",
+      "position": [
+        1.9975275993347168,
+        10.24892520904541,
+        -0.7688114047050476
+      ],
+      "parent": 239,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.433909296989441
+    },
+    {
+      "name": "Q_3_4",
+      "english": "Skirt_3_4",
+      "position": [
+        2.0888192653656006,
+        10.201197624206543,
+        -0.15799519419670105
+      ],
+      "parent": 240,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.6018471121788025
+    },
+    {
+      "name": "Q_3_5",
+      "english": "Skirt_3_5",
+      "position": [
+        1.8189345598220825,
+        10.10950756072998,
+        0.5645568370819092
+      ],
+      "parent": 241,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.6504007577896118
+    },
+    {
+      "name": "Q_3_6",
+      "english": "Skirt_3_6",
+      "position": [
+        1.2345398664474487,
+        10.0154390335083,
+        1.1270759105682373
+      ],
+      "parent": 242,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 3.2421626448631287
+    },
+    {
+      "name": "Q_3_7",
+      "english": "Skirt_3_7",
+      "position": [
+        0.4366818964481354,
+        9.955623626708984,
+        1.4341821670532227
+      ],
+      "parent": 243,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 4.000853955745697
+    },
+    {
+      "name": "Q_3_8",
+      "english": "Skirt_3_8",
+      "position": [
+        -0.4366825520992279,
+        9.955623626708984,
+        1.434182047843933
+      ],
+      "parent": 244,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 4.000854969024658
+    },
+    {
+      "name": "Q_3_9",
+      "english": "Skirt_3_9",
+      "position": [
+        -1.2345401048660278,
+        10.015439987182617,
+        1.127075433731079
+      ],
+      "parent": 245,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 3.2421611547470093
+    },
+    {
+      "name": "Q_3_10",
+      "english": "Skirt_3_10",
+      "position": [
+        -1.8189345598220825,
+        10.109508514404297,
+        0.5645560026168823
+      ],
+      "parent": 246,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.6504000425338745
+    },
+    {
+      "name": "Q_3_11",
+      "english": "Skirt_3_11",
+      "position": [
+        -2.0888187885284424,
+        10.201197624206543,
+        -0.1579960286617279
+      ],
+      "parent": 247,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.6018476486206055
+    },
+    {
+      "name": "Q_3_12",
+      "english": "Skirt_3_12",
+      "position": [
+        -1.9975271224975586,
+        10.24892520904541,
+        -0.7688120007514954
+      ],
+      "parent": 248,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.4339101314544678
+    },
+    {
+      "name": "Q_3_13",
+      "english": "Skirt_3_13",
+      "position": [
+        -1.5608450174331665,
+        10.257756233215332,
+        -1.2597845792770386
+      ],
+      "parent": 249,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.5568724870681763
+    },
+    {
+      "name": "Q_3_14",
+      "english": "Skirt_3_14",
+      "position": [
+        -0.8542788028717041,
+        10.248530387878418,
+        -1.594423532485962
+      ],
+      "parent": 250,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.492601215839386
+    },
+    {
+      "name": "Q_4_1",
+      "english": "Skirt_4_1",
+      "position": [
+        0.9288610816001892,
+        9.810017585754395,
+        -1.6165502071380615
+      ],
+      "parent": 251,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.991650402545929
+    },
+    {
+      "name": "Q_4_2",
+      "english": "Skirt_4_2",
+      "position": [
+        1.6971136331558228,
+        9.831644058227539,
+        -1.2576807737350464
+      ],
+      "parent": 252,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.9839580655097961
+    },
+    {
+      "name": "Q_4_3",
+      "english": "Skirt_4_3",
+      "position": [
+        2.171919822692871,
+        9.824901580810547,
+        -0.7342144846916199
+      ],
+      "parent": 253,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.0160419344902039
+    },
+    {
+      "name": "Q_4_4",
+      "english": "Skirt_4_4",
+      "position": [
+        2.271181344985962,
+        9.752035140991211,
+        -0.07752861082553864
+      ],
+      "parent": 254,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.9256067276000977
+    },
+    {
+      "name": "Q_4_5",
+      "english": "Skirt_4_5",
+      "position": [
+        1.977734923362732,
+        9.601906776428223,
+        0.7216841578483582
+      ],
+      "parent": 255,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.8022762537002563
+    },
+    {
+      "name": "Q_4_6",
+      "english": "Skirt_4_6",
+      "position": [
+        1.3423199653625488,
+        9.445993423461914,
+        1.3408982753753662
+      ],
+      "parent": 256,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 3.1967557072639465
+    },
+    {
+      "name": "Q_4_7",
+      "english": "Skirt_4_7",
+      "position": [
+        0.4748059809207916,
+        9.346320152282715,
+        1.677843451499939
+      ],
+      "parent": 257,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.5753617882728577
+    },
+    {
+      "name": "Q_4_8",
+      "english": "Skirt_4_8",
+      "position": [
+        -0.47480663657188416,
+        9.346320152282715,
+        1.677843451499939
+      ],
+      "parent": 258,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.575364053249359
+    },
+    {
+      "name": "Q_4_9",
+      "english": "Skirt_4_9",
+      "position": [
+        -1.3423203229904175,
+        9.44599437713623,
+        1.340897798538208
+      ],
+      "parent": 259,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 3.1967540979385376
+    },
+    {
+      "name": "Q_4_10",
+      "english": "Skirt_4_10",
+      "position": [
+        -1.9777346849441528,
+        9.601907730102539,
+        0.7216833233833313
+      ],
+      "parent": 260,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.8022757768630981
+    },
+    {
+      "name": "Q_4_11",
+      "english": "Skirt_4_11",
+      "position": [
+        -2.2711806297302246,
+        9.752035140991211,
+        -0.07752948254346848
+      ],
+      "parent": 261,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.9256055951118469
+    },
+    {
+      "name": "Q_4_12",
+      "english": "Skirt_4_12",
+      "position": [
+        -2.171919107437134,
+        9.824901580810547,
+        -0.7342150807380676
+      ],
+      "parent": 262,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.0160440802574158
+    },
+    {
+      "name": "Q_4_13",
+      "english": "Skirt_4_13",
+      "position": [
+        -1.697113037109375,
+        9.831644058227539,
+        -1.257681131362915
+      ],
+      "parent": 263,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.9839559197425842
+    },
+    {
+      "name": "Q_4_14",
+      "english": "Skirt_4_14",
+      "position": [
+        -0.9288606643676758,
+        9.810017585754395,
+        -1.6165504455566406
+      ],
+      "parent": 264,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.991650640964508
+    },
+    {
+      "name": "Q_5_1",
+      "english": "Skirt_5_1",
+      "position": [
+        1.0034430027008057,
+        9.371403694152832,
+        -1.6383334398269653
+      ],
+      "parent": 265,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.5772674679756165
+    },
+    {
+      "name": "Q_5_2",
+      "english": "Skirt_5_2",
+      "position": [
+        1.8333815336227417,
+        9.405241966247559,
+        -1.2546136379241943
+      ],
+      "parent": 266,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.42273253202438354
+    },
+    {
+      "name": "Q_5_3",
+      "english": "Skirt_5_3",
+      "position": [
+        2.3463120460510254,
+        9.400598526000977,
+        -0.6986880898475647
+      ],
+      "parent": 267,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.8805245757102966
+    },
+    {
+      "name": "Q_5_4",
+      "english": "Skirt_5_4",
+      "position": [
+        2.4535434246063232,
+        9.30219554901123,
+        0.0020006655249744654
+      ],
+      "parent": 268,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.485455095767975
+    },
+    {
+      "name": "Q_5_5",
+      "english": "Skirt_5_5",
+      "position": [
+        2.1365349292755127,
+        9.091315269470215,
+        0.8734671473503113
+      ],
+      "parent": 269,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.416041612625122
+    },
+    {
+      "name": "Q_5_6",
+      "english": "Skirt_5_6",
+      "position": [
+        1.4501001834869385,
+        8.872036933898926,
+        1.544985294342041
+      ],
+      "parent": 270,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.4027739763259888
+    },
+    {
+      "name": "Q_5_7",
+      "english": "Skirt_5_7",
+      "position": [
+        0.5129300951957703,
+        8.731775283813477,
+        1.9090142250061035
+      ],
+      "parent": 271,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.315206229686737
+    },
+    {
+      "name": "Q_5_8",
+      "english": "Skirt_5_8",
+      "position": [
+        -0.5129307508468628,
+        8.731775283813477,
+        1.909014344215393
+      ],
+      "parent": 272,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.3152037262916565
+    },
+    {
+      "name": "Q_5_9",
+      "english": "Skirt_5_9",
+      "position": [
+        -1.4501005411148071,
+        8.87203598022461,
+        1.5449848175048828
+      ],
+      "parent": 273,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.4027751088142395
+    },
+    {
+      "name": "Q_5_10",
+      "english": "Skirt_5_10",
+      "position": [
+        -2.1365346908569336,
+        9.091315269470215,
+        0.8734663128852844
+      ],
+      "parent": 274,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.4160417914390564
+    },
+    {
+      "name": "Q_5_11",
+      "english": "Skirt_5_11",
+      "position": [
+        -2.453542947769165,
+        9.30219554901123,
+        0.0019997572526335716
+      ],
+      "parent": 275,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.485456109046936
+    },
+    {
+      "name": "Q_5_12",
+      "english": "Skirt_5_12",
+      "position": [
+        -2.346311092376709,
+        9.400598526000977,
+        -0.6986886858940125
+      ],
+      "parent": 276,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.8805217742919922
+    },
+    {
+      "name": "Q_5_13",
+      "english": "Skirt_5_13",
+      "position": [
+        -1.8333810567855835,
+        9.405241966247559,
+        -1.2546141147613525
+      ],
+      "parent": 277,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.422732949256897
+    },
+    {
+      "name": "Q_5_14",
+      "english": "Skirt_5_14",
+      "position": [
+        -1.003442406654358,
+        9.371403694152832,
+        -1.6383336782455444
+      ],
+      "parent": 278,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.577267050743103
+    },
+    {
+      "name": "Q_6_1",
+      "english": "Skirt_6_1",
+      "position": [
+        1.078024983406067,
+        8.932594299316406,
+        -1.6598647832870483
+      ],
+      "parent": 279,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.500934898853302
+    },
+    {
+      "name": "Q_6_2",
+      "english": "Skirt_6_2",
+      "position": [
+        1.9696496725082397,
+        8.97829818725586,
+        -1.250840663909912
+      ],
+      "parent": 280,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.614289402961731
+    },
+    {
+      "name": "Q_6_3",
+      "english": "Skirt_6_3",
+      "position": [
+        2.5207040309906006,
+        8.975774765014648,
+        -0.662480890750885
+      ],
+      "parent": 281,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.0261356830596924
+    },
+    {
+      "name": "Q_6_4",
+      "english": "Skirt_6_4",
+      "position": [
+        2.6359055042266846,
+        8.851954460144043,
+        0.08141463994979858
+      ],
+      "parent": 282,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.273453414440155
+    },
+    {
+      "name": "Q_6_5",
+      "english": "Skirt_6_5",
+      "position": [
+        2.295335292816162,
+        8.579292297363281,
+        1.0240681171417236
+      ],
+      "parent": 283,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.405730366706848
+    },
+    {
+      "name": "Q_6_6",
+      "english": "Skirt_6_6",
+      "position": [
+        1.5578805208206177,
+        8.296374320983887,
+        1.7463624477386475
+      ],
+      "parent": 284,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.3939489126205444
+    },
+    {
+      "name": "Q_6_7",
+      "english": "Skirt_6_7",
+      "position": [
+        0.5510541796684265,
+        8.115574836730957,
+        2.136381149291992
+      ],
+      "parent": 285,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.2855085730552673
+    },
+    {
+      "name": "Q_6_8",
+      "english": "Skirt_6_8",
+      "position": [
+        -0.5510548949241638,
+        8.115574836730957,
+        2.136381149291992
+      ],
+      "parent": 286,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.285507023334503
+    },
+    {
+      "name": "Q_6_9",
+      "english": "Skirt_6_9",
+      "position": [
+        -1.5578808784484863,
+        8.296374320983887,
+        1.7463620901107788
+      ],
+      "parent": 287,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.3939488530158997
+    },
+    {
+      "name": "Q_6_10",
+      "english": "Skirt_6_10",
+      "position": [
+        -2.295335054397583,
+        8.579292297363281,
+        1.0240671634674072
+      ],
+      "parent": 288,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.405730724334717
+    },
+    {
+      "name": "Q_6_11",
+      "english": "Skirt_6_11",
+      "position": [
+        -2.6359050273895264,
+        8.851954460144043,
+        0.08141371607780457
+      ],
+      "parent": 289,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.2734534740447998
+    },
+    {
+      "name": "Q_6_12",
+      "english": "Skirt_6_12",
+      "position": [
+        -2.5207033157348633,
+        8.975774765014648,
+        -0.6624814867973328
+      ],
+      "parent": 290,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.0261366367340088
+    },
+    {
+      "name": "Q_6_13",
+      "english": "Skirt_6_13",
+      "position": [
+        -1.9696491956710815,
+        8.97829818725586,
+        -1.2508411407470703
+      ],
+      "parent": 291,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.6142876148223877
+    },
+    {
+      "name": "Q_6_14",
+      "english": "Skirt_6_14",
+      "position": [
+        -1.0780245065689087,
+        8.932594299316406,
+        -1.6598650217056274
+      ],
+      "parent": 292,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.5009344220161438
+    },
+    {
+      "name": "Q_7_1",
+      "english": "Skirt_7_1",
+      "position": [
+        1.1526069641113281,
+        8.493542671203613,
+        -1.6812185049057007
+      ],
+      "parent": 293,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.1844587326049805
+    },
+    {
+      "name": "Q_7_2",
+      "english": "Skirt_7_2",
+      "position": [
+        2.1059176921844482,
+        8.550671577453613,
+        -1.2465697526931763
+      ],
+      "parent": 294,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.6981518268585205
+    },
+    {
+      "name": "Q_7_3",
+      "english": "Skirt_7_3",
+      "position": [
+        2.695096254348755,
+        8.550289154052734,
+        -0.6257935762405396
+      ],
+      "parent": 295,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.117389440536499
+    },
+    {
+      "name": "Q_7_4",
+      "english": "Skirt_7_4",
+      "position": [
+        2.818267822265625,
+        8.401509284973145,
+        0.1612459421157837
+      ],
+      "parent": 296,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.815954864025116
+    },
+    {
+      "name": "Q_7_5",
+      "english": "Skirt_7_5",
+      "position": [
+        2.4541356563568115,
+        8.066906929016113,
+        1.1762207746505737
+      ],
+      "parent": 297,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.057047724723816
+    },
+    {
+      "name": "Q_7_6",
+      "english": "Skirt_7_6",
+      "position": [
+        1.6656608581542969,
+        7.720897674560547,
+        1.94968843460083
+      ],
+      "parent": 298,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.637228488922119
+    },
+    {
+      "name": "Q_7_7",
+      "english": "Skirt_7_7",
+      "position": [
+        0.5891782641410828,
+        7.500110626220703,
+        2.365732192993164
+      ],
+      "parent": 299,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.9897704124450684
+    },
+    {
+      "name": "Q_7_8",
+      "english": "Skirt_7_8",
+      "position": [
+        -0.5891790390014648,
+        7.500110626220703,
+        2.365732192993164
+      ],
+      "parent": 300,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.98976868391037
+    },
+    {
+      "name": "Q_7_9",
+      "english": "Skirt_7_9",
+      "position": [
+        -1.665661334991455,
+        7.720897197723389,
+        1.9496879577636719
+      ],
+      "parent": 301,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.6372281312942505
+    },
+    {
+      "name": "Q_7_10",
+      "english": "Skirt_7_10",
+      "position": [
+        -2.4541354179382324,
+        8.066906929016113,
+        1.1762199401855469
+      ],
+      "parent": 302,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.0570479035377502
+    },
+    {
+      "name": "Q_7_11",
+      "english": "Skirt_7_11",
+      "position": [
+        -2.818267583847046,
+        8.401509284973145,
+        0.16124500334262848
+      ],
+      "parent": 303,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.81595379114151
+    },
+    {
+      "name": "Q_7_12",
+      "english": "Skirt_7_12",
+      "position": [
+        -2.6950953006744385,
+        8.550289154052734,
+        -0.6257941722869873
+      ],
+      "parent": 304,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.1173914670944214
+    },
+    {
+      "name": "Q_7_13",
+      "english": "Skirt_7_13",
+      "position": [
+        -2.10591721534729,
+        8.550671577453613,
+        -1.2465702295303345
+      ],
+      "parent": 305,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.698150396347046
+    },
+    {
+      "name": "Q_7_14",
+      "english": "Skirt_7_14",
+      "position": [
+        -1.15260648727417,
+        8.493542671203613,
+        -1.6812188625335693
+      ],
+      "parent": 306,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.1844581365585327
+    },
+    {
+      "name": "Q_8_1",
+      "english": "Skirt_8_1",
+      "position": [
+        1.2271891832351685,
+        8.054232597351074,
+        -1.702451229095459
+      ],
+      "parent": 307,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.716764509677887
+    },
+    {
+      "name": "Q_8_2",
+      "english": "Skirt_8_2",
+      "position": [
+        2.2421860694885254,
+        8.122323036193848,
+        -1.2419594526290894
+      ],
+      "parent": 308,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.8939153552055359
+    },
+    {
+      "name": "Q_8_3",
+      "english": "Skirt_8_3",
+      "position": [
+        2.8694887161254883,
+        8.12410831451416,
+        -0.5887788534164429
+      ],
+      "parent": 309,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.498993158340454
+    },
+    {
+      "name": "Q_8_4",
+      "english": "Skirt_8_4",
+      "position": [
+        3.0006306171417236,
+        7.950973987579346,
+        0.24173805117607117
+      ],
+      "parent": 310,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.7593814134597778
+    },
+    {
+      "name": "Q_8_5",
+      "english": "Skirt_8_5",
+      "position": [
+        2.612936019897461,
+        7.554732322692871,
+        1.331230878829956
+      ],
+      "parent": 311,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.081706941127777
+    },
+    {
+      "name": "Q_8_6",
+      "english": "Skirt_8_6",
+      "position": [
+        1.773441195487976,
+        7.146576881408691,
+        2.157254457473755
+      ],
+      "parent": 312,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.2044647336006165
+    },
+    {
+      "name": "Q_8_7",
+      "english": "Skirt_8_7",
+      "position": [
+        0.6273024082183838,
+        6.886580944061279,
+        2.5999562740325928
+      ],
+      "parent": 313,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 3.844776690006256
+    },
+    {
+      "name": "Q_8_8",
+      "english": "Skirt_8_8",
+      "position": [
+        -0.6273032426834106,
+        6.8865814208984375,
+        2.5999560356140137
+      ],
+      "parent": 314,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 3.8447717428207397
+    },
+    {
+      "name": "Q_8_9",
+      "english": "Skirt_8_9",
+      "position": [
+        -1.7734416723251343,
+        7.146576404571533,
+        2.1572539806365967
+      ],
+      "parent": 315,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.2044652104377747
+    },
+    {
+      "name": "Q_8_10",
+      "english": "Skirt_8_10",
+      "position": [
+        -2.612936019897461,
+        7.554732322692871,
+        1.3312300443649292
+      ],
+      "parent": 316,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.0817072987556458
+    },
+    {
+      "name": "Q_8_11",
+      "english": "Skirt_8_11",
+      "position": [
+        -3.0006306171417236,
+        7.950973987579346,
+        0.24173709750175476
+      ],
+      "parent": 317,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.7593815922737122
+    },
+    {
+      "name": "Q_8_12",
+      "english": "Skirt_8_12",
+      "position": [
+        -2.869488477706909,
+        8.12410831451416,
+        -0.5887793898582458
+      ],
+      "parent": 318,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.498991847038269
+    },
+    {
+      "name": "Q_8_13",
+      "english": "Skirt_8_13",
+      "position": [
+        -2.2421858310699463,
+        8.122323036193848,
+        -1.2419599294662476
+      ],
+      "parent": 319,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.8939156532287598
+    },
+    {
+      "name": "Q_8_14",
+      "english": "Skirt_8_14",
+      "position": [
+        -1.2271887063980103,
+        8.054232597351074,
+        -1.702451467514038
+      ],
+      "parent": 320,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.7167638540267944
+    },
+    {
+      "name": "Q_9_1",
+      "english": "Skirt_9_1",
+      "position": [
+        1.3017712831497192,
+        7.614692211151123,
+        -1.7236015796661377
+      ],
+      "parent": 321,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.03966552019119263
+    },
+    {
+      "name": "Q_9_2",
+      "english": "Skirt_9_2",
+      "position": [
+        2.3784542083740234,
+        7.693330764770508,
+        -1.2371183633804321
+      ],
+      "parent": 322,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.398703932762146
+    },
+    {
+      "name": "Q_9_3",
+      "english": "Skirt_9_3",
+      "position": [
+        3.0438809394836426,
+        7.697307586669922,
+        -0.5515414476394653
+      ],
+      "parent": 323,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.3677940964698792
+    },
+    {
+      "name": "Q_9_4",
+      "english": "Skirt_9_4",
+      "position": [
+        3.182992935180664,
+        7.500380516052246,
+        0.32284486293792725
+      ],
+      "parent": 324,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.302861750125885
+    },
+    {
+      "name": "Q_9_5",
+      "english": "Skirt_9_5",
+      "position": [
+        2.7717363834381104,
+        7.042855739593506,
+        1.4889757633209229
+      ],
+      "parent": 325,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.8909747004508972
+    },
+    {
+      "name": "Q_9_6",
+      "english": "Skirt_9_6",
+      "position": [
+        1.8812216520309448,
+        6.573464393615723,
+        2.3689844608306885
+      ],
+      "parent": 326,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.2113967537879944
+    },
+    {
+      "name": "Q_9_7",
+      "english": "Skirt_9_7",
+      "position": [
+        0.6654265522956848,
+        6.274994373321533,
+        2.8390424251556396
+      ],
+      "parent": 327,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.288605034351349
+    },
+    {
+      "name": "Q_9_8",
+      "english": "Skirt_9_8",
+      "position": [
+        -0.6654275059700012,
+        6.274994850158691,
+        2.8390421867370605
+      ],
+      "parent": 328,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.2886029481887817
+    },
+    {
+      "name": "Q_9_9",
+      "english": "Skirt_9_9",
+      "position": [
+        -1.8812222480773926,
+        6.573464393615723,
+        2.3689839839935303
+      ],
+      "parent": 329,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.211395263671875
+    },
+    {
+      "name": "Q_9_10",
+      "english": "Skirt_9_10",
+      "position": [
+        -2.7717366218566895,
+        7.042855739593506,
+        1.4889750480651855
+      ],
+      "parent": 330,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.8909767270088196
+    },
+    {
+      "name": "Q_9_11",
+      "english": "Skirt_9_11",
+      "position": [
+        -3.182992935180664,
+        7.500380516052246,
+        0.3228439688682556
+      ],
+      "parent": 331,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.3028610348701477
+    },
+    {
+      "name": "Q_9_12",
+      "english": "Skirt_9_12",
+      "position": [
+        -3.0438809394836426,
+        7.697307586669922,
+        -0.5515418648719788
+      ],
+      "parent": 332,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.3677926659584045
+    },
+    {
+      "name": "Q_9_13",
+      "english": "Skirt_9_13",
+      "position": [
+        -2.3784539699554443,
+        7.693330764770508,
+        -1.2371187210083008
+      ],
+      "parent": 333,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.3987039923667908
+    },
+    {
+      "name": "Q_9_14",
+      "english": "Skirt_9_14",
+      "position": [
+        -1.301770806312561,
+        7.614692211151123,
+        -1.7236018180847168
+      ],
+      "parent": 334,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.0396655797958374
+    },
+    {
+      "name": "Q_10_1",
+      "english": "Skirt_10_1",
+      "position": [
+        1.3763532638549805,
+        7.174989223480225,
+        -1.7446904182434082
+      ],
+      "parent": 335,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.0
+    },
+    {
+      "name": "Q_10_2",
+      "english": "Skirt_10_2",
+      "position": [
+        2.5147225856781006,
+        7.263877868652344,
+        -1.2321051359176636
+      ],
+      "parent": 336,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.3085933327674866
+    },
+    {
+      "name": "Q_10_3",
+      "english": "Skirt_10_3",
+      "position": [
+        3.218273162841797,
+        7.270062446594238,
+        -0.5141380429267883
+      ],
+      "parent": 337,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.3172255754470825
+    },
+    {
+      "name": "Q_10_4",
+      "english": "Skirt_10_4",
+      "position": [
+        3.3653554916381836,
+        7.049677848815918,
+        0.40423133969306946
+      ],
+      "parent": 338,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.1392940282821655
+    },
+    {
+      "name": "Q_10_5",
+      "english": "Skirt_10_5",
+      "position": [
+        2.9305367469787598,
+        6.530868053436279,
+        1.6479047536849976
+      ],
+      "parent": 339,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.23488706350326538
+    },
+    {
+      "name": "Q_10_6",
+      "english": "Skirt_10_6",
+      "position": [
+        1.9890021085739136,
+        6.000692844390869,
+        2.5824358463287354
+      ],
+      "parent": 340,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.0
+    },
+    {
+      "name": "Q_10_7",
+      "english": "Skirt_10_7",
+      "position": [
+        0.7035506963729858,
+        5.664165019989014,
+        3.080080986022949
+      ],
+      "parent": 341,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.5000015497207642
+    },
+    {
+      "name": "Q_10_8",
+      "english": "Skirt_10_8",
+      "position": [
+        -0.703551709651947,
+        5.66416597366333,
+        3.080080509185791
+      ],
+      "parent": 342,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.4999984502792358
+    },
+    {
+      "name": "Q_10_9",
+      "english": "Skirt_10_9",
+      "position": [
+        -1.9890025854110718,
+        6.000693321228027,
+        2.582435369491577
+      ],
+      "parent": 343,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.0
+    },
+    {
+      "name": "Q_10_10",
+      "english": "Skirt_10_10",
+      "position": [
+        -2.930537223815918,
+        6.530868053436279,
+        1.6479038000106812
+      ],
+      "parent": 344,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.23488783836364746
+    },
+    {
+      "name": "Q_10_11",
+      "english": "Skirt_10_11",
+      "position": [
+        -3.3653554916381836,
+        7.049678325653076,
+        0.40423041582107544
+      ],
+      "parent": 345,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.1392948031425476
+    },
+    {
+      "name": "Q_10_12",
+      "english": "Skirt_10_12",
+      "position": [
+        -3.218273401260376,
+        7.270062446594238,
+        -0.514138400554657
+      ],
+      "parent": 346,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.3172240853309631
+    },
+    {
+      "name": "Q_10_13",
+      "english": "Skirt_10_13",
+      "position": [
+        -2.5147223472595215,
+        7.263877868652344,
+        -1.2321053743362427
+      ],
+      "parent": 347,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.3085932731628418
+    },
+    {
+      "name": "Q_10_14",
+      "english": "Skirt_10_14",
+      "position": [
+        -1.3763529062271118,
+        7.174989223480225,
+        -1.7446907758712769
+      ],
+      "parent": 348,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.0
+    },
+    {
+      "name": "Q_11_1",
+      "english": "Skirt_11_1",
+      "position": [
+        1.4509354829788208,
+        6.735224723815918,
+        -1.765721082687378
+      ],
+      "parent": 349,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.0
+    },
+    {
+      "name": "Q_11_2",
+      "english": "Skirt_11_2",
+      "position": [
+        2.6509904861450195,
+        6.834256649017334,
+        -1.2269285917282104
+      ],
+      "parent": 350,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.0
+    },
+    {
+      "name": "Q_11_3",
+      "english": "Skirt_11_3",
+      "position": [
+        3.392665147781372,
+        6.842654705047607,
+        -0.4765772521495819
+      ],
+      "parent": 351,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.9261763691902161
+    },
+    {
+      "name": "Q_11_4",
+      "english": "Skirt_11_4",
+      "position": [
+        3.547717809677124,
+        6.598733425140381,
+        0.48527297377586365
+      ],
+      "parent": 352,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 5.604333996772766
+    },
+    {
+      "name": "Q_11_5",
+      "english": "Skirt_11_5",
+      "position": [
+        3.089337110519409,
+        6.017870903015137,
+        1.8050386905670166
+      ],
+      "parent": 353,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 15.293597757816315
+    },
+    {
+      "name": "Q_11_6",
+      "english": "Skirt_11_6",
+      "position": [
+        2.0967824459075928,
+        5.426477909088135,
+        2.792799234390259
+      ],
+      "parent": 354,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.0
+    },
+    {
+      "name": "Q_11_7",
+      "english": "Skirt_11_7",
+      "position": [
+        0.7416748404502869,
+        5.051715850830078,
+        3.3172638416290283
+      ],
+      "parent": 355,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.0
+    },
+    {
+      "name": "Q_11_8",
+      "english": "Skirt_11_8",
+      "position": [
+        -0.741675853729248,
+        5.051715850830078,
+        3.317263126373291
+      ],
+      "parent": 356,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.0
+    },
+    {
+      "name": "Q_11_9",
+      "english": "Skirt_11_9",
+      "position": [
+        -2.09678316116333,
+        5.426478385925293,
+        2.7927985191345215
+      ],
+      "parent": 357,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.0
+    },
+    {
+      "name": "Q_11_10",
+      "english": "Skirt_11_10",
+      "position": [
+        -3.0893375873565674,
+        6.017870903015137,
+        1.8050377368927002
+      ],
+      "parent": 358,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 15.293636202812195
+    },
+    {
+      "name": "Q_11_11",
+      "english": "Skirt_11_11",
+      "position": [
+        -3.547718048095703,
+        6.598733425140381,
+        0.48527202010154724
+      ],
+      "parent": 359,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 5.604331016540527
+    },
+    {
+      "name": "Q_11_12",
+      "english": "Skirt_11_12",
+      "position": [
+        -3.3926656246185303,
+        6.842654705047607,
+        -0.47657760977745056
+      ],
+      "parent": 360,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.9261752367019653
+    },
+    {
+      "name": "Q_11_13",
+      "english": "Skirt_11_13",
+      "position": [
+        -2.6509902477264404,
+        6.834256649017334,
+        -1.2269290685653687
+      ],
+      "parent": 361,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.0
+    },
+    {
+      "name": "Q_11_14",
+      "english": "Skirt_11_14",
+      "position": [
+        -1.4509350061416626,
+        6.735224723815918,
+        -1.765721321105957
+      ],
+      "parent": 362,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.0
+    },
+    {
+      "name": "Q_12_1",
+      "english": "Skirt_12_1",
+      "position": [
+        1.5255171060562134,
+        6.295544624328613,
+        -1.7866791486740112
+      ],
+      "parent": 363,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "Q_12_2",
+      "english": "Skirt_12_2",
+      "position": [
+        2.7872583866119385,
+        6.404870510101318,
+        -1.221548318862915
+      ],
+      "parent": 364,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "Q_12_3",
+      "english": "Skirt_12_3",
+      "position": [
+        3.5670573711395264,
+        6.415473937988281,
+        -0.4388200640678406
+      ],
+      "parent": 365,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "Q_12_4",
+      "english": "Skirt_12_4",
+      "position": [
+        3.7300796508789062,
+        6.147332191467285,
+        0.565055787563324
+      ],
+      "parent": 366,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "Q_12_5",
+      "english": "Skirt_12_5",
+      "position": [
+        3.2481372356414795,
+        5.502474784851074,
+        1.9559701681137085
+      ],
+      "parent": 367,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "Q_12_6",
+      "english": "Skirt_12_6",
+      "position": [
+        2.2045626640319824,
+        4.848115921020508,
+        2.992896318435669
+      ],
+      "parent": 368,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "Q_12_7",
+      "english": "Skirt_12_7",
+      "position": [
+        0.7797988653182983,
+        4.43407678604126,
+        3.541881799697876
+      ],
+      "parent": 369,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "Q_12_8",
+      "english": "Skirt_12_8",
+      "position": [
+        -0.7797998785972595,
+        4.43407678604126,
+        3.541881561279297
+      ],
+      "parent": 370,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "Q_12_9",
+      "english": "Skirt_12_9",
+      "position": [
+        -2.2045633792877197,
+        4.848116397857666,
+        2.99289608001709
+      ],
+      "parent": 371,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "Q_12_10",
+      "english": "Skirt_12_10",
+      "position": [
+        -3.2481374740600586,
+        5.502474784851074,
+        1.955969214439392
+      ],
+      "parent": 372,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "Q_12_11",
+      "english": "Skirt_12_11",
+      "position": [
+        -3.7300796508789062,
+        6.147332668304443,
+        0.5650548934936523
+      ],
+      "parent": 373,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "Q_12_12",
+      "english": "Skirt_12_12",
+      "position": [
+        -3.5670573711395264,
+        6.415473937988281,
+        -0.438820481300354
+      ],
+      "parent": 374,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "Q_12_13",
+      "english": "Skirt_12_13",
+      "position": [
+        -2.7872581481933594,
+        6.404870986938477,
+        -1.2215486764907837
+      ],
+      "parent": 375,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "Q_12_14",
+      "english": "Skirt_12_14",
+      "position": [
+        -1.5255167484283447,
+        6.295544624328613,
+        -1.7866795063018799
+      ],
+      "parent": 376,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "左裙饰",
+      "english": " R Finger11",
+      "position": [
+        4.128292083740234,
+        6.240005016326904,
+        0.9242650270462036
+      ],
+      "parent": 366,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 26,
+      "influence": 34.1758918762207
+    },
+    {
+      "name": "右裙饰",
+      "english": " R Finger11",
+      "position": [
+        -4.128292083740234,
+        6.240005016326904,
+        0.9242650270462036
+      ],
+      "parent": 373,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 26,
+      "influence": 34.17585754394531
+    },
+    {
+      "name": "S_0_1",
+      "english": "Skirt_0_1",
+      "position": [
+        4.036133759655058e-06,
+        11.683618545532227,
+        1.054351568222046
+      ],
+      "parent": 7,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 22.408019423484802
+    },
+    {
+      "name": "S_1_1",
+      "english": "Skirt_1_1",
+      "position": [
+        4.036133759655058e-06,
+        11.513005256652832,
+        1.2438374757766724
+      ],
+      "parent": 393,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 48.01290237903595
+    },
+    {
+      "name": "S_2_1",
+      "english": "Skirt_2_1",
+      "position": [
+        4.036133759655058e-06,
+        11.342391014099121,
+        1.4333239793777466
+      ],
+      "parent": 394,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 44.8658812046051
+    },
+    {
+      "name": "S_3_1",
+      "english": "Skirt_3_1",
+      "position": [
+        4.036133759655058e-06,
+        11.171775817871094,
+        1.6228101253509521
+      ],
+      "parent": 395,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 23.09937882423401
+    },
+    {
+      "name": "S_4_1",
+      "english": "Skirt_4_1",
+      "position": [
+        4.036133759655058e-06,
+        11.001161575317383,
+        1.812296748161316
+      ],
+      "parent": 396,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 52.712217569351196
+    },
+    {
+      "name": "S_5_1",
+      "english": "Skirt_5_1",
+      "position": [
+        4.036133759655058e-06,
+        10.830546379089355,
+        2.0017833709716797
+      ],
+      "parent": 397,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 39.7984824180603
+    },
+    {
+      "name": "S_6_1",
+      "english": "Skirt_6_1",
+      "position": [
+        4.036133759655058e-06,
+        10.659932136535645,
+        2.191269636154175
+      ],
+      "parent": 398,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 20.21243965625763
+    },
+    {
+      "name": "S_7_1",
+      "english": "Skirt_7_1",
+      "position": [
+        4.036133759655058e-06,
+        10.48931884765625,
+        2.380756139755249
+      ],
+      "parent": 399,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 60.24083513021469
+    },
+    {
+      "name": "S_8_1",
+      "english": "Skirt_8_1",
+      "position": [
+        4.036133759655058e-06,
+        10.318704605102539,
+        2.5702426433563232
+      ],
+      "parent": 400,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 58.289604008197784
+    },
+    {
+      "name": "S_9_1",
+      "english": "Skirt_9_1",
+      "position": [
+        4.036133759655058e-06,
+        10.148090362548828,
+        2.7597291469573975
+      ],
+      "parent": 401,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 18.076323628425598
+    },
+    {
+      "name": "S_10_1",
+      "english": "Skirt_10_1",
+      "position": [
+        4.036133759655058e-06,
+        9.977476119995117,
+        2.9492149353027344
+      ],
+      "parent": 402,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 12.224470853805542
+    },
+    {
+      "name": "S_11_1",
+      "english": "Skirt_11_1",
+      "position": [
+        4.036133759655058e-06,
+        9.80686092376709,
+        3.1387014389038086
+      ],
+      "parent": 403,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 10.206675410270691
+    },
+    {
+      "name": "S_12_1",
+      "english": "Skirt_12_1",
+      "position": [
+        4.036133759655058e-06,
+        9.636247634887695,
+        3.3281877040863037
+      ],
+      "parent": 404,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 13.308036148548126
+    },
+    {
+      "name": "S_13_1",
+      "english": "Skirt_13_1",
+      "position": [
+        4.036133759655058e-06,
+        9.4656343460083,
+        3.5176734924316406
+      ],
+      "parent": 405,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 15.825119376182556
+    },
+    {
+      "name": "S_14_1",
+      "english": "Skirt_14_1",
+      "position": [
+        4.036133759655058e-06,
+        9.295019149780273,
+        3.7071595191955566
+      ],
+      "parent": 406,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 20.56026202440262
+    },
+    {
+      "name": "S_15_1",
+      "english": "Skirt_15_1",
+      "position": [
+        4.036133759655058e-06,
+        9.124405860900879,
+        3.8966455459594727
+      ],
+      "parent": 407,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 11.159411787986755
+    },
+    {
+      "name": "S_16_1",
+      "english": "Skirt_16_1",
+      "position": [
+        4.036133759655058e-06,
+        8.953792572021484,
+        4.086132049560547
+      ],
+      "parent": 408,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "TS_0_0",
+      "english": "Skirt_0_0",
+      "position": [
+        -1.3551992177963257,
+        17.74178695678711,
+        -0.41081106662750244
+      ],
+      "parent": 12,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 7.5509836077690125
+    },
+    {
+      "name": "TS_0_1",
+      "english": "Skirt_0_1",
+      "position": [
+        -1.3146389722824097,
+        17.903854370117188,
+        0.07652062922716141
+      ],
+      "parent": 12,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 7.371442258358002
+    },
+    {
+      "name": "TS_0_2",
+      "english": "Skirt_0_2",
+      "position": [
+        -0.8153097033500671,
+        18.027175903320312,
+        0.8664607405662537
+      ],
+      "parent": 12,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.2594234347343445
+    },
+    {
+      "name": "TS_0_3",
+      "english": "Skirt_0_3",
+      "position": [
+        -0.34894582629203796,
+        17.895490646362305,
+        1.3425041437149048
+      ],
+      "parent": 12,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 27.81813907623291
+    },
+    {
+      "name": "TS_0_4",
+      "english": "Skirt_0_4",
+      "position": [
+        0.3489459455013275,
+        17.895488739013672,
+        1.3425040245056152
+      ],
+      "parent": 12,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 27.818161368370056
+    },
+    {
+      "name": "TS_0_5",
+      "english": "Skirt_0_5",
+      "position": [
+        0.8153098225593567,
+        18.02717399597168,
+        0.8664606213569641
+      ],
+      "parent": 12,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.584383010864258
+    },
+    {
+      "name": "TS_0_6",
+      "english": "Skirt_0_6",
+      "position": [
+        1.3146389722824097,
+        17.903854370117188,
+        0.07652055472135544
+      ],
+      "parent": 12,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 8.046484410762787
+    },
+    {
+      "name": "TS_0_7",
+      "english": "Skirt_0_7",
+      "position": [
+        1.3551992177963257,
+        17.74178695678711,
+        -0.41081106662750244
+      ],
+      "parent": 12,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 7.55098283290863
+    },
+    {
+      "name": "TS_1_0",
+      "english": "Skirt_1_0",
+      "position": [
+        -1.4044573307037354,
+        17.427188873291016,
+        -0.31330907344818115
+      ],
+      "parent": 410,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 8.030441880226135
+    },
+    {
+      "name": "TS_1_1",
+      "english": "Skirt_1_1",
+      "position": [
+        -1.386422872543335,
+        17.530900955200195,
+        0.1744515746831894
+      ],
+      "parent": 411,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 8.342842936515808
+    },
+    {
+      "name": "TS_1_2",
+      "english": "Skirt_1_2",
+      "position": [
+        -0.8931493163108826,
+        17.577869415283203,
+        0.9494633078575134
+      ],
+      "parent": 412,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 4.045285165309906
+    },
+    {
+      "name": "TS_1_3",
+      "english": "Skirt_1_3",
+      "position": [
+        -0.381975919008255,
+        17.426132202148438,
+        1.4495768547058105
+      ],
+      "parent": 413,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 7.0814303159713745
+    },
+    {
+      "name": "TS_1_4",
+      "english": "Skirt_1_4",
+      "position": [
+        0.38197600841522217,
+        17.426132202148438,
+        1.449576735496521
+      ],
+      "parent": 414,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 7.081430613994598
+    },
+    {
+      "name": "TS_1_5",
+      "english": "Skirt_1_5",
+      "position": [
+        0.8931493759155273,
+        17.577869415283203,
+        0.9494633078575134
+      ],
+      "parent": 415,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 4.341039061546326
+    },
+    {
+      "name": "TS_1_6",
+      "english": "Skirt_1_6",
+      "position": [
+        1.386422872543335,
+        17.530900955200195,
+        0.17445150017738342
+      ],
+      "parent": 416,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 9.047088384628296
+    },
+    {
+      "name": "TS_1_7",
+      "english": "Skirt_1_7",
+      "position": [
+        1.4044573307037354,
+        17.427188873291016,
+        -0.31330907344818115
+      ],
+      "parent": 417,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 8.030441641807556
+    },
+    {
+      "name": "TS_2_0",
+      "english": "Skirt_2_0",
+      "position": [
+        -1.453715205192566,
+        17.112592697143555,
+        -0.21580740809440613
+      ],
+      "parent": 418,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 8.246018707752228
+    },
+    {
+      "name": "TS_2_1",
+      "english": "Skirt_2_1",
+      "position": [
+        -1.4590568542480469,
+        17.154842376708984,
+        0.2706458568572998
+      ],
+      "parent": 419,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 10.617119908332825
+    },
+    {
+      "name": "TS_2_2",
+      "english": "Skirt_2_2",
+      "position": [
+        -0.9713435769081116,
+        17.12673568725586,
+        1.0313555002212524
+      ],
+      "parent": 420,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 7.061173141002655
+    },
+    {
+      "name": "TS_2_3",
+      "english": "Skirt_2_3",
+      "position": [
+        -0.41520658135414124,
+        16.95603370666504,
+        1.556133508682251
+      ],
+      "parent": 421,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 14.075688898563385
+    },
+    {
+      "name": "TS_2_4",
+      "english": "Skirt_2_4",
+      "position": [
+        0.41520676016807556,
+        16.95603370666504,
+        1.5561333894729614
+      ],
+      "parent": 422,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 14.07569009065628
+    },
+    {
+      "name": "TS_2_5",
+      "english": "Skirt_2_5",
+      "position": [
+        0.9713435769081116,
+        17.12673568725586,
+        1.031355381011963
+      ],
+      "parent": 423,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 7.061170995235443
+    },
+    {
+      "name": "TS_2_6",
+      "english": "Skirt_2_6",
+      "position": [
+        1.4590568542480469,
+        17.154842376708984,
+        0.27064576745033264
+      ],
+      "parent": 424,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 10.617120444774628
+    },
+    {
+      "name": "TS_2_7",
+      "english": "Skirt_2_7",
+      "position": [
+        1.453715205192566,
+        17.112592697143555,
+        -0.21580740809440613
+      ],
+      "parent": 425,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 8.246017813682556
+    },
+    {
+      "name": "TS_3_0",
+      "english": "Skirt_3_0",
+      "position": [
+        -1.5029730796813965,
+        16.797996520996094,
+        -0.11830586194992065
+      ],
+      "parent": 426,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 6.568378806114197
+    },
+    {
+      "name": "TS_3_1",
+      "english": "Skirt_3_1",
+      "position": [
+        -1.5330854654312134,
+        16.776214599609375,
+        0.36498600244522095
+      ],
+      "parent": 427,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 14.834365725517273
+    },
+    {
+      "name": "TS_3_2",
+      "english": "Skirt_3_2",
+      "position": [
+        -1.0501201152801514,
+        16.674131393432617,
+        1.111997127532959
+      ],
+      "parent": 428,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 8.928782165050507
+    },
+    {
+      "name": "TS_3_3",
+      "english": "Skirt_3_3",
+      "position": [
+        -0.44876646995544434,
+        16.485332489013672,
+        1.6621761322021484
+      ],
+      "parent": 429,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 6.168473601341248
+    },
+    {
+      "name": "TS_3_4",
+      "english": "Skirt_3_4",
+      "position": [
+        0.44876664876937866,
+        16.485332489013672,
+        1.6621761322021484
+      ],
+      "parent": 430,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 6.168475091457367
+    },
+    {
+      "name": "TS_3_5",
+      "english": "Skirt_3_5",
+      "position": [
+        1.0501203536987305,
+        16.674131393432617,
+        1.1119968891143799
+      ],
+      "parent": 431,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 8.928782343864441
+    },
+    {
+      "name": "TS_3_6",
+      "english": "Skirt_3_6",
+      "position": [
+        1.5330854654312134,
+        16.776214599609375,
+        0.3649859130382538
+      ],
+      "parent": 432,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 14.834364295005798
+    },
+    {
+      "name": "TS_3_7",
+      "english": "Skirt_3_7",
+      "position": [
+        1.5029730796813965,
+        16.797996520996094,
+        -0.11830586194992065
+      ],
+      "parent": 433,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 6.56837797164917
+    },
+    {
+      "name": "TS_4_0",
+      "english": "Skirt_4_0",
+      "position": [
+        -1.5522308349609375,
+        16.483402252197266,
+        -0.02080429717898369
+      ],
+      "parent": 434,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 3.255996286869049
+    },
+    {
+      "name": "TS_4_1",
+      "english": "Skirt_4_1",
+      "position": [
+        -1.6088987588882446,
+        16.39552879333496,
+        0.4574263393878937
+      ],
+      "parent": 435,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 11.630208253860474
+    },
+    {
+      "name": "TS_4_2",
+      "english": "Skirt_4_2",
+      "position": [
+        -1.1296418905258179,
+        16.22039794921875,
+        1.1913201808929443
+      ],
+      "parent": 436,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 8.498741149902344
+    },
+    {
+      "name": "TS_4_3",
+      "english": "Skirt_4_3",
+      "position": [
+        -0.4827476143836975,
+        16.01416015625,
+        1.7677191495895386
+      ],
+      "parent": 437,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 5.465054512023926
+    },
+    {
+      "name": "TS_4_4",
+      "english": "Skirt_4_4",
+      "position": [
+        0.48274773359298706,
+        16.01416015625,
+        1.767719030380249
+      ],
+      "parent": 438,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 5.465056836605072
+    },
+    {
+      "name": "TS_4_5",
+      "english": "Skirt_4_5",
+      "position": [
+        1.129642128944397,
+        16.22039794921875,
+        1.1913200616836548
+      ],
+      "parent": 439,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 8.498739540576935
+    },
+    {
+      "name": "TS_4_6",
+      "english": "Skirt_4_6",
+      "position": [
+        1.6088987588882446,
+        16.39552879333496,
+        0.4574262797832489
+      ],
+      "parent": 440,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 17.18790090084076
+    },
+    {
+      "name": "TS_4_7",
+      "english": "Skirt_4_7",
+      "position": [
+        1.5522308349609375,
+        16.483402252197266,
+        -0.02080429717898369
+      ],
+      "parent": 441,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 3.0983025431632996
+    },
+    {
+      "name": "TS_5_0",
+      "english": "Skirt_5_0",
+      "position": [
+        -1.601488709449768,
+        16.168806076049805,
+        0.07669711112976074
+      ],
+      "parent": 442,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 17.611996173858643
+    },
+    {
+      "name": "TS_5_1",
+      "english": "Skirt_5_1",
+      "position": [
+        -1.6867313385009766,
+        16.013269424438477,
+        0.547992467880249
+      ],
+      "parent": 443,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 7.306646406650543
+    },
+    {
+      "name": "TS_5_2",
+      "english": "Skirt_5_2",
+      "position": [
+        -1.2100067138671875,
+        15.765870094299316,
+        1.2693290710449219
+      ],
+      "parent": 444,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.0
+    },
+    {
+      "name": "TS_5_3",
+      "english": "Skirt_5_3",
+      "position": [
+        -0.5172053575515747,
+        15.542631149291992,
+        1.872787594795227
+      ],
+      "parent": 445,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.5000002980232239
+    },
+    {
+      "name": "TS_5_4",
+      "english": "Skirt_5_4",
+      "position": [
+        0.5172054767608643,
+        15.542631149291992,
+        1.872787356376648
+      ],
+      "parent": 446,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.4999997019767761
+    },
+    {
+      "name": "TS_5_5",
+      "english": "Skirt_5_5",
+      "position": [
+        1.2100070714950562,
+        15.765870094299316,
+        1.2693289518356323
+      ],
+      "parent": 447,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.0
+    },
+    {
+      "name": "TS_5_6",
+      "english": "Skirt_5_6",
+      "position": [
+        1.6867314577102661,
+        16.013269424438477,
+        0.5479924082756042
+      ],
+      "parent": 448,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 8.499999761581421
+    },
+    {
+      "name": "TS_5_7",
+      "english": "Skirt_5_7",
+      "position": [
+        1.601488709449768,
+        16.168806076049805,
+        0.07669711112976074
+      ],
+      "parent": 449,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 22.49999976158142
+    },
+    {
+      "name": "TS_6_0",
+      "english": "Skirt_6_0",
+      "position": [
+        -1.6507463455200195,
+        15.854212760925293,
+        0.174198180437088
+      ],
+      "parent": 450,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "TS_6_1",
+      "english": "Skirt_6_1",
+      "position": [
+        -1.7666631937026978,
+        15.629914283752441,
+        0.6367819309234619
+      ],
+      "parent": 451,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "TS_6_2",
+      "english": "Skirt_6_2",
+      "position": [
+        -1.291248083114624,
+        15.310876846313477,
+        1.3461004495620728
+      ],
+      "parent": 452,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "TS_6_3",
+      "english": "Skirt_6_3",
+      "position": [
+        -0.552158534526825,
+        15.070844650268555,
+        1.9774184226989746
+      ],
+      "parent": 453,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "TS_6_4",
+      "english": "Skirt_6_4",
+      "position": [
+        0.5521587133407593,
+        15.070844650268555,
+        1.9774184226989746
+      ],
+      "parent": 454,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "TS_6_5",
+      "english": "Skirt_6_5",
+      "position": [
+        1.2912484407424927,
+        15.31087589263916,
+        1.346100091934204
+      ],
+      "parent": 455,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "TS_6_6",
+      "english": "Skirt_6_6",
+      "position": [
+        1.7666633129119873,
+        15.629914283752441,
+        0.6367818117141724
+      ],
+      "parent": 456,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "TS_6_7",
+      "english": "Skirt_6_7",
+      "position": [
+        1.6507463455200195,
+        15.854212760925293,
+        0.174198180437088
+      ],
+      "parent": 457,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "右TS_0_1",
+      "english": "Skirt_0_1",
+      "position": [
+        -1.7084370851516724,
+        15.651389122009277,
+        0.5115707516670227
+      ],
+      "parent": 450,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 11.100070238113403
+    },
+    {
+      "name": "右TS_1_1",
+      "english": "Skirt_1_1",
+      "position": [
+        -1.7741161584854126,
+        15.256485939025879,
+        0.5542232990264893
+      ],
+      "parent": 466,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 7.449832201004028
+    },
+    {
+      "name": "右TS_2_1",
+      "english": "Skirt_2_1",
+      "position": [
+        -1.8861637115478516,
+        14.83751392364502,
+        0.626987874507904
+      ],
+      "parent": 467,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 10.362385988235474
+    },
+    {
+      "name": "右TS_3_1",
+      "english": "Skirt_3_1",
+      "position": [
+        -2.02583646774292,
+        14.419861793518066,
+        0.7176921367645264
+      ],
+      "parent": 468,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 8.731278419494629
+    },
+    {
+      "name": "右TS_4_1",
+      "english": "Skirt_4_1",
+      "position": [
+        -2.1801743507385254,
+        14.023768424987793,
+        0.8179201483726501
+      ],
+      "parent": 469,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 11.300728380680084
+    },
+    {
+      "name": "右TS_5_1",
+      "english": "Skirt_5_1",
+      "position": [
+        -2.3420028686523438,
+        13.66431713104248,
+        0.923012375831604
+      ],
+      "parent": 470,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 5.0476266741752625
+    },
+    {
+      "name": "右TS_6_1",
+      "english": "Skirt_6_1",
+      "position": [
+        -2.50993013381958,
+        13.351442337036133,
+        1.0320652723312378
+      ],
+      "parent": 471,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 5.291583359241486
+    },
+    {
+      "name": "右TS_7_1",
+      "english": "Skirt_7_1",
+      "position": [
+        -2.688350200653076,
+        13.089923858642578,
+        1.1479321718215942
+      ],
+      "parent": 472,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.9915359020233154
+    },
+    {
+      "name": "右TS_8_1",
+      "english": "Skirt_8_1",
+      "position": [
+        -2.8874404430389404,
+        12.87939167022705,
+        1.2772222757339478
+      ],
+      "parent": 473,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 5.702429831027985
+    },
+    {
+      "name": "右TS_9_1",
+      "english": "Skirt_9_1",
+      "position": [
+        -3.123162031173706,
+        12.714323043823242,
+        1.4303011894226074
+      ],
+      "parent": 474,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 3.553988814353943
+    },
+    {
+      "name": "右TS_10_1",
+      "english": "Skirt_10_1",
+      "position": [
+        -3.417261838912964,
+        12.5840425491333,
+        1.6212910413742065
+      ],
+      "parent": 475,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 6.199897587299347
+    },
+    {
+      "name": "右TS_11_1",
+      "english": "Skirt_11_1",
+      "position": [
+        -3.797268867492676,
+        12.472723007202148,
+        1.8680702447891235
+      ],
+      "parent": 476,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "左TS_0_1",
+      "english": "Skirt_0_1",
+      "position": [
+        1.7084373235702515,
+        15.65139102935791,
+        0.5115707516670227
+      ],
+      "parent": 457,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 12.618713319301605
+    },
+    {
+      "name": "左TS_1_1",
+      "english": "Skirt_1_1",
+      "position": [
+        1.7741161584854126,
+        15.256485939025879,
+        0.5542232990264893
+      ],
+      "parent": 478,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 7.449832201004028
+    },
+    {
+      "name": "左TS_2_1",
+      "english": "Skirt_2_1",
+      "position": [
+        1.8861637115478516,
+        14.83751392364502,
+        0.626987874507904
+      ],
+      "parent": 479,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 10.362385988235474
+    },
+    {
+      "name": "左TS_3_1",
+      "english": "Skirt_3_1",
+      "position": [
+        2.02583646774292,
+        14.419861793518066,
+        0.7176921367645264
+      ],
+      "parent": 480,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 8.731278419494629
+    },
+    {
+      "name": "左TS_4_1",
+      "english": "Skirt_4_1",
+      "position": [
+        2.1801743507385254,
+        14.023768424987793,
+        0.8179201483726501
+      ],
+      "parent": 481,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 11.300728380680084
+    },
+    {
+      "name": "左TS_5_1",
+      "english": "Skirt_5_1",
+      "position": [
+        2.3420028686523438,
+        13.66431713104248,
+        0.923012375831604
+      ],
+      "parent": 482,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 5.0476266741752625
+    },
+    {
+      "name": "左TS_6_1",
+      "english": "Skirt_6_1",
+      "position": [
+        2.50993013381958,
+        13.351442337036133,
+        1.0320652723312378
+      ],
+      "parent": 483,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 5.291583359241486
+    },
+    {
+      "name": "左TS_7_1",
+      "english": "Skirt_7_1",
+      "position": [
+        2.688350200653076,
+        13.089923858642578,
+        1.1479321718215942
+      ],
+      "parent": 484,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.9915359020233154
+    },
+    {
+      "name": "左TS_8_1",
+      "english": "Skirt_8_1",
+      "position": [
+        2.8874404430389404,
+        12.87939167022705,
+        1.2772222757339478
+      ],
+      "parent": 485,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 5.702429831027985
+    },
+    {
+      "name": "左TS_9_1",
+      "english": "Skirt_9_1",
+      "position": [
+        3.123162031173706,
+        12.714323043823242,
+        1.4303011894226074
+      ],
+      "parent": 486,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 3.553988814353943
+    },
+    {
+      "name": "左TS_10_1",
+      "english": "Skirt_10_1",
+      "position": [
+        3.417261838912964,
+        12.5840425491333,
+        1.6212910413742065
+      ],
+      "parent": 487,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 6.199897587299347
+    },
+    {
+      "name": "左TS_11_1",
+      "english": "Skirt_11_1",
+      "position": [
+        3.797268867492676,
+        12.472723007202148,
+        1.8680702447891235
+      ],
+      "parent": 488,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "QB_0_1",
+      "english": "Skirt_0_1",
+      "position": [
+        1.7869905377665418e-06,
+        11.633623123168945,
+        -1.965484619140625
+      ],
+      "parent": 7,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 5.326615691184998
+    },
+    {
+      "name": "QB_1_1",
+      "english": "Skirt_1_1",
+      "position": [
+        1.7869905377665418e-06,
+        11.234272003173828,
+        -2.1432876586914062
+      ],
+      "parent": 490,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 4.616844356060028
+    },
+    {
+      "name": "QB_2_1",
+      "english": "Skirt_2_1",
+      "position": [
+        1.7869905377665418e-06,
+        10.834921836853027,
+        -2.32108998298645
+      ],
+      "parent": 491,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 4.729710519313812
+    },
+    {
+      "name": "QB_3_1",
+      "english": "Skirt_3_1",
+      "position": [
+        1.7869905377665418e-06,
+        10.435571670532227,
+        -2.498892068862915
+      ],
+      "parent": 492,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 4.774565637111664
+    },
+    {
+      "name": "QB_4_1",
+      "english": "Skirt_4_1",
+      "position": [
+        1.7869905377665418e-06,
+        10.036222457885742,
+        -2.67669415473938
+      ],
+      "parent": 493,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 5.6497204303741455
+    },
+    {
+      "name": "QB_5_1",
+      "english": "Skirt_5_1",
+      "position": [
+        1.7869905377665418e-06,
+        9.636872291564941,
+        -2.8544962406158447
+      ],
+      "parent": 494,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 4.794729709625244
+    },
+    {
+      "name": "QB_6_1",
+      "english": "Skirt_6_1",
+      "position": [
+        1.7869905377665418e-06,
+        9.23752212524414,
+        -3.0322985649108887
+      ],
+      "parent": 495,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.121699094772339
+    },
+    {
+      "name": "QB_7_1",
+      "english": "Skirt_7_1",
+      "position": [
+        1.7869905377665418e-06,
+        8.838171005249023,
+        -3.2101008892059326
+      ],
+      "parent": 496,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.0
+    },
+    {
+      "name": "ls1",
+      "english": "",
+      "position": [
+        -0.9736028909683228,
+        9.544379234313965,
+        -2.7927918434143066
+      ],
+      "parent": 494,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 26,
+      "influence": 82.0
+    },
+    {
+      "name": "ls2",
+      "english": "",
+      "position": [
+        1.2083367550985713e-07,
+        8.855119705200195,
+        -3.2490315437316895
+      ],
+      "parent": 496,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 26,
+      "influence": 82.0
+    },
+    {
+      "name": "ls3",
+      "english": "",
+      "position": [
+        0.9735967516899109,
+        9.544379234313965,
+        -2.7927918434143066
+      ],
+      "parent": 494,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 26,
+      "influence": 82.0
+    },
+    {
+      "name": "左HDJ_0_1",
+      "english": "Skirt_0_1",
+      "position": [
+        0.2999562919139862,
+        12.02558708190918,
+        0.7886938452720642
+      ],
+      "parent": 7,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 19.200205445289612
+    },
+    {
+      "name": "左HDJ_1_1",
+      "english": "Skirt_1_1",
+      "position": [
+        0.5215455293655396,
+        11.698418617248535,
+        1.0559642314910889
+      ],
+      "parent": 501,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 19.697949171066284
+    },
+    {
+      "name": "左HDJ_2_1",
+      "english": "Skirt_2_1",
+      "position": [
+        0.7431337237358093,
+        11.371246337890625,
+        1.3232358694076538
+      ],
+      "parent": 502,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 40.36157363653183
+    },
+    {
+      "name": "左HDJ_3_1",
+      "english": "Skirt_3_1",
+      "position": [
+        0.9647228717803955,
+        11.044072151184082,
+        1.5905075073242188
+      ],
+      "parent": 503,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 87.90309572219849
+    },
+    {
+      "name": "左HDJ_4_1",
+      "english": "Skirt_4_1",
+      "position": [
+        1.1863106489181519,
+        10.716900825500488,
+        1.8577786684036255
+      ],
+      "parent": 504,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "右HDJ_0_1",
+      "english": "Skirt_0_1",
+      "position": [
+        -0.2999562919139862,
+        12.02558708190918,
+        0.7886938452720642
+      ],
+      "parent": 7,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 19.200205445289612
+    },
+    {
+      "name": "右HDJ_1_1",
+      "english": "Skirt_1_1",
+      "position": [
+        -0.5215455293655396,
+        11.698418617248535,
+        1.0559642314910889
+      ],
+      "parent": 506,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 19.697949171066284
+    },
+    {
+      "name": "右HDJ_2_1",
+      "english": "Skirt_2_1",
+      "position": [
+        -0.7431337237358093,
+        11.371246337890625,
+        1.3232358694076538
+      ],
+      "parent": 507,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 40.36157363653183
+    },
+    {
+      "name": "右HDJ_3_1",
+      "english": "Skirt_3_1",
+      "position": [
+        -0.9647228717803955,
+        11.044072151184082,
+        1.5905075073242188
+      ],
+      "parent": 508,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 87.90309572219849
+    },
+    {
+      "name": "右HDJ_4_1",
+      "english": "Skirt_4_1",
+      "position": [
+        -1.1863106489181519,
+        10.716900825500488,
+        1.8577786684036255
+      ],
+      "parent": 509,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "右足D",
+      "english": "D",
+      "position": [
+        -0.9333593249320984,
+        10.877165794372559,
+        -0.4722605347633362
+      ],
+      "parent": 7,
+      "grant": 91,
+      "grantWeight": 1.0,
+      "flags": 283,
+      "influence": 0.0
+    },
+    {
+      "name": "右ひざD",
+      "english": "F R A24D",
+      "position": [
+        -0.6298725008964539,
+        6.03997802734375,
+        -0.2857157289981842
+      ],
+      "parent": 511,
+      "grant": 92,
+      "grantWeight": 1.0,
+      "flags": 283,
+      "influence": 0.0
+    },
+    {
+      "name": "右足首D",
+      "english": "S R A22D",
+      "position": [
+        -0.3028298616409302,
+        0.9930402636528015,
+        0.13550160825252533
+      ],
+      "parent": 512,
+      "grant": 93,
+      "grantWeight": 1.0,
+      "flags": 283,
+      "influence": 0.0
+    },
+    {
+      "name": "右足先EX",
+      "english": "toe2_R",
+      "position": [
+        -0.46036043763160706,
+        0.3932463228702545,
+        -0.7393501996994019
+      ],
+      "parent": 513,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 26,
+      "influence": 692.5343673229218
+    },
+    {
+      "name": "左足D",
+      "english": "xD",
+      "position": [
+        0.9333593249320984,
+        10.877161979675293,
+        -0.4722602963447571
+      ],
+      "parent": 7,
+      "grant": 88,
+      "grantWeight": 1.0,
+      "flags": 283,
+      "influence": 0.0
+    },
+    {
+      "name": "左ひざD",
+      "english": "B R A24D",
+      "position": [
+        0.6298666596412659,
+        6.039968967437744,
+        -0.28587380051612854
+      ],
+      "parent": 515,
+      "grant": 89,
+      "grantWeight": 1.0,
+      "flags": 283,
+      "influence": 0.0
+    },
+    {
+      "name": "左足首D",
+      "english": "B R A25D",
+      "position": [
+        0.3028298616409302,
+        0.9930402636528015,
+        0.13550160825252533
+      ],
+      "parent": 516,
+      "grant": 90,
+      "grantWeight": 1.0,
+      "flags": 283,
+      "influence": 0.0
+    },
+    {
+      "name": "左足先EX",
+      "english": "toe2_L",
+      "position": [
+        0.46036043763160706,
+        0.3932463228702545,
+        -0.7393501996994019
+      ],
+      "parent": 517,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 26,
+      "influence": 692.5343673229218
+    },
+    {
+      "name": "右D_0_1",
+      "english": "Skirt_0_1",
+      "position": [
+        -0.30086854100227356,
+        11.874777793884277,
+        0.43481260538101196
+      ],
+      "parent": 7,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 6.104203522205353
+    },
+    {
+      "name": "右D_1_1",
+      "english": "Skirt_1_1",
+      "position": [
+        -0.40333235263824463,
+        11.561161994934082,
+        0.7075376510620117
+      ],
+      "parent": 519,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 4.860202670097351
+    },
+    {
+      "name": "右D_2_1",
+      "english": "Skirt_2_1",
+      "position": [
+        -0.4994339644908905,
+        11.2351713180542,
+        0.9571074843406677
+      ],
+      "parent": 520,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 4.40696382522583
+    },
+    {
+      "name": "右D_3_1",
+      "english": "Skirt_3_1",
+      "position": [
+        -0.5908647775650024,
+        10.899039268493652,
+        1.1876976490020752
+      ],
+      "parent": 521,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.9621129035949707
+    },
+    {
+      "name": "右D_4_1",
+      "english": "Skirt_4_1",
+      "position": [
+        -0.6791301369667053,
+        10.554792404174805,
+        1.4031040668487549
+      ],
+      "parent": 522,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.481597661972046
+    },
+    {
+      "name": "右D_5_1",
+      "english": "Skirt_5_1",
+      "position": [
+        -0.7655490636825562,
+        10.20425796508789,
+        1.606743335723877
+      ],
+      "parent": 523,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.17702853679657
+    },
+    {
+      "name": "右D_6_1",
+      "english": "Skirt_6_1",
+      "position": [
+        -0.8512545228004456,
+        9.849058151245117,
+        1.8016518354415894
+      ],
+      "parent": 524,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.2461013793945312
+    },
+    {
+      "name": "右D_7_1",
+      "english": "Skirt_7_1",
+      "position": [
+        -0.9371928572654724,
+        9.490612983703613,
+        1.9904868602752686
+      ],
+      "parent": 525,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.616584300994873
+    },
+    {
+      "name": "右D_8_1",
+      "english": "Skirt_8_1",
+      "position": [
+        -1.0241247415542603,
+        9.130138397216797,
+        2.1755261421203613
+      ],
+      "parent": 526,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.2354891300201416
+    },
+    {
+      "name": "右D_9_1",
+      "english": "Skirt_9_1",
+      "position": [
+        -1.1126240491867065,
+        8.76865005493164,
+        2.3586673736572266
+      ],
+      "parent": 527,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.0413780212402344
+    },
+    {
+      "name": "右D_10_1",
+      "english": "Skirt_10_1",
+      "position": [
+        -1.203079104423523,
+        8.406957626342773,
+        2.541429042816162
+      ],
+      "parent": 528,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.16748046875
+    },
+    {
+      "name": "右D_11_1",
+      "english": "Skirt_11_1",
+      "position": [
+        -1.2956911325454712,
+        8.045673370361328,
+        2.7249503135681152
+      ],
+      "parent": 529,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.504765570163727
+    },
+    {
+      "name": "右D_12_1",
+      "english": "Skirt_12_1",
+      "position": [
+        -1.3904759883880615,
+        7.6851983070373535,
+        2.909989595413208
+      ],
+      "parent": 530,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.516650974750519
+    },
+    {
+      "name": "右D_13_1",
+      "english": "Skirt_13_1",
+      "position": [
+        -1.4872627258300781,
+        7.325738906860352,
+        3.0969269275665283
+      ],
+      "parent": 531,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.479043185710907
+    },
+    {
+      "name": "右D_14_1",
+      "english": "Skirt_14_1",
+      "position": [
+        -1.585694670677185,
+        6.967292308807373,
+        3.285762071609497
+      ],
+      "parent": 532,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.691266179084778
+    },
+    {
+      "name": "右D_15_1",
+      "english": "Skirt_15_1",
+      "position": [
+        -1.6852283477783203,
+        6.609658241271973,
+        3.4761159420013428
+      ],
+      "parent": 533,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 5.826536476612091
+    },
+    {
+      "name": "右D_16_1",
+      "english": "Skirt_16_1",
+      "position": [
+        -1.7851344347000122,
+        6.252429962158203,
+        3.667229175567627
+      ],
+      "parent": 534,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 14.086370646953583
+    },
+    {
+      "name": "右D_17_1",
+      "english": "Skirt_17_1",
+      "position": [
+        -1.8844972848892212,
+        5.894998073577881,
+        3.8579623699188232
+      ],
+      "parent": 535,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 106.33059233427048
+    },
+    {
+      "name": "右D_18_1",
+      "english": "Skirt_18_1",
+      "position": [
+        -1.9822149276733398,
+        5.536553382873535,
+        4.046797275543213
+      ],
+      "parent": 536,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.0
+    },
+    {
+      "name": "右D_19_1",
+      "english": "Skirt_19_1",
+      "position": [
+        -2.0769996643066406,
+        5.176078796386719,
+        4.231836795806885
+      ],
+      "parent": 537,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.0
+    },
+    {
+      "name": "右D_20_1",
+      "english": "Skirt_20_1",
+      "position": [
+        -2.167376756668091,
+        4.81235933303833,
+        4.410802364349365
+      ],
+      "parent": 538,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "右Dls1",
+      "english": "",
+      "position": [
+        -1.1705923080444336,
+        5.885270118713379,
+        4.162215232849121
+      ],
+      "parent": 535,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 26,
+      "influence": 84.10896301269531
+    },
+    {
+      "name": "右Dls2",
+      "english": "",
+      "position": [
+        -2.7565863132476807,
+        5.8718695640563965,
+        3.506458044052124
+      ],
+      "parent": 535,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 26,
+      "influence": 84.10896301269531
+    },
+    {
+      "name": "右QD_0_1",
+      "english": "Skirt_0_1",
+      "position": [
+        -0.9740687012672424,
+        11.5977201461792,
+        -1.7754032611846924
+      ],
+      "parent": 7,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.5296937823295593
+    },
+    {
+      "name": "右QD_1_1",
+      "english": "Skirt_1_1",
+      "position": [
+        -1.024656057357788,
+        11.282848358154297,
+        -1.8310414552688599
+      ],
+      "parent": 542,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.1313278675079346
+    },
+    {
+      "name": "右QD_2_1",
+      "english": "Skirt_2_1",
+      "position": [
+        -1.075243353843689,
+        10.967978477478027,
+        -1.8866795301437378
+      ],
+      "parent": 543,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.5446956753730774
+    },
+    {
+      "name": "右QD_3_1",
+      "english": "Skirt_3_1",
+      "position": [
+        -1.1258304119110107,
+        10.653108596801758,
+        -1.9423173666000366
+      ],
+      "parent": 544,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.7822370529174805
+    },
+    {
+      "name": "右QD_4_1",
+      "english": "Skirt_4_1",
+      "position": [
+        -1.176417589187622,
+        10.338239669799805,
+        -1.9979554414749146
+      ],
+      "parent": 545,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.928079903125763
+    },
+    {
+      "name": "右QD_5_1",
+      "english": "Skirt_5_1",
+      "position": [
+        -1.2270047664642334,
+        10.023370742797852,
+        -2.053593158721924
+      ],
+      "parent": 546,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.4910019040107727
+    },
+    {
+      "name": "右QD_6_1",
+      "english": "Skirt_6_1",
+      "position": [
+        -1.2775918245315552,
+        9.708500862121582,
+        -2.1092309951782227
+      ],
+      "parent": 547,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.5929638147354126
+    },
+    {
+      "name": "右QD_7_1",
+      "english": "Skirt_7_1",
+      "position": [
+        -1.3281790018081665,
+        9.393632888793945,
+        -2.1648688316345215
+      ],
+      "parent": 548,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.6254839301109314
+    },
+    {
+      "name": "右QD_8_1",
+      "english": "Skirt_8_1",
+      "position": [
+        -1.3787660598754883,
+        9.078763008117676,
+        -2.2205069065093994
+      ],
+      "parent": 549,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.4830204248428345
+    },
+    {
+      "name": "右QD_9_1",
+      "english": "Skirt_9_1",
+      "position": [
+        -1.4293532371520996,
+        8.763895034790039,
+        -2.276144504547119
+      ],
+      "parent": 550,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.7906041145324707
+    },
+    {
+      "name": "右QD_10_1",
+      "english": "Skirt_10_1",
+      "position": [
+        -1.4799405336380005,
+        8.44902515411377,
+        -2.331782579421997
+      ],
+      "parent": 551,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.2868003249168396
+    },
+    {
+      "name": "右QD_11_1",
+      "english": "Skirt_11_1",
+      "position": [
+        -1.5305277109146118,
+        8.134156227111816,
+        -2.387420654296875
+      ],
+      "parent": 552,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.8693038821220398
+    },
+    {
+      "name": "右QD_12_1",
+      "english": "Skirt_12_1",
+      "position": [
+        -1.5811150074005127,
+        7.819285869598389,
+        -2.4430582523345947
+      ],
+      "parent": 553,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 9.863967061042786
+    },
+    {
+      "name": "右QD_13_1",
+      "english": "Skirt_13_1",
+      "position": [
+        -1.6317020654678345,
+        7.504415988922119,
+        -2.4986963272094727
+      ],
+      "parent": 554,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 52.0364106297493
+    },
+    {
+      "name": "右QD_14_1",
+      "english": "Skirt_14_1",
+      "position": [
+        -1.6822893619537354,
+        7.189546585083008,
+        -2.5543344020843506
+      ],
+      "parent": 555,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 33.50324076414108
+    },
+    {
+      "name": "右QD_15_1",
+      "english": "Skirt_15_1",
+      "position": [
+        -1.7328766584396362,
+        6.874676704406738,
+        -2.6099724769592285
+      ],
+      "parent": 556,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 8.776893317699432
+    },
+    {
+      "name": "右QD_16_1",
+      "english": "Skirt_16_1",
+      "position": [
+        -1.783463716506958,
+        6.559807777404785,
+        -2.6656105518341064
+      ],
+      "parent": 557,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 17.764275550842285
+    },
+    {
+      "name": "右QD_17_1",
+      "english": "Skirt_17_1",
+      "position": [
+        -1.8340508937835693,
+        6.244938850402832,
+        -2.721248149871826
+      ],
+      "parent": 558,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "左D_0_1",
+      "english": "Skirt_0_1",
+      "position": [
+        0.30086854100227356,
+        11.874777793884277,
+        0.43481260538101196
+      ],
+      "parent": 7,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 6.104203522205353
+    },
+    {
+      "name": "左D_1_1",
+      "english": "Skirt_1_1",
+      "position": [
+        0.40333235263824463,
+        11.561161994934082,
+        0.7075376510620117
+      ],
+      "parent": 560,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 4.860202670097351
+    },
+    {
+      "name": "左D_2_1",
+      "english": "Skirt_2_1",
+      "position": [
+        0.4994339644908905,
+        11.2351713180542,
+        0.9571074843406677
+      ],
+      "parent": 561,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 4.40696382522583
+    },
+    {
+      "name": "左D_3_1",
+      "english": "Skirt_3_1",
+      "position": [
+        0.5908647775650024,
+        10.899039268493652,
+        1.1876976490020752
+      ],
+      "parent": 562,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.9621129035949707
+    },
+    {
+      "name": "左D_4_1",
+      "english": "Skirt_4_1",
+      "position": [
+        0.6791301369667053,
+        10.554792404174805,
+        1.4031040668487549
+      ],
+      "parent": 563,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.481597661972046
+    },
+    {
+      "name": "左D_5_1",
+      "english": "Skirt_5_1",
+      "position": [
+        0.7655490636825562,
+        10.20425796508789,
+        1.606743335723877
+      ],
+      "parent": 564,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.17702853679657
+    },
+    {
+      "name": "左D_6_1",
+      "english": "Skirt_6_1",
+      "position": [
+        0.8512545228004456,
+        9.849058151245117,
+        1.8016518354415894
+      ],
+      "parent": 565,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.2461013793945312
+    },
+    {
+      "name": "左D_7_1",
+      "english": "Skirt_7_1",
+      "position": [
+        0.9371928572654724,
+        9.490612983703613,
+        1.9904868602752686
+      ],
+      "parent": 566,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.616584300994873
+    },
+    {
+      "name": "左D_8_1",
+      "english": "Skirt_8_1",
+      "position": [
+        1.0241247415542603,
+        9.130138397216797,
+        2.1755261421203613
+      ],
+      "parent": 567,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.2354891300201416
+    },
+    {
+      "name": "左D_9_1",
+      "english": "Skirt_9_1",
+      "position": [
+        1.1126240491867065,
+        8.76865005493164,
+        2.3586673736572266
+      ],
+      "parent": 568,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.0413780212402344
+    },
+    {
+      "name": "左D_10_1",
+      "english": "Skirt_10_1",
+      "position": [
+        1.203079104423523,
+        8.406957626342773,
+        2.541429042816162
+      ],
+      "parent": 569,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.16748046875
+    },
+    {
+      "name": "左D_11_1",
+      "english": "Skirt_11_1",
+      "position": [
+        1.2956911325454712,
+        8.045673370361328,
+        2.7249503135681152
+      ],
+      "parent": 570,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.504765570163727
+    },
+    {
+      "name": "左D_12_1",
+      "english": "Skirt_12_1",
+      "position": [
+        1.3904759883880615,
+        7.6851983070373535,
+        2.909989595413208
+      ],
+      "parent": 571,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.516650974750519
+    },
+    {
+      "name": "左D_13_1",
+      "english": "Skirt_13_1",
+      "position": [
+        1.4872627258300781,
+        7.325738906860352,
+        3.0969269275665283
+      ],
+      "parent": 572,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.479043185710907
+    },
+    {
+      "name": "左D_14_1",
+      "english": "Skirt_14_1",
+      "position": [
+        1.585694670677185,
+        6.967292308807373,
+        3.285762071609497
+      ],
+      "parent": 573,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.691266179084778
+    },
+    {
+      "name": "左D_15_1",
+      "english": "Skirt_15_1",
+      "position": [
+        1.6852283477783203,
+        6.609658241271973,
+        3.4761159420013428
+      ],
+      "parent": 574,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 5.826536476612091
+    },
+    {
+      "name": "左D_16_1",
+      "english": "Skirt_16_1",
+      "position": [
+        1.7851344347000122,
+        6.252429962158203,
+        3.667229175567627
+      ],
+      "parent": 575,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 14.086370646953583
+    },
+    {
+      "name": "左D_17_1",
+      "english": "Skirt_17_1",
+      "position": [
+        1.8844972848892212,
+        5.894998073577881,
+        3.8579623699188232
+      ],
+      "parent": 576,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 106.33059233427048
+    },
+    {
+      "name": "左D_18_1",
+      "english": "Skirt_18_1",
+      "position": [
+        1.9822149276733398,
+        5.536553382873535,
+        4.046797275543213
+      ],
+      "parent": 577,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.0
+    },
+    {
+      "name": "左D_19_1",
+      "english": "Skirt_19_1",
+      "position": [
+        2.0769996643066406,
+        5.176078796386719,
+        4.231836795806885
+      ],
+      "parent": 578,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 0.0
+    },
+    {
+      "name": "左D_20_1",
+      "english": "Skirt_20_1",
+      "position": [
+        2.167376756668091,
+        4.81235933303833,
+        4.410802364349365
+      ],
+      "parent": 579,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    },
+    {
+      "name": "左Dls1",
+      "english": "",
+      "position": [
+        1.1705923080444336,
+        5.885270118713379,
+        4.162215232849121
+      ],
+      "parent": 576,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 26,
+      "influence": 84.10896301269531
+    },
+    {
+      "name": "左Dls2",
+      "english": "",
+      "position": [
+        2.7565863132476807,
+        5.8718695640563965,
+        3.506458044052124
+      ],
+      "parent": 576,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 26,
+      "influence": 84.10896301269531
+    },
+    {
+      "name": "左QD_0_1",
+      "english": "Skirt_0_1",
+      "position": [
+        0.9740687012672424,
+        11.5977201461792,
+        -1.7754032611846924
+      ],
+      "parent": 7,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.5296937823295593
+    },
+    {
+      "name": "左QD_1_1",
+      "english": "Skirt_1_1",
+      "position": [
+        1.024656057357788,
+        11.282848358154297,
+        -1.8310414552688599
+      ],
+      "parent": 583,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.1313278675079346
+    },
+    {
+      "name": "左QD_2_1",
+      "english": "Skirt_2_1",
+      "position": [
+        1.075243353843689,
+        10.967978477478027,
+        -1.8866795301437378
+      ],
+      "parent": 584,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.5446956753730774
+    },
+    {
+      "name": "左QD_3_1",
+      "english": "Skirt_3_1",
+      "position": [
+        1.1258304119110107,
+        10.653108596801758,
+        -1.9423173666000366
+      ],
+      "parent": 585,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.7822370529174805
+    },
+    {
+      "name": "左QD_4_1",
+      "english": "Skirt_4_1",
+      "position": [
+        1.176417589187622,
+        10.338239669799805,
+        -1.9979554414749146
+      ],
+      "parent": 586,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.928079903125763
+    },
+    {
+      "name": "左QD_5_1",
+      "english": "Skirt_5_1",
+      "position": [
+        1.2270047664642334,
+        10.023370742797852,
+        -2.053593158721924
+      ],
+      "parent": 587,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.4910019040107727
+    },
+    {
+      "name": "左QD_6_1",
+      "english": "Skirt_6_1",
+      "position": [
+        1.2775918245315552,
+        9.708500862121582,
+        -2.1092309951782227
+      ],
+      "parent": 588,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.5929638147354126
+    },
+    {
+      "name": "左QD_7_1",
+      "english": "Skirt_7_1",
+      "position": [
+        1.3281790018081665,
+        9.393632888793945,
+        -2.1648688316345215
+      ],
+      "parent": 589,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.6254839301109314
+    },
+    {
+      "name": "左QD_8_1",
+      "english": "Skirt_8_1",
+      "position": [
+        1.3787660598754883,
+        9.078763008117676,
+        -2.2205069065093994
+      ],
+      "parent": 590,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.4830204248428345
+    },
+    {
+      "name": "左QD_9_1",
+      "english": "Skirt_9_1",
+      "position": [
+        1.4293532371520996,
+        8.763895034790039,
+        -2.276144504547119
+      ],
+      "parent": 591,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 2.7906041145324707
+    },
+    {
+      "name": "左QD_10_1",
+      "english": "Skirt_10_1",
+      "position": [
+        1.4799405336380005,
+        8.44902515411377,
+        -2.331782579421997
+      ],
+      "parent": 592,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.2868003249168396
+    },
+    {
+      "name": "左QD_11_1",
+      "english": "Skirt_11_1",
+      "position": [
+        1.5305277109146118,
+        8.134156227111816,
+        -2.387420654296875
+      ],
+      "parent": 593,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 1.8693038821220398
+    },
+    {
+      "name": "左QD_12_1",
+      "english": "Skirt_12_1",
+      "position": [
+        1.5811150074005127,
+        7.819285869598389,
+        -2.4430582523345947
+      ],
+      "parent": 594,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 9.863967061042786
+    },
+    {
+      "name": "左QD_13_1",
+      "english": "Skirt_13_1",
+      "position": [
+        1.6317020654678345,
+        7.504415988922119,
+        -2.4986963272094727
+      ],
+      "parent": 595,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 52.0364106297493
+    },
+    {
+      "name": "左QD_14_1",
+      "english": "Skirt_14_1",
+      "position": [
+        1.6822893619537354,
+        7.189546585083008,
+        -2.5543344020843506
+      ],
+      "parent": 596,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 33.50324076414108
+    },
+    {
+      "name": "左QD_15_1",
+      "english": "Skirt_15_1",
+      "position": [
+        1.7328766584396362,
+        6.874676704406738,
+        -2.6099724769592285
+      ],
+      "parent": 597,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 8.776893317699432
+    },
+    {
+      "name": "左QD_16_1",
+      "english": "Skirt_16_1",
+      "position": [
+        1.783463716506958,
+        6.559807777404785,
+        -2.6656105518341064
+      ],
+      "parent": 598,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 27,
+      "influence": 17.764275550842285
+    },
+    {
+      "name": "左QD_17_1",
+      "english": "Skirt_17_1",
+      "position": [
+        1.8340508937835693,
+        6.244938850402832,
+        -2.721248149871826
+      ],
+      "parent": 599,
+      "grant": -1,
+      "grantWeight": 0,
+      "flags": 18,
+      "influence": 0.0
+    }
+  ],
+  "materials": [
+    {
+      "name": "颜",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 31,
+      "texture": "tex/颜.png",
+      "start": 0,
+      "count": 5538
+    },
+    {
+      "name": "颜2",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 15,
+      "texture": "tex/颜.png",
+      "start": 5538,
+      "count": 300
+    },
+    {
+      "name": "目",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 3,
+      "texture": "tex/髮.png",
+      "start": 5838,
+      "count": 492
+    },
+    {
+      "name": "白目",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 3,
+      "texture": "tex/颜.png",
+      "start": 6330,
+      "count": 486
+    },
+    {
+      "name": "眉",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 15,
+      "texture": "tex/颜.png",
+      "start": 6816,
+      "count": 150
+    },
+    {
+      "name": "二重",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 15,
+      "texture": "tex/颜.png",
+      "start": 6966,
+      "count": 186
+    },
+    {
+      "name": "睫",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 15,
+      "texture": "tex/颜.png",
+      "start": 7152,
+      "count": 1692
+    },
+    {
+      "name": "口舌",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 15,
+      "texture": "tex/颜.png",
+      "start": 8844,
+      "count": 960
+    },
+    {
+      "name": "齿",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 15,
+      "texture": "tex/颜.png",
+      "start": 9804,
+      "count": 432
+    },
+    {
+      "name": "星目",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 1,
+      "texture": "tex/颜.png",
+      "start": 10236,
+      "count": 192
+    },
+    {
+      "name": "头饰",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 31,
+      "texture": "tex/髮.png",
+      "start": 10428,
+      "count": 6552
+    },
+    {
+      "name": "髮",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 31,
+      "texture": "tex/髮.png",
+      "start": 16980,
+      "count": 4854
+    },
+    {
+      "name": "后髮",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 31,
+      "texture": "tex/髮.png",
+      "start": 21834,
+      "count": 4644
+    },
+    {
+      "name": "髮绳",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 31,
+      "texture": "tex/髮.png",
+      "start": 26478,
+      "count": 96
+    },
+    {
+      "name": "头纱",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 31,
+      "texture": "tex/体.png",
+      "start": 26574,
+      "count": 3072
+    },
+    {
+      "name": "头纱饰",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 31,
+      "texture": "tex/髮.png",
+      "start": 29646,
+      "count": 186
+    },
+    {
+      "name": "首",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 31,
+      "texture": "tex/肌2.png",
+      "start": 29832,
+      "count": 1014
+    },
+    {
+      "name": "体",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 31,
+      "texture": "tex/体.png",
+      "start": 30846,
+      "count": 13872
+    },
+    {
+      "name": "蝴蝶结",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 31,
+      "texture": "tex/体.png",
+      "start": 44718,
+      "count": 960
+    },
+    {
+      "name": "神之眼AL",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 31,
+      "texture": "tex/体.png",
+      "start": 45678,
+      "count": 360
+    },
+    {
+      "name": "体2",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 31,
+      "texture": "tex/髮.png",
+      "start": 46038,
+      "count": 15276
+    },
+    {
+      "name": "裙",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 31,
+      "texture": "tex/体.png",
+      "start": 61314,
+      "count": 2112
+    },
+    {
+      "name": "新規",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 31,
+      "texture": "tex/体.png",
+      "start": 63426,
+      "count": 2340
+    },
+    {
+      "name": "新規",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 31,
+      "texture": "tex/体.png",
+      "start": 65766,
+      "count": 1128
+    },
+    {
+      "name": "前摆",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 31,
+      "texture": "tex/体.png",
+      "start": 66894,
+      "count": 1188
+    },
+    {
+      "name": "体饰",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 31,
+      "texture": "tex/髮.png",
+      "start": 68082,
+      "count": 10602
+    },
+    {
+      "name": "前蝴蝶结",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 31,
+      "texture": "tex/髮.png",
+      "start": 78684,
+      "count": 1122
+    },
+    {
+      "name": "肌1",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 31,
+      "texture": "tex/肌1.png",
+      "start": 79806,
+      "count": 2352
+    },
+    {
+      "name": "肌2",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 31,
+      "texture": "tex/肌2.png",
+      "start": 82158,
+      "count": 10638
+    },
+    {
+      "name": "肌3",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 31,
+      "texture": "tex/体.png",
+      "start": 92796,
+      "count": 396
+    },
+    {
+      "name": "髮+",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 31,
+      "texture": "tex/spa_h.png",
+      "start": 93192,
+      "count": 4854
+    },
+    {
+      "name": "后髮+",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flags": 31,
+      "texture": "tex/spa_h.png",
+      "start": 98046,
+      "count": 4644
+    }
+  ],
+  "morphCount": 63,
+  "vertices": 27022,
+  "triangles": 34230
+}

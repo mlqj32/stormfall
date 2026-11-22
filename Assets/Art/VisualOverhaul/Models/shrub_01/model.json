@@ -1,0 +1,43 @@
+{
+  "id": "shrub_01",
+  "height": 1.1,
+  "materials": [
+    {
+      "stem": "material_0",
+      "name": "shrub_01",
+      "cutout": true
+    }
+  ],
+  "lods": [
+    {
+      "parts": [
+        {
+          "file": "lod0_part0.bytes",
+          "material": 0,
+          "vertices": 3755,
+          "triangles": 2906
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "file": "lod1_part0.bytes",
+          "material": 0,
+          "vertices": 1286,
+          "triangles": 900
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "file": "lod2_part0.bytes",
+          "material": 0,
+          "vertices": 219,
+          "triangles": 187
+        }
+      ]
+    }
+  ]
+}

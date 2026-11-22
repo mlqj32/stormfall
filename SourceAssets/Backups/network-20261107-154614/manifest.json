@@ -1,0 +1,20 @@
+[
+  {
+    "path": "Assets/Scripts/Combatant.cs",
+    "before": "9dade34745298ee6a0a58c23b31bef7124ccd2997fced53e4cab7254f8a7a23d",
+    "after": "6f3f34c3331c04288495d7eb6ae9d746c17a8f61f627d6a5f7fab82143e795f1",
+    "new": false
+  },
+  {
+    "path": "Assets/Scripts/Networking/NetworkAcceptance.cs",
+    "before": "9751de9b9c27bd3483a70cfad4828990d00bb4799cd66b4f1535bfdc4add1fc9",
+    "after": "c48525b1efa4b7b50a392a4b5e2059706794850c7c3e182bffa844362d012896",
+    "new": false
+  },
+  {
+    "path": "Assets/Scripts/Networking/NetworkSession.cs",
+    "before": "485dc99b7c81ce12ebb08a75224384d312d3a426449a21819b3b31e38784927b",
+    "after": "a0e333bf2fbe2220217d031510c1981c3d109e84e828bfe69e238e5788d6bc97",
+    "new": false
+  }
+]
